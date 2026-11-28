@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T08:05:36.010247Z",
+  "generated_at": "2026-11-28T20:20:17.284948Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
@@ -36,7 +36,8 @@
       "direction_score": 1,
       "property_scope": "Registered rental units; ordinance-specific coverage",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "CA",
@@ -795,7 +796,8 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "NY",
@@ -901,24 +903,6 @@
       "source_tier": "C",
       "discovery_provider": "Google News RSS",
       "carried_forward": true
-    },
-    {
-      "state": "CA",
-      "state_name": "California",
-      "locality": "",
-      "published": "2026-10-28T20:02:28Z",
-      "title": "California Tenants Head Into Final Stretch to Take Down Big Real Estate and Establish Rent Control",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSHZ1eGF3TmRpRUxTWjdBemFoTWkwN2h0VDhSVEtwVUJQamVlREk2NkotY09FVmxsQjJ6OEtLazFOSm1OYThERFU0eVBJTGoybXRlUFNSSW5fOTZqZzBYcTUtb2VBQXMtekNhTkRxRzU2cE5kQWZicXJNUUVBeHRSQkhWNmVoazBSeC1VckhpTW1NRjQ2VTFmeERWLUVEUldmVjJ1anlTbzk1R2tDOWc1eW1xeUo2Tkt2Z2M4M08wd3hnb2JfYVY5YXB6c0VoaTA?oc=5",
-      "domain": "aidshealth.org",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Discovery",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
     }
   ],
   "state_feeds": {
@@ -942,7 +926,8 @@
         "direction_score": 1,
         "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "CA",
@@ -1235,7 +1220,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "CA",
@@ -1285,24 +1271,6 @@
         "status": "Discovery",
         "direction": "Neutral",
         "direction_score": 0,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "",
-        "published": "2026-10-28T20:02:28Z",
-        "title": "California Tenants Head Into Final Stretch to Take Down Big Real Estate and Establish Rent Control",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSHZ1eGF3TmRpRUxTWjdBemFoTWkwN2h0VDhSVEtwVUJQamVlREk2NkotY09FVmxsQjJ6OEtLazFOSm1OYThERFU0eVBJTGoybXRlUFNSSW5fOTZqZzBYcTUtb2VBQXMtekNhTkRxRzU2cE5kQWZicXJNUUVBeHRSQkhWNmVoazBSeC1VckhpTW1NRjQ2VTFmeERWLUVEUldmVjJ1anlTbzk1R2tDOWc1eW1xeUo2Tkt2Z2M4M08wd3hnb2JfYVY5YXB6c0VoaTA?oc=5",
-        "domain": "aidshealth.org",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
         "discovery_provider": "Google News RSS",
@@ -1999,7 +1967,8 @@
         "direction_score": 1,
         "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "CA",
@@ -2034,7 +2003,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       }
     ],
     "NY|New York City": [
@@ -2422,7 +2392,7 @@
     ]
   },
   "direction_counts": {
-    "Restrictive": 43,
+    "Restrictive": 42,
     "Easing": 6,
     "Neutral": 4
   },
@@ -2434,17 +2404,17 @@
       "google_news_rss": 4
     },
     "errors": 4,
-    "retained_articles": 53
+    "retained_articles": 52
   },
   "errors": [
     {
       "provider": "GDELT",
-      "query": 3,
+      "query": 1,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "provider": "GDELT",
-      "query": 4,
+      "query": 3,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
@@ -2454,7 +2424,7 @@
     },
     {
       "provider": "GDELT",
-      "query": 1,
+      "query": 4,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
