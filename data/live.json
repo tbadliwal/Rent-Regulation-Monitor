@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:42:41.134861Z",
+  "generated_at": "2026-11-29T20:42:40.319298Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
@@ -88,7 +88,8 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "NY",
@@ -140,7 +141,8 @@
       "direction_score": 1,
       "property_scope": "Mobile / manufactured housing",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "MD",
@@ -159,23 +161,6 @@
       "source_tier": "C",
       "discovery_provider": "Google News RSS",
       "carried_forward": true
-    },
-    {
-      "state": "FL",
-      "state_name": "Florida",
-      "locality": "",
-      "published": "2026-11-22T08:00:00Z",
-      "title": "Florida progressive groups plan statewide rent control measure for 2028 ballot",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOcWdpV1VnWjZ6Uld6RmM4Y1FQaWhoY1Y4MUpvcFV2SFVLeEtCd2FOUlAzeDZiN2t5RGplcU9Md2ZabGllcmcyVFFKXzdmSDdpU1lUeEhTRW1ZZ2JFVUJCZmliTWljMWIwQ2N3NF84MVd1enlEdkxtYXJoRXhnbG56MThWa2oxU2hpQndQUDBJam1ENlliMmhHcnBYMV8zanAzdTJ3YWFkQWgxZjY4bnlSeG9ic3Q1RVdyTTlDQmRXYnJTQ2ZFOE5TSS15V0l6cTM4MExXdnFaMEdrN254eS1SYnJvUUJUUGp6VDNzbXZFQmVhS3VFSVBYNlBmUTh3QjBBWG9PSNIBigJBVV95cUxNb2RGMl9lRDI4eXN5QTdMaFlVQm5UWVJzTlAtSWRydWcxY3FOdi1yWVhMQ0lGZjJuQjNNcElrVVZ4VVVmOHBfX1lidjdIa3BMMFRoMXM5SnVCb0tOMDItM1hqWTJnNDI5T2gxVEYwY3Y0aVVVU3kyZi1aLWJYSTJRaVVpTUxjTDZHbDh0QnpxQk5oRjJoelQwTzhIQzR0NkRPUjJ1ODdBdmNkR1hKTjl0NWMzNmFmbnAzMmhldDdOeDJFVWZvcjhET2dYQXZNbkR2Wk9xcllMclY3dl91cEdZdHpGNHZUdjZTbmw1OXpHbmgzdktyUGIzeWpVZ0xzcHpEcnNib0Fhb0NwQQ?oc=5",
-      "domain": "miamitimesonline.com",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Proposed / Process",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS"
     },
     {
       "state": "US",
@@ -210,7 +195,8 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "NJ",
@@ -285,6 +271,23 @@
     {
       "state": "CA",
       "state_name": "California",
+      "locality": "Santa Barbara",
+      "published": "2026-11-16T08:00:00Z",
+      "title": "Local Investor Pays Nearly $12 Million for 40-Unit Santa Barbara Apartment Property Amid Rent Control Uncertainty",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPN1h0bF83TmY5TVptT0JCS0d6d2wxMkdyRWNCemhVeWx2VlA1dWpyWUpvMkg3M0pfZGJvRGluOWpGZWE1dUhvZ2NBaXpyMWFVUEZPV0FtMzZzWlJOWjdLdkRMUWJHYWpyYVV0SUZ2MFZWMnhRV2JsX1ZxdThaZHdPeEdNNzdQWEIyMkZxOXZNbHJRZWF1MU1OX2duMjM4eU1reGZWTW4zdWRPT0R5UmxXTl9VMnp6ejdaUlUwQlFxeG5meklkc0JXd2tQNjZGa3dSaC1wY292ak5QMjhVOWsxYTduWkQ0SkE?oc=5",
+      "domain": "independent.com",
+      "source_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Discovery",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Rental housing / multifamily mentioned",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
+    {
+      "state": "CA",
+      "state_name": "California",
       "locality": "Oakland",
       "published": "2026-11-16T08:00:00Z",
       "title": "A mandatory rental registry could improve housing in Oakland, experts say",
@@ -317,23 +320,6 @@
       "discovery_provider": "Google News RSS"
     },
     {
-      "state": "CA",
-      "state_name": "California",
-      "locality": "Santa Barbara",
-      "published": "2026-11-16T08:00:00Z",
-      "title": "Local Investor Pays Nearly $12 Million for 40-Unit Santa Barbara Apartment Property Amid Rent Control Uncertainty",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPN1h0bF83TmY5TVptT0JCS0d6d2wxMkdyRWNCemhVeWx2VlA1dWpyWUpvMkg3M0pfZGJvRGluOWpGZWE1dUhvZ2NBaXpyMWFVUEZPV0FtMzZzWlJOWjdLdkRMUWJHYWpyYVV0SUZ2MFZWMnhRV2JsX1ZxdThaZHdPeEdNNzdQWEIyMkZxOXZNbHJRZWF1MU1OX2duMjM4eU1reGZWTW4zdWRPT0R5UmxXTl9VMnp6ejdaUlUwQlFxeG5meklkc0JXd2tQNjZGa3dSaC1wY292ak5QMjhVOWsxYTduWkQ0SkE?oc=5",
-      "domain": "independent.com",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Discovery",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Rental housing / multifamily mentioned",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS"
-    },
-    {
       "state": "NJ",
       "state_name": "New Jersey",
       "locality": "Jersey City",
@@ -348,7 +334,8 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "NJ",
@@ -365,7 +352,8 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "MD",
@@ -384,6 +372,23 @@
       "source_tier": "C",
       "discovery_provider": "Google News RSS",
       "carried_forward": true
+    },
+    {
+      "state": "FL",
+      "state_name": "Florida",
+      "locality": "",
+      "published": "2026-11-12T08:00:00Z",
+      "title": "Florida progressive groups plan statewide rent control measure for 2028 ballot",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNnlacnJfbjhqMVR2SVBVTGM1cWktblJXS2RHOGZZX0NJU1BGM3hlMEF6c3p3MU5qRGZ6UlVicHd4V2wtOGhaYjNmVWdTSkJhZmxTOEhyRTRkUERRZ25Rbm1Rc2lKa0JONlB6TUlVU2lmSWJMNl9MRmdDWGJFV1hNYU5wS01BNjhZdzFodElPa3JOR0pUME9CT2lfQzd6RHVjakdpZVRnOA?oc=5",
+      "domain": "wlrn.org",
+      "source_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Proposed / Process",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
     },
     {
       "state": "CA",
@@ -417,7 +422,8 @@
       "direction_score": -1,
       "property_scope": "Rental housing / multifamily mentioned",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "NJ",
@@ -430,6 +436,24 @@
       "source_country": "United States",
       "type": "Rent Amount Control",
       "status": "Discovery",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
+    },
+    {
+      "state": "NJ",
+      "state_name": "New Jersey",
+      "locality": "Jersey City",
+      "published": "2026-11-09T08:00:00Z",
+      "title": "Op-Ed: The luxury rent control proposal in Jersey City is a vibe-based policy",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaGtQVUpVQnRibHdHMmFFZzR0bGZFaHB1a0g4X1NaNG55Uk8zazVNMkJjRUFDUWdWYzQ0QnJYdWtNa1d4V2tIVTNYcmFueW1tNTNRMldHT05EX1o4ZXB6TGxRV054VzlnN0hNWkdwSTVNdzY3cEtKOUlaZkYxNm9KaTBHeGM0YU03VTk3QWp0dW1CWTFaU0NpdmpKWVl1bi1aYzZSa0doZHN6QQ?oc=5",
+      "domain": "hudsoncountyview.com",
+      "source_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Proposed / Process",
       "direction": "Restrictive",
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
@@ -449,23 +473,6 @@
       "status": "Discovery",
       "direction": "Neutral",
       "direction_score": 0,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS"
-    },
-    {
-      "state": "NJ",
-      "state_name": "New Jersey",
-      "locality": "Jersey City",
-      "published": "2026-11-09T08:00:00Z",
-      "title": "Op-Ed: The luxury rent control proposal in Jersey City is a vibe-based policy",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaGtQVUpVQnRibHdHMmFFZzR0bGZFaHB1a0g4X1NaNG55Uk8zazVNMkJjRUFDUWdWYzQ0QnJYdWtNa1d4V2tIVTNYcmFueW1tNTNRMldHT05EX1o4ZXB6TGxRV054VzlnN0hNWkdwSTVNdzY3cEtKOUlaZkYxNm9KaTBHeGM0YU03VTk3QWp0dW1CWTFaU0NpdmpKWVl1bi1aYzZSa0doZHN6QQ?oc=5",
-      "domain": "hudsoncountyview.com",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Proposed / Process",
-      "direction": "Restrictive",
-      "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
       "discovery_provider": "Google News RSS"
@@ -660,7 +667,8 @@
       "direction_score": -1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "NY",
@@ -676,23 +684,6 @@
       "direction": "Neutral",
       "direction_score": 0,
       "property_scope": "Landlords / properties using covered pricing software",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS"
-    },
-    {
-      "state": "CA",
-      "state_name": "California",
-      "locality": "Berkeley",
-      "published": "2026-11-03T08:00:00Z",
-      "title": "Rent registry informing Berkeley housing policy hampered by voluntary landlord reporting system",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOQWNXZFpTc3ptb2taYTJJQndVY1lCUDNyLWhSMFN0dzJYZFNJbGo4d1BxUGZ4QW9haFdHZTBBYWxqN3lEajl3NmowbHExakNtOEtOQ3BKRmtoeHl2ZjhWVVVDclZKR0RpUjJzd1FjREJJQTd6TDJXaWpMM0ZYWXZuZVlBTzF5LWIxOEdyeUgzZkx3T0VMWWZ2WXcwNUtkSlZ4ak0zX2VKaWNPRklvenp2RkNLUUdHR3E3NkdhdWljdVUzbnhiNEpPd3V6UUtveWV5YmFpMHVwcE1wZDZENTVzQWVFMEtsZTN3M1hHR2c3bXJKcFY5VDJ1OEFHSWwzYW5uOW93aldJRnN5QXVoY1NqcXVIeWdHOFk?oc=5",
-      "domain": "dailycal.org",
-      "source_country": "United States",
-      "type": "Registry / Enforcement",
-      "status": "Enforcement / Administration",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Rental housing / multifamily mentioned",
       "source_tier": "C",
       "discovery_provider": "Google News RSS"
     },
@@ -731,6 +722,23 @@
       "discovery_provider": "Google News RSS"
     },
     {
+      "state": "CA",
+      "state_name": "California",
+      "locality": "Berkeley",
+      "published": "2026-11-03T08:00:00Z",
+      "title": "Rent registry informing Berkeley housing policy hampered by voluntary landlord reporting system",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOQWNXZFpTc3ptb2taYTJJQndVY1lCUDNyLWhSMFN0dzJYZFNJbGo4d1BxUGZ4QW9haFdHZTBBYWxqN3lEajl3NmowbHExakNtOEtOQ3BKRmtoeHl2ZjhWVVVDclZKR0RpUjJzd1FjREJJQTd6TDJXaWpMM0ZYWXZuZVlBTzF5LWIxOEdyeUgzZkx3T0VMWWZ2WXcwNUtkSlZ4ak0zX2VKaWNPRklvenp2RkNLUUdHR3E3NkdhdWljdVUzbnhiNEpPd3V6UUtveWV5YmFpMHVwcE1wZDZENTVzQWVFMEtsZTN3M1hHR2c3bXJKcFY5VDJ1OEFHSWwzYW5uOW93aldJRnN5QXVoY1NqcXVIeWdHOFk?oc=5",
+      "domain": "dailycal.org",
+      "source_country": "United States",
+      "type": "Registry / Enforcement",
+      "status": "Enforcement / Administration",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Rental housing / multifamily mentioned",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
+    {
       "state": "NJ",
       "state_name": "New Jersey",
       "locality": "Jersey City",
@@ -745,7 +753,8 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "RI",
@@ -762,7 +771,8 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "CA",
@@ -779,7 +789,8 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "CA",
@@ -841,23 +852,6 @@
       "title": "West Hollywood Council Meeting November 2 Takes Up Rent Stabilization and Cannabis Tax",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1leld4QTBLdFZhck90ZmpVaFhuUlptMkhnVzlvVkxUeHhzd3lzRFduSzJoeWE4a2tpbzNyV0RkczdHdE5kenllbEpYOFBOQUZtREN0WEo2MnFna1k3cnlJX1hmWGRHUW9JY0FRcWd4elF6T1E?oc=5",
       "domain": "wehoonline.com",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Discovery",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS"
-    },
-    {
-      "state": "CA",
-      "state_name": "California",
-      "locality": "",
-      "published": "2026-10-29T08:32:20Z",
-      "title": "Contemporary Information Corp – California Rent Control Laws",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSWlkRWtIRHFZZnJHMzIwb0pmVmRBTkdjQUhaQ0ozOUtLb2FFLVFHZmd5ZTNaWFBRTG5haG80bnhNbTUtWE9IU0F3TVlKNkt0MkVxTFJsamQ4SmNIUmVsakdaVmlScjExeWhFYUQ0UTJtMVhnSW1OckJRUUltRXcydDh1REVMWlBMYWVhSlhfSnhUY3hxVVQ1X2E3cnlzUQ?oc=5",
-      "domain": "newsanyway.com",
       "source_country": "United States",
       "type": "Rent Amount Control",
       "status": "Discovery",
@@ -930,23 +924,6 @@
       {
         "state": "CA",
         "state_name": "California",
-        "locality": "Oakland",
-        "published": "2026-11-16T08:00:00Z",
-        "title": "A mandatory rental registry could improve housing in Oakland, experts say",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRmVaM1RxSHBxMVZSeTRmZ1NNb3l6V2h1Unk3SEtQaWFQQVFEa3dBTkUyYWF2QXFoMXBYU3FoUXhhN3NaZ19zR2ZUeUtJNVowbHlldXAwdURGbXFWTDhCV3ZZcTFuRmlFSll4Ml82SXAxT1dGajQwUFNzekM3QnRPN3R4Um9mZ1BkT2xLQ1Q1SF9wYkVZWDc5N3pMZ0RoNE9jVnhoT0o2cHQwVlF1NGJseVVKUi1kdW16aHfSAb8BQVVfeXFMT01kTGM1Tlk0cTRxbmZvTGQ4cWUzZDJMSGYwaW4yWHpBcFE1RDBxX2lkOHpPWG42X0Z0SkV2RmhGUTkwdzRrS1IzODJDb2l5T1pmSTVWV3Z6TGlmSXVibGxnVUctZkJLLVlWaXdDTV8tYVFwMmsxR0phR0Q3S2JyTmxXZ3FiTnI4RHVOelppZ3BZcFNXNDJBbWFON1YwVGJtajJmODU5VDFjTVA1RzRmUUZMN05fd1hyVmxmZFlBNlU?oc=5",
-        "domain": "pittnews.com",
-        "source_country": "United States",
-        "type": "Registry / Enforcement",
-        "status": "Enforcement / Administration",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Registered rental units; ordinance-specific coverage",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
         "locality": "Santa Barbara",
         "published": "2026-11-16T08:00:00Z",
         "title": "Local Investor Pays Nearly $12 Million for 40-Unit Santa Barbara Apartment Property Amid Rent Control Uncertainty",
@@ -958,6 +935,23 @@
         "direction": "Restrictive",
         "direction_score": 1,
         "property_scope": "Rental housing / multifamily mentioned",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Oakland",
+        "published": "2026-11-16T08:00:00Z",
+        "title": "A mandatory rental registry could improve housing in Oakland, experts say",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRmVaM1RxSHBxMVZSeTRmZ1NNb3l6V2h1Unk3SEtQaWFQQVFEa3dBTkUyYWF2QXFoMXBYU3FoUXhhN3NaZ19zR2ZUeUtJNVowbHlldXAwdURGbXFWTDhCV3ZZcTFuRmlFSll4Ml82SXAxT1dGajQwUFNzekM3QnRPN3R4Um9mZ1BkT2xLQ1Q1SF9wYkVZWDc5N3pMZ0RoNE9jVnhoT0o2cHQwVlF1NGJseVVKUi1kdW16aHfSAb8BQVVfeXFMT01kTGM1Tlk0cTRxbmZvTGQ4cWUzZDJMSGYwaW4yWHpBcFE1RDBxX2lkOHpPWG42X0Z0SkV2RmhGUTkwdzRrS1IzODJDb2l5T1pmSTVWV3Z6TGlmSXVibGxnVUctZkJLLVlWaXdDTV8tYVFwMmsxR0phR0Q3S2JyTmxXZ3FiTnI4RHVOelppZ3BZcFNXNDJBbWFON1YwVGJtajJmODU5VDFjTVA1RzRmUUZMN05fd1hyVmxmZFlBNlU?oc=5",
+        "domain": "pittnews.com",
+        "source_country": "United States",
+        "type": "Registry / Enforcement",
+        "status": "Enforcement / Administration",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
         "discovery_provider": "Google News RSS"
       },
@@ -1098,24 +1092,8 @@
         "direction_score": -1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Berkeley",
-        "published": "2026-11-03T08:00:00Z",
-        "title": "Rent registry informing Berkeley housing policy hampered by voluntary landlord reporting system",
-        "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOQWNXZFpTc3ptb2taYTJJQndVY1lCUDNyLWhSMFN0dzJYZFNJbGo4d1BxUGZ4QW9haFdHZTBBYWxqN3lEajl3NmowbHExakNtOEtOQ3BKRmtoeHl2ZjhWVVVDclZKR0RpUjJzd1FjREJJQTd6TDJXaWpMM0ZYWXZuZVlBTzF5LWIxOEdyeUgzZkx3T0VMWWZ2WXcwNUtkSlZ4ak0zX2VKaWNPRklvenp2RkNLUUdHR3E3NkdhdWljdVUzbnhiNEpPd3V6UUtveWV5YmFpMHVwcE1wZDZENTVzQWVFMEtsZTN3M1hHR2c3bXJKcFY5VDJ1OEFHSWwzYW5uOW93aldJRnN5QXVoY1NqcXVIeWdHOFk?oc=5",
-        "domain": "dailycal.org",
-        "source_country": "United States",
-        "type": "Registry / Enforcement",
-        "status": "Enforcement / Administration",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Rental housing / multifamily mentioned",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "CA",
@@ -1154,6 +1132,23 @@
       {
         "state": "CA",
         "state_name": "California",
+        "locality": "Berkeley",
+        "published": "2026-11-03T08:00:00Z",
+        "title": "Rent registry informing Berkeley housing policy hampered by voluntary landlord reporting system",
+        "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOQWNXZFpTc3ptb2taYTJJQndVY1lCUDNyLWhSMFN0dzJYZFNJbGo4d1BxUGZ4QW9haFdHZTBBYWxqN3lEajl3NmowbHExakNtOEtOQ3BKRmtoeHl2ZjhWVVVDclZKR0RpUjJzd1FjREJJQTd6TDJXaWpMM0ZYWXZuZVlBTzF5LWIxOEdyeUgzZkx3T0VMWWZ2WXcwNUtkSlZ4ak0zX2VKaWNPRklvenp2RkNLUUdHR3E3NkdhdWljdVUzbnhiNEpPd3V6UUtveWV5YmFpMHVwcE1wZDZENTVzQWVFMEtsZTN3M1hHR2c3bXJKcFY5VDJ1OEFHSWwzYW5uOW93aldJRnN5QXVoY1NqcXVIeWdHOFk?oc=5",
+        "domain": "dailycal.org",
+        "source_country": "United States",
+        "type": "Registry / Enforcement",
+        "status": "Enforcement / Administration",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Rental housing / multifamily mentioned",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "CA",
+        "state_name": "California",
         "locality": "Salinas",
         "published": "2026-11-03T08:00:00Z",
         "title": "Despite a big-spending campaign by property owners, Salinas residents vote to keep rent stabilization.",
@@ -1166,7 +1161,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "CA",
@@ -1201,23 +1197,6 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "",
-        "published": "2026-10-29T08:32:20Z",
-        "title": "Contemporary Information Corp – California Rent Control Laws",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSWlkRWtIRHFZZnJHMzIwb0pmVmRBTkdjQUhaQ0ozOUtLb2FFLVFHZmd5ZTNaWFBRTG5haG80bnhNbTUtWE9IU0F3TVlKNkt0MkVxTFJsamQ4SmNIUmVsakdaVmlScjExeWhFYUQ0UTJtMVhnSW1OckJRUUltRXcydDh1REVMWlBMYWVhSlhfSnhUY3hxVVQ1X2E3cnlzUQ?oc=5",
-        "domain": "newsanyway.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
         "discovery_provider": "Google News RSS",
         "carried_forward": true
       }
@@ -1230,10 +1209,10 @@
         "state": "FL",
         "state_name": "Florida",
         "locality": "",
-        "published": "2026-11-22T08:00:00Z",
+        "published": "2026-11-12T08:00:00Z",
         "title": "Florida progressive groups plan statewide rent control measure for 2028 ballot",
-        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOcWdpV1VnWjZ6Uld6RmM4Y1FQaWhoY1Y4MUpvcFV2SFVLeEtCd2FOUlAzeDZiN2t5RGplcU9Md2ZabGllcmcyVFFKXzdmSDdpU1lUeEhTRW1ZZ2JFVUJCZmliTWljMWIwQ2N3NF84MVd1enlEdkxtYXJoRXhnbG56MThWa2oxU2hpQndQUDBJam1ENlliMmhHcnBYMV8zanAzdTJ3YWFkQWgxZjY4bnlSeG9ic3Q1RVdyTTlDQmRXYnJTQ2ZFOE5TSS15V0l6cTM4MExXdnFaMEdrN254eS1SYnJvUUJUUGp6VDNzbXZFQmVhS3VFSVBYNlBmUTh3QjBBWG9PSNIBigJBVV95cUxNb2RGMl9lRDI4eXN5QTdMaFlVQm5UWVJzTlAtSWRydWcxY3FOdi1yWVhMQ0lGZjJuQjNNcElrVVZ4VVVmOHBfX1lidjdIa3BMMFRoMXM5SnVCb0tOMDItM1hqWTJnNDI5T2gxVEYwY3Y0aVVVU3kyZi1aLWJYSTJRaVVpTUxjTDZHbDh0QnpxQk5oRjJoelQwTzhIQzR0NkRPUjJ1ODdBdmNkR1hKTjl0NWMzNmFmbnAzMmhldDdOeDJFVWZvcjhET2dYQXZNbkR2Wk9xcllMclY3dl91cEdZdHpGNHZUdjZTbmw1OXpHbmgzdktyUGIzeWpVZ0xzcHpEcnNib0Fhb0NwQQ?oc=5",
-        "domain": "miamitimesonline.com",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNnlacnJfbjhqMVR2SVBVTGM1cWktblJXS2RHOGZZX0NJU1BGM3hlMEF6c3p3MU5qRGZ6UlVicHd4V2wtOGhaYjNmVWdTSkJhZmxTOEhyRTRkUERRZ25Rbm1Rc2lKa0JONlB6TUlVU2lmSWJMNl9MRmdDWGJFV1hNYU5wS01BNjhZdzFodElPa3JOR0pUME9CT2lfQzd6RHVjakdpZVRnOA?oc=5",
+        "domain": "wlrn.org",
         "source_country": "United States",
         "type": "Rent Amount Control",
         "status": "Proposed / Process",
@@ -1269,7 +1248,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "ME",
@@ -1286,7 +1266,8 @@
         "direction_score": 1,
         "property_scope": "Mobile / manufactured housing",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "ME",
@@ -1474,7 +1455,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "NJ",
@@ -1491,7 +1473,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "NJ",
@@ -1508,7 +1491,8 @@
         "direction_score": -1,
         "property_scope": "Rental housing / multifamily mentioned",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "NJ",
@@ -1525,7 +1509,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "NJ",
@@ -1577,7 +1562,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       }
     ],
     "NM": [],
@@ -1724,7 +1710,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       }
     ],
     "SC": [],
@@ -1809,7 +1796,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "NJ",
@@ -1826,7 +1814,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "NJ",
@@ -1843,7 +1832,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "NJ",
@@ -1877,7 +1867,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       }
     ],
     "CA|Santa Monica": [
@@ -2261,7 +2252,8 @@
         "direction_score": -1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "CA",
@@ -2278,7 +2270,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       }
     ],
     "CA|West Hollywood": [
@@ -2297,12 +2290,13 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       }
     ]
   },
   "direction_counts": {
-    "Restrictive": 42,
+    "Restrictive": 41,
     "Easing": 5,
     "Neutral": 3
   },
@@ -2314,12 +2308,17 @@
       "google_news_rss": 4
     },
     "errors": 4,
-    "retained_articles": 50
+    "retained_articles": 49
   },
   "errors": [
     {
       "provider": "GDELT",
       "query": 4,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "provider": "GDELT",
+      "query": 2,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
@@ -2330,11 +2329,6 @@
     {
       "provider": "GDELT",
       "query": 3,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "provider": "GDELT",
-      "query": 2,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
