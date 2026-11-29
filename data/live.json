@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:20:17.284948Z",
+  "generated_at": "2026-11-29T07:42:41.134861Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
@@ -36,8 +36,7 @@
       "direction_score": 1,
       "property_scope": "Registered rental units; ordinance-specific coverage",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
+      "discovery_provider": "Google News RSS"
     },
     {
       "state": "CA",
@@ -123,7 +122,8 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "ME",
@@ -283,23 +283,6 @@
       "discovery_provider": "Google News RSS"
     },
     {
-      "state": "NY",
-      "state_name": "New York",
-      "locality": "",
-      "published": "2026-11-16T08:00:00Z",
-      "title": "Realpage’s New York lawsuit tests the limits of algorithmic rent-pricing bans",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWVJ5WG56V3Y0Rk9JWjhtdUhCUG10b3FBdVM3MHdaNHdaYU9pc1RQTlFuZXF4b0xlZ2VrNTliSm10MGQ0RW5tN2dIVEpPOVJtYkVSUHc1R01XU1A5ZHF3a184MW5pWFZrUlYwTW5XejdJZ1lVSHl6OVRiZFJoUDVBZUxHRzVKZmg4c2lqTTl0Zmt3clh1MlE?oc=5",
-      "domain": "multifamilydive.com",
-      "source_country": "United States",
-      "type": "Algorithmic Pricing",
-      "status": "Litigation",
-      "direction": "Neutral",
-      "direction_score": 0,
-      "property_scope": "Landlords / properties using covered pricing software",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS"
-    },
-    {
       "state": "CA",
       "state_name": "California",
       "locality": "Oakland",
@@ -313,6 +296,23 @@
       "direction": "Restrictive",
       "direction_score": 1,
       "property_scope": "Registered rental units; ordinance-specific coverage",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
+    {
+      "state": "NY",
+      "state_name": "New York",
+      "locality": "",
+      "published": "2026-11-16T08:00:00Z",
+      "title": "Realpage’s New York lawsuit tests the limits of algorithmic rent-pricing bans",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWVJ5WG56V3Y0Rk9JWjhtdUhCUG10b3FBdVM3MHdaNHdaYU9pc1RQTlFuZXF4b0xlZ2VrNTliSm10MGQ0RW5tN2dIVEpPOVJtYkVSUHc1R01XU1A5ZHF3a184MW5pWFZrUlYwTW5XejdJZ1lVSHl6OVRiZFJoUDVBZUxHRzVKZmg4c2lqTTl0Zmt3clh1MlE?oc=5",
+      "domain": "multifamilydive.com",
+      "source_country": "United States",
+      "type": "Algorithmic Pricing",
+      "status": "Litigation",
+      "direction": "Neutral",
+      "direction_score": 0,
+      "property_scope": "Landlords / properties using covered pricing software",
       "source_tier": "C",
       "discovery_provider": "Google News RSS"
     },
@@ -867,42 +867,6 @@
       "source_tier": "C",
       "discovery_provider": "Google News RSS",
       "carried_forward": true
-    },
-    {
-      "state": "CA",
-      "state_name": "California",
-      "locality": "Berkeley",
-      "published": "2026-10-29T07:00:00Z",
-      "title": "Pro-tenant progressives play musical chairs with Berkeley Rent Board seats",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPamd0QnBpN2pvUnhkUkRuMWRSS092M2MyUGZnTDFVUFpWTUdESHFWb084VFhLZV9IWmU4LXJnWkNOalBYLXliNFJQeW1ZbVl2alJaZDZ1cUJkMkt3OXg3dEFGMWlzUENUOGRfVEdldmxmSHpXLVpLWGZldTg4T2FIX19Kd2owNXVCdk5PT0ZpaWlMMHEzUUZKT1I1b19jVGJHaDhlYXBBUl9mMnBINWJUV1RNRlZPUFJLSXdMckNZam9uREtLQkRyWkJkUktnZkNvakpHeU83cTROUUkwT0xIOEFabUhvX2ZBYVNNRlNOd1J0S2kxd2pTUkFSbVBnbFJKb1hNS19n?oc=5",
-      "domain": "dailycal.org",
-      "source_country": "United States",
-      "type": "Tenant / Rental Policy",
-      "status": "Discovery",
-      "direction": "Neutral",
-      "direction_score": 0,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
-    },
-    {
-      "state": "NY",
-      "state_name": "New York",
-      "locality": "",
-      "published": "2026-10-29T07:00:00Z",
-      "title": "Federal Court Partially Blocks New York’s Algorithmic Rent-Pricing Law (Antitrust)",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcC1aLUlMZy1YRGo4M3hKbWtwWmk1LWoyeVBZTGdSSEo1UEFDeHhxUzQ3anhWbXkyaS1RYUpjeW5Bdkpnck9lM0wzeGxEZmFGS21LNkNoQlhHbGVnaTZ0UlhzcXlfYXZRME9GTVBVNXNlQTh4QUNzcmw5RU9vRUVhcWpvTGhDWlFTdUxPc0NvdG1UZjV2U2ZJekZHUW01OU1EMWxlTVdCNmNGRmEzZ0Q3VXN3ZVJSNW1IZkoyTlE4cm42bWtvZkM4eE1UVHRkcFJWVnVEREY1ZFVfLVFYM1pSOGxB?oc=5",
-      "domain": "lowenstein.com",
-      "source_country": "United States",
-      "type": "Algorithmic Pricing",
-      "status": "Litigation",
-      "direction": "Easing",
-      "direction_score": -1,
-      "property_scope": "Landlords / properties using covered pricing software",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
     }
   ],
   "state_feeds": {
@@ -926,8 +890,7 @@
         "direction_score": 1,
         "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
+        "discovery_provider": "Google News RSS"
       },
       {
         "state": "CA",
@@ -1257,24 +1220,6 @@
         "source_tier": "C",
         "discovery_provider": "Google News RSS",
         "carried_forward": true
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Berkeley",
-        "published": "2026-10-29T07:00:00Z",
-        "title": "Pro-tenant progressives play musical chairs with Berkeley Rent Board seats",
-        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPamd0QnBpN2pvUnhkUkRuMWRSS092M2MyUGZnTDFVUFpWTUdESHFWb084VFhLZV9IWmU4LXJnWkNOalBYLXliNFJQeW1ZbVl2alJaZDZ1cUJkMkt3OXg3dEFGMWlzUENUOGRfVEdldmxmSHpXLVpLWGZldTg4T2FIX19Kd2owNXVCdk5PT0ZpaWlMMHEzUUZKT1I1b19jVGJHaDhlYXBBUl9mMnBINWJUV1RNRlZPUFJLSXdMckNZam9uREtLQkRyWkJkUktnZkNvakpHeU83cTROUUkwT0xIOEFabUhvX2ZBYVNNRlNOd1J0S2kxd2pTUkFSbVBnbFJKb1hNS19n?oc=5",
-        "domain": "dailycal.org",
-        "source_country": "United States",
-        "type": "Tenant / Rental Policy",
-        "status": "Discovery",
-        "direction": "Neutral",
-        "direction_score": 0,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
       }
     ],
     "CO": [],
@@ -1494,7 +1439,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "NJ",
@@ -1737,24 +1683,6 @@
         "property_scope": "Landlords / properties using covered pricing software",
         "source_tier": "C",
         "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "NY",
-        "state_name": "New York",
-        "locality": "",
-        "published": "2026-10-29T07:00:00Z",
-        "title": "Federal Court Partially Blocks New York’s Algorithmic Rent-Pricing Law (Antitrust)",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcC1aLUlMZy1YRGo4M3hKbWtwWmk1LWoyeVBZTGdSSEo1UEFDeHhxUzQ3anhWbXkyaS1RYUpjeW5Bdkpnck9lM0wzeGxEZmFGS21LNkNoQlhHbGVnaTZ0UlhzcXlfYXZRME9GTVBVNXNlQTh4QUNzcmw5RU9vRUVhcWpvTGhDWlFTdUxPc0NvdG1UZjV2U2ZJekZHUW01OU1EMWxlTVdCNmNGRmEzZ0Q3VXN3ZVJSNW1IZkoyTlE4cm42bWtvZkM4eE1UVHRkcFJWVnVEREY1ZFVfLVFYM1pSOGxB?oc=5",
-        "domain": "lowenstein.com",
-        "source_country": "United States",
-        "type": "Algorithmic Pricing",
-        "status": "Litigation",
-        "direction": "Easing",
-        "direction_score": -1,
-        "property_scope": "Landlords / properties using covered pricing software",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
       }
     ],
     "NC": [],
@@ -1846,7 +1774,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "NJ",
@@ -1967,8 +1896,7 @@
         "direction_score": 1,
         "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
+        "discovery_provider": "Google News RSS"
       },
       {
         "state": "CA",
@@ -2257,24 +2185,6 @@
         "property_scope": "Rental housing / multifamily mentioned",
         "source_tier": "C",
         "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Berkeley",
-        "published": "2026-10-29T07:00:00Z",
-        "title": "Pro-tenant progressives play musical chairs with Berkeley Rent Board seats",
-        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPamd0QnBpN2pvUnhkUkRuMWRSS092M2MyUGZnTDFVUFpWTUdESHFWb084VFhLZV9IWmU4LXJnWkNOalBYLXliNFJQeW1ZbVl2alJaZDZ1cUJkMkt3OXg3dEFGMWlzUENUOGRfVEdldmxmSHpXLVpLWGZldTg4T2FIX19Kd2owNXVCdk5PT0ZpaWlMMHEzUUZKT1I1b19jVGJHaDhlYXBBUl9mMnBINWJUV1RNRlZPUFJLSXdMckNZam9uREtLQkRyWkJkUktnZkNvakpHeU83cTROUUkwT0xIOEFabUhvX2ZBYVNNRlNOd1J0S2kxd2pTUkFSbVBnbFJKb1hNS19n?oc=5",
-        "domain": "dailycal.org",
-        "source_country": "United States",
-        "type": "Tenant / Rental Policy",
-        "status": "Discovery",
-        "direction": "Neutral",
-        "direction_score": 0,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
       }
     ],
     "ME|Portland": [
@@ -2393,8 +2303,8 @@
   },
   "direction_counts": {
     "Restrictive": 42,
-    "Easing": 6,
-    "Neutral": 4
+    "Easing": 5,
+    "Neutral": 3
   },
   "health": {
     "queries": 8,
@@ -2404,9 +2314,14 @@
       "google_news_rss": 4
     },
     "errors": 4,
-    "retained_articles": 52
+    "retained_articles": 50
   },
   "errors": [
+    {
+      "provider": "GDELT",
+      "query": 4,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
     {
       "provider": "GDELT",
       "query": 1,
@@ -2420,11 +2335,6 @@
     {
       "provider": "GDELT",
       "query": 2,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "provider": "GDELT",
-      "query": 4,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
