@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T03:05:14.376114Z",
+  "generated_at": "2026-12-03T07:51:20.092220Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
@@ -36,7 +36,8 @@
       "direction_score": 1,
       "property_scope": "Registered rental units; ordinance-specific coverage",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "NJ",
@@ -333,7 +334,8 @@
       "direction_score": 1,
       "property_scope": "Registered rental units; ordinance-specific coverage",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "NJ",
@@ -460,6 +462,23 @@
       "carried_forward": true
     },
     {
+      "state": "CA",
+      "state_name": "California",
+      "locality": "",
+      "published": "2026-11-09T08:00:00Z",
+      "title": "Wrubel widens lead in District 1, ‘right to housing’ slate nears Rent Board sweep",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTlFQbFBld3l5M1pESkVTbnZFVGstaXphTEtJVFBvaGNnUlRZYmxHcW43bHJZUUMtOEFEdXJwNHJ3QWhsT2dPY3ZSSGJNcW9lcHFvNzBHS2c3UFNlZWUwY3dKdjhDRzVfWkFSZjZEelFtSkR6cXl0ZnRaWFk1azRTV1FKZm9RVENURFJQcHZpR0NUbjFVU21CcG93?oc=5",
+      "domain": "berkeleyside.org",
+      "source_country": "United States",
+      "type": "Tenant / Rental Policy",
+      "status": "Discovery",
+      "direction": "Neutral",
+      "direction_score": 0,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
+    {
       "state": "NJ",
       "state_name": "New Jersey",
       "locality": "Jersey City",
@@ -490,24 +509,6 @@
       "status": "Discovery",
       "direction": "Restrictive",
       "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
-    },
-    {
-      "state": "CA",
-      "state_name": "California",
-      "locality": "",
-      "published": "2026-11-09T08:00:00Z",
-      "title": "Wrubel widens lead in District 1, ‘right to housing’ slate nears Rent Board sweep",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTlFQbFBld3l5M1pESkVTbnZFVGstaXphTEtJVFBvaGNnUlRZYmxHcW43bHJZUUMtOEFEdXJwNHJ3QWhsT2dPY3ZSSGJNcW9lcHFvNzBHS2c3UFNlZWUwY3dKdjhDRzVfWkFSZjZEelFtSkR6cXl0ZnRaWFk1azRTV1FKZm9RVENURFJQcHZpR0NUbjFVU21CcG93?oc=5",
-      "domain": "berkeleyside.org",
-      "source_country": "United States",
-      "type": "Tenant / Rental Policy",
-      "status": "Discovery",
-      "direction": "Neutral",
-      "direction_score": 0,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
       "discovery_provider": "Google News RSS",
@@ -708,6 +709,23 @@
     {
       "state": "CA",
       "state_name": "California",
+      "locality": "Berkeley",
+      "published": "2026-11-03T08:00:00Z",
+      "title": "Rent registry informing Berkeley housing policy hampered by voluntary landlord reporting system",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOQWNXZFpTc3ptb2taYTJJQndVY1lCUDNyLWhSMFN0dzJYZFNJbGo4d1BxUGZ4QW9haFdHZTBBYWxqN3lEajl3NmowbHExakNtOEtOQ3BKRmtoeHl2ZjhWVVVDclZKR0RpUjJzd1FjREJJQTd6TDJXaWpMM0ZYWXZuZVlBTzF5LWIxOEdyeUgzZkx3T0VMWWZ2WXcwNUtkSlZ4ak0zX2VKaWNPRklvenp2RkNLUUdHR3E3NkdhdWljdVUzbnhiNEpPd3V6UUtveWV5YmFpMHVwcE1wZDZENTVzQWVFMEtsZTN3M1hHR2c3bXJKcFY5VDJ1OEFHSWwzYW5uOW93aldJRnN5QXVoY1NqcXVIeWdHOFk?oc=5",
+      "domain": "dailycal.org",
+      "source_country": "United States",
+      "type": "Registry / Enforcement",
+      "status": "Enforcement / Administration",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Rental housing / multifamily mentioned",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
+    {
+      "state": "CA",
+      "state_name": "California",
       "locality": "Santa Barbara",
       "published": "2026-11-03T08:00:00Z",
       "title": "Santa Barbara Residents Wary of Petition Against Rent Stabilization",
@@ -740,19 +758,19 @@
       "discovery_provider": "Google News RSS"
     },
     {
-      "state": "CA",
-      "state_name": "California",
-      "locality": "Berkeley",
+      "state": "RI",
+      "state_name": "Rhode Island",
+      "locality": "",
       "published": "2026-11-03T08:00:00Z",
-      "title": "Rent registry informing Berkeley housing policy hampered by voluntary landlord reporting system",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOQWNXZFpTc3ptb2taYTJJQndVY1lCUDNyLWhSMFN0dzJYZFNJbGo4d1BxUGZ4QW9haFdHZTBBYWxqN3lEajl3NmowbHExakNtOEtOQ3BKRmtoeHl2ZjhWVVVDclZKR0RpUjJzd1FjREJJQTd6TDJXaWpMM0ZYWXZuZVlBTzF5LWIxOEdyeUgzZkx3T0VMWWZ2WXcwNUtkSlZ4ak0zX2VKaWNPRklvenp2RkNLUUdHR3E3NkdhdWljdVUzbnhiNEpPd3V6UUtveWV5YmFpMHVwcE1wZDZENTVzQWVFMEtsZTN3M1hHR2c3bXJKcFY5VDJ1OEFHSWwzYW5uOW93aldJRnN5QXVoY1NqcXVIeWdHOFk?oc=5",
-      "domain": "dailycal.org",
+      "title": "Rent stabilization, Flock cameras on the mind of City Council candidate",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcl9MUGNGaThyeUdvY21IZmY3M1R1VDA3RTAybVBra3JKWXFlUjlUU2NKeC1MS0FUR203RkEtWTlLMk5nbHdZaHNMcGk3YURvOU92OVBUUHNLNHE5RGcxQWJSMk1MbWpIU0dpRWxpWlV3UjV3S0hTMkxXNWV3MWE2QkQ3YzlVSGhkeFIyYnVia1hpaE10S3NiTmh0OEpxZFJlNTFtUXhWVHVMWmV1czJXRWxhOC05dmc4WS16T0l4VVpQTXc5R0Y4UFlyOU1sOVJpRGREbF91TnA0aTV3QzFYZkhRVHUybGM5TXZtdmJsZW5BRXBCSnc?oc=5",
+      "domain": "providencejournal.com",
       "source_country": "United States",
-      "type": "Registry / Enforcement",
-      "status": "Enforcement / Administration",
+      "type": "Rent Amount Control",
+      "status": "Discovery",
       "direction": "Restrictive",
       "direction_score": 1,
-      "property_scope": "Rental housing / multifamily mentioned",
+      "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
       "discovery_provider": "Google News RSS"
     },
@@ -764,24 +782,6 @@
       "title": "LETTER: Jersey City’s ‘rent control laws hurt the small homeowner’",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNVJUeVk2NXNjeVlXYjBMQ3kzZktEc0cyWGEwYTNEeWtzeC1CNWpIOFZ3TnE1WEFoUFJuVHNWY1dNajNwTjlaRmlxd0dGSm5FNWtxWXdtMElfeGdZWGVyR0hpWEdDLVBzb3JtNXFwd2lISFpIN1VQREZYN0xNZVhiMXZ5NnUtZC1CQXRmcUtVNHk5NUw1OHh3?oc=5",
       "domain": "hudsoncountyview.com",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Discovery",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
-    },
-    {
-      "state": "RI",
-      "state_name": "Rhode Island",
-      "locality": "",
-      "published": "2026-11-03T08:00:00Z",
-      "title": "Rent stabilization, Flock cameras on the mind of City Council candidate",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcl9MUGNGaThyeUdvY21IZmY3M1R1VDA3RTAybVBra3JKWXFlUjlUU2NKeC1MS0FUR203RkEtWTlLMk5nbHdZaHNMcGk3YURvOU92OVBUUHNLNHE5RGcxQWJSMk1MbWpIU0dpRWxpWlV3UjV3S0hTMkxXNWV3MWE2QkQ3YzlVSGhkeFIyYnVia1hpaE10S3NiTmh0OEpxZFJlNTFtUXhWVHVMWmV1czJXRWxhOC05dmc4WS16T0l4VVpQTXc5R0Y4UFlyOU1sOVJpRGREbF91TnA0aTV3QzFYZkhRVHUybGM5TXZtdmJsZW5BRXBCSnc?oc=5",
-      "domain": "providencejournal.com",
       "source_country": "United States",
       "type": "Rent Amount Control",
       "status": "Discovery",
@@ -843,7 +843,8 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "NY",
@@ -860,7 +861,8 @@
       "direction_score": -1,
       "property_scope": "Landlords / properties using covered pricing software",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "CA",
@@ -902,7 +904,8 @@
         "direction_score": 1,
         "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "CA",
@@ -988,7 +991,8 @@
         "direction_score": 1,
         "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "CA",
@@ -1010,24 +1014,6 @@
       {
         "state": "CA",
         "state_name": "California",
-        "locality": "Berkeley",
-        "published": "2026-11-09T08:00:00Z",
-        "title": "Berkeley Heights Council to Discuss Rent Stabilization, Sewer Fees on Tuesday",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQTBDVk1lYlJiLVozSHFGZ3NHRzJ6aTZOdEMyVkhXV3NURWd5UklBb056SEsxMUNydlcyaXdmOWdiM1I4VWdBV18tQWtCX3psNklCVlZKdVFEOHZyTzl5T0pMRnhQelVOb1NONmUzMDZyeEJUVW4xelNnemdRZTZGSEZKRWszQTJBRU5WY3ZhNWVoUXluMldQRXB2TkVZejZGNjNocllnMVFXTmgzNTc5ZV9aUmpUOHZwalEwajl4SjF5ZjNUY05kWDNwUWtsaFJNa0dxOF9sU0h1NDNkQkNiaGNKN1BOQkE?oc=5",
-        "domain": "tapinto.net",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
         "locality": "",
         "published": "2026-11-09T08:00:00Z",
         "title": "Wrubel widens lead in District 1, ‘right to housing’ slate nears Rent Board sweep",
@@ -1038,6 +1024,23 @@
         "status": "Discovery",
         "direction": "Neutral",
         "direction_score": 0,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Berkeley",
+        "published": "2026-11-09T08:00:00Z",
+        "title": "Berkeley Heights Council to Discuss Rent Stabilization, Sewer Fees on Tuesday",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQTBDVk1lYlJiLVozSHFGZ3NHRzJ6aTZOdEMyVkhXV3NURWd5UklBb056SEsxMUNydlcyaXdmOWdiM1I4VWdBV18tQWtCX3psNklCVlZKdVFEOHZyTzl5T0pMRnhQelVOb1NONmUzMDZyeEJUVW4xelNnemdRZTZGSEZKRWszQTJBRU5WY3ZhNWVoUXluMldQRXB2TkVZejZGNjNocllnMVFXTmgzNTc5ZV9aUmpUOHZwalEwajl4SjF5ZjNUY05kWDNwUWtsaFJNa0dxOF9sU0h1NDNkQkNiaGNKN1BOQkE?oc=5",
+        "domain": "tapinto.net",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
         "discovery_provider": "Google News RSS",
@@ -1134,6 +1137,23 @@
       {
         "state": "CA",
         "state_name": "California",
+        "locality": "Berkeley",
+        "published": "2026-11-03T08:00:00Z",
+        "title": "Rent registry informing Berkeley housing policy hampered by voluntary landlord reporting system",
+        "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOQWNXZFpTc3ptb2taYTJJQndVY1lCUDNyLWhSMFN0dzJYZFNJbGo4d1BxUGZ4QW9haFdHZTBBYWxqN3lEajl3NmowbHExakNtOEtOQ3BKRmtoeHl2ZjhWVVVDclZKR0RpUjJzd1FjREJJQTd6TDJXaWpMM0ZYWXZuZVlBTzF5LWIxOEdyeUgzZkx3T0VMWWZ2WXcwNUtkSlZ4ak0zX2VKaWNPRklvenp2RkNLUUdHR3E3NkdhdWljdVUzbnhiNEpPd3V6UUtveWV5YmFpMHVwcE1wZDZENTVzQWVFMEtsZTN3M1hHR2c3bXJKcFY5VDJ1OEFHSWwzYW5uOW93aldJRnN5QXVoY1NqcXVIeWdHOFk?oc=5",
+        "domain": "dailycal.org",
+        "source_country": "United States",
+        "type": "Registry / Enforcement",
+        "status": "Enforcement / Administration",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Rental housing / multifamily mentioned",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "CA",
+        "state_name": "California",
         "locality": "Santa Barbara",
         "published": "2026-11-03T08:00:00Z",
         "title": "Santa Barbara Residents Wary of Petition Against Rent Stabilization",
@@ -1162,23 +1182,6 @@
         "direction": "Restrictive",
         "direction_score": 1,
         "property_scope": "Mobile / manufactured housing",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Berkeley",
-        "published": "2026-11-03T08:00:00Z",
-        "title": "Rent registry informing Berkeley housing policy hampered by voluntary landlord reporting system",
-        "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOQWNXZFpTc3ptb2taYTJJQndVY1lCUDNyLWhSMFN0dzJYZFNJbGo4d1BxUGZ4QW9haFdHZTBBYWxqN3lEajl3NmowbHExakNtOEtOQ3BKRmtoeHl2ZjhWVVVDclZKR0RpUjJzd1FjREJJQTd6TDJXaWpMM0ZYWXZuZVlBTzF5LWIxOEdyeUgzZkx3T0VMWWZ2WXcwNUtkSlZ4ak0zX2VKaWNPRklvenp2RkNLUUdHR3E3NkdhdWljdVUzbnhiNEpPd3V6UUtveWV5YmFpMHVwcE1wZDZENTVzQWVFMEtsZTN3M1hHR2c3bXJKcFY5VDJ1OEFHSWwzYW5uOW93aldJRnN5QXVoY1NqcXVIeWdHOFk?oc=5",
-        "domain": "dailycal.org",
-        "source_country": "United States",
-        "type": "Registry / Enforcement",
-        "status": "Enforcement / Administration",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Rental housing / multifamily mentioned",
         "source_tier": "C",
         "discovery_provider": "Google News RSS"
       },
@@ -1687,7 +1690,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "NY",
@@ -1704,7 +1708,8 @@
         "direction_score": -1,
         "property_scope": "Landlords / properties using covered pricing software",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       }
     ],
     "NC": [],
@@ -1746,8 +1751,7 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
+        "discovery_provider": "Google News RSS"
       }
     ],
     "SC": [],
@@ -1780,7 +1784,8 @@
         "direction_score": 1,
         "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       }
     ],
     "NJ|Jersey City": [
@@ -2014,7 +2019,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       }
     ],
     "MD|Frederick": [
@@ -2142,7 +2148,8 @@
         "direction_score": 1,
         "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "CA",
