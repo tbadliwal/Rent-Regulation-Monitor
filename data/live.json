@@ -1,9 +1,60 @@
 {
-  "generated_at": "2026-12-04T08:03:25.014625Z",
+  "generated_at": "2026-12-04T21:00:03.294201Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
   "articles": [
+    {
+      "state": "AZ",
+      "state_name": "Arizona",
+      "locality": "",
+      "published": "2026-12-04T18:59:00Z",
+      "title": "South Tucson leaders vote to fight Arizona rent control ban",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMmZkekN0aEcwcUlLQVFPYXd6SlhKV2hEVEpIOGVSM05TZUlYcWY2Z2d0di1iS3h2bVZWdEkwS0RVR0FFZTMyTW9idXRhMW8tLWpIVjVNMVdlSm1VQkVxcDg3Q0lOV3YtcGFqajNTSlVhSG1ZVDhRTUxnNk00Z0pzaHFRZlJwblZ6cjduT055NV9lVk1yY3lFS29LcGZjUUdxNjQ3ZFZMZEJkTDRWQTJPbkd6eXRBOG43Ull0SWtKTzNVOGYwQmFGcGJYS3l1NkVsbklSbTJXcXE?oc=5",
+      "domain": "kvoa.com",
+      "source_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Proposed / Process",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
+    {
+      "state": "NY",
+      "state_name": "New York",
+      "locality": "",
+      "published": "2026-12-04T09:55:16Z",
+      "title": "Mamdani’s Rent Control Fairy Tale Is Bad News for New York — But He Keeps Telling It",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcW80UkVaU0Z0T0RsZ05WQjYtaXZ0aUNDTTY0YjZyb1hSNXRBZXZ2R1djODFteGc4dzBFZFBsVjI2alhzX2pQTjVBQnltN1dLS3YwRXoxLXBCc1ZBU1poaC1SVEhGNG5qX0hvdXZlVXg5djBTRFFoQmJodWpEMXh4SHVlZU9KeWpMRzJVbW94QXNTVDVHUnpUWDFlbE5FV1dhTVM1cQ?oc=5",
+      "domain": "cato.org",
+      "source_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Discovery",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
+    {
+      "state": "CA",
+      "state_name": "California",
+      "locality": "Pasadena",
+      "published": "2026-12-03T16:45:27Z",
+      "title": "Pasadena’s Rent Stabilization Department Ended Its Fiscal Year In the Black for the First Time \n\nPasadena’s Rent Stabilization Department finished the 2026 fiscal year with a positive cash position for the first time since it was created in December 2023, according to a budget update prepared for the Pasadena Rental Housing Board’s meeting Thursday, Dec. 3. \n---> https://pasadenanow.com/main/pasadenas-rent-stabilization-department-ended-its-fiscal-year-in-the-black-for-the-first-time",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbmVSNUxteXFWemJFcVlNV2JVaUlNRElzUjBxNTNheWVRTnhqMGhkajVEY1BUMTUxWnppazlDVXVhSktreVFaTGcwdHJqWXRrRnFJNzRhWHA4M2ZfMkl0azRSOG40R3owYU43b0thMlpmdkxlTnVjOEtLNi1KRktQSzdRN2duWUh5clc4OTRNX1oxR011RjZsdDZCaVRpTDBydGFiQlRlNUs2QzNHYWd2T0ctX2hqYnRIb0o3S1NEeXNfU3VGYWtNT0pNTXNodUlnRGhNWmNZVld6VDg?oc=5",
+      "domain": "facebook.com",
+      "source_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Discovery",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
     {
       "state": "CA",
       "state_name": "California",
@@ -29,23 +80,6 @@
       "title": "Pasadena’s Rent Stabilization Department Ended Its Fiscal Year In the Black for the First Time",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZEtLMTlsMEI3UUJNeXF1ODNtRXZBeEFfR3VfNmFCdzVUZzVSQTQ3N09XYUU5c0pHczA1SkNlZzdKc1ltakJpN3E5U0JHRVVyWk9IVUlNOFZXLWt6XzVQOGg4UWx4SDNzSUp1aU50VjVDbTN1MFkyYWhtRExNUXd0VEJwa0xaWHdCZFltcXVuOG5kRTczMVAwWm5LX04zendPbUdLQkN4S0VvcnFEb0ZoVFFKOEM2YTJ1alc2Nk14VQ?oc=5",
       "domain": "pasadenanow.com",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Discovery",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS"
-    },
-    {
-      "state": "NY",
-      "state_name": "New York",
-      "locality": "",
-      "published": "2026-12-02T18:04:52Z",
-      "title": "Mamdani’s Rent Control Fairy Tale Is Bad News for New York — But He Keeps Telling It",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcW80UkVaU0Z0T0RsZ05WQjYtaXZ0aUNDTTY0YjZyb1hSNXRBZXZ2R1djODFteGc4dzBFZFBsVjI2alhzX2pQTjVBQnltN1dLS3YwRXoxLXBCc1ZBU1poaC1SVEhGNG5qX0hvdXZlVXg5djBTRFFoQmJodWpEMXh4SHVlZU9KeWpMRzJVbW94QXNTVDVHUnpUWDFlbE5FV1dhTVM1cQ?oc=5",
-      "domain": "cato.org",
       "source_country": "United States",
       "type": "Rent Amount Control",
       "status": "Discovery",
@@ -89,23 +123,6 @@
       "source_tier": "C",
       "discovery_provider": "Google News RSS",
       "carried_forward": true
-    },
-    {
-      "state": "NJ",
-      "state_name": "New Jersey",
-      "locality": "Jersey City",
-      "published": "2026-11-25T08:00:00Z",
-      "title": "A rush to rent control in Jersey City ends in a setback for DSA council members",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcFp3Y25ORFFoWjd3QjlLNW9sMzd3ZkpmNlZqTGt4aEpObDJJSEhJQm9nQUVycEF2dEFITExlTlZ5OGd0Q0xKd1FHaENfVE1kUUdHeWE0bmZDZEJqWXZWUVp6Q3QwNzVmdjI5VWN5UWlXaE9obzloNVE2bVk4Q1hVU212cnFwdzE5ZkZDWWZNTzl2LWpzd0xPWEtZdWVVTFVSd241YWI5TGprZw?oc=5",
-      "domain": "gothamist.com",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Discovery",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS"
     },
     {
       "state": "CA",
@@ -162,24 +179,6 @@
       "carried_forward": true
     },
     {
-      "state": "ME",
-      "state_name": "Maine",
-      "locality": "",
-      "published": "2026-11-24T01:47:00Z",
-      "title": "Maine lot-rent cap proposal excludes widow, 82, who says a $50 hike could put essentials at risk",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVmtIc1FleURyNThUTVI0Wi1iWVl1TEE0NFR3bXpld0dmd3liM0hVWUFnZGRtQ284X2NSRXlfQXYtdG90cm8tWU1QYXlvWHZkVG45b2hzMjFheW5uZklhZjZWV0RtbjVQaG9VN2E2cEM2NzJBUWx4b3kxdFkyUkRsQXV3cG9aMTUx?oc=5",
-      "domain": "yahoo.com",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Proposed / Process",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
-    },
-    {
       "state": "NJ",
       "state_name": "New Jersey",
       "locality": "Jersey City",
@@ -200,7 +199,7 @@
       "state": "ME",
       "state_name": "Maine",
       "locality": "",
-      "published": "2026-11-23T06:00:00Z",
+      "published": "2026-11-23T08:00:00Z",
       "title": "Most Lewiston mobile home residents wouldn’t be covered by the city’s proposed rent cap",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTHJSRE0wZDVHemkxTDhJdF9ldlFjNi1ieV9US3FQTjhqNWg5RWl3YkRmZTNlYnZ2c2lnLXRRRnlzLURkT0pPQ0lfYUx6OFljU0lrUmtWMGNPaGZVaHpsbXRyTnhMNjh6WUp1d1lEcE00TlZsSzhXb200QWoxUjdDTWwxWUVBZF9KT0ZDTy1QNWJKclNsb2R4Y3J6WjVBYVJEd2dlbzdKQkF0LWVaOEE?oc=5",
       "domain": "bangordailynews.com",
@@ -211,8 +210,41 @@
       "direction_score": 1,
       "property_scope": "Mobile / manufactured housing",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
+      "discovery_provider": "Google News RSS"
+    },
+    {
+      "state": "ME",
+      "state_name": "Maine",
+      "locality": "",
+      "published": "2026-11-23T08:00:00Z",
+      "title": "Maine lot-rent cap proposal excludes widow, 82, who says a $50 hike could put essentials at risk",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVmtIc1FleURyNThUTVI0Wi1iWVl1TEE0NFR3bXpld0dmd3liM0hVWUFnZGRtQ284X2NSRXlfQXYtdG90cm8tWU1QYXlvWHZkVG45b2hzMjFheW5uZklhZjZWV0RtbjVQaG9VN2E2cEM2NzJBUWx4b3kxdFkyUkRsQXV3cG9aMTUx?oc=5",
+      "domain": "yahoo.com",
+      "source_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Proposed / Process",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
+    {
+      "state": "NJ",
+      "state_name": "New Jersey",
+      "locality": "Jersey City",
+      "published": "2026-11-22T17:40:59Z",
+      "title": "A rush to rent control in Jersey City ends in a setback for DSA council members",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcFp3Y25ORFFoWjd3QjlLNW9sMzd3ZkpmNlZqTGt4aEpObDJJSEhJQm9nQUVycEF2dEFITExlTlZ5OGd0Q0xKd1FHaENfVE1kUUdHeWE0bmZDZEJqWXZWUVp6Q3QwNzVmdjI5VWN5UWlXaE9obzloNVE2bVk4Q1hVU212cnFwdzE5ZkZDWWZNTzl2LWpzd0xPWEtZdWVVTFVSd241YWI5TGprZw?oc=5",
+      "domain": "gothamist.com",
+      "source_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Discovery",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
     },
     {
       "state": "MD",
@@ -222,24 +254,6 @@
       "title": "UG must respect Rent Control’s authority – Frederick Opoku",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN09ZQXhFdWFCZVQ2eHBjQXZJT2piaVRsTDFnWkRJUFpBcXJ5X3o0amFGS3JxdW5oUjBRaEhvSDZVX21fam5MVEhkbnpzVGVkcnEtZVR2bVI0SjN1VzhsNk1NZVJMS0hVZnhManE5czNQYVpVV29hSC1tb0dWeWEtQUFhc2dkUXhP?oc=5",
       "domain": "mynewsgh.com",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Discovery",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
-    },
-    {
-      "state": "US",
-      "state_name": "United States",
-      "locality": "",
-      "published": "2026-11-21T10:33:26Z",
-      "title": "Rent Control to deploy 2,000 task force officers nationwide in 2027",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTmtibnNwMlVmT0E1ejJVYlBLcV9yME9GQ1E2TU9fSGJWZkFlcEpkQmhwMVMxUDcwdFdGS3NGQVY0TmhLWVBmRUVyRnFMQWhEYzdQNlFOYjVUQ3FlcnltTVU3QWswdWdNUXpzQ3dYdi0yUE1icHE1QVY0bjJvMWk3c2g3X1hONnFqZ1k4RUZSZ3hVczVabE50Ujln?oc=5",
-      "domain": "adomonline.com",
       "source_country": "United States",
       "type": "Rent Amount Control",
       "status": "Discovery",
@@ -265,8 +279,24 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
+      "discovery_provider": "Google News RSS"
+    },
+    {
+      "state": "US",
+      "state_name": "United States",
+      "locality": "",
+      "published": "2026-11-21T08:00:00Z",
+      "title": "Rent Control to deploy 2,000 task force officers nationwide in 2027",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTmtibnNwMlVmT0E1ejJVYlBLcV9yME9GQ1E2TU9fSGJWZkFlcEpkQmhwMVMxUDcwdFdGS3NGQVY0TmhLWVBmRUVyRnFMQWhEYzdQNlFOYjVUQ3FlcnltTVU3QWswdWdNUXpzQ3dYdi0yUE1icHE1QVY0bjJvMWk3c2g3X1hONnFqZ1k4RUZSZ3hVczVabE50Ujln?oc=5",
+      "domain": "adomonline.com",
+      "source_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Discovery",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
     },
     {
       "state": "NJ",
@@ -358,23 +388,6 @@
     {
       "state": "CA",
       "state_name": "California",
-      "locality": "Oakland",
-      "published": "2026-11-16T08:00:00Z",
-      "title": "A mandatory rental registry could improve housing in Oakland, experts say",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRmVaM1RxSHBxMVZSeTRmZ1NNb3l6V2h1Unk3SEtQaWFQQVFEa3dBTkUyYWF2QXFoMXBYU3FoUXhhN3NaZ19zR2ZUeUtJNVowbHlldXAwdURGbXFWTDhCV3ZZcTFuRmlFSll4Ml82SXAxT1dGajQwUFNzekM3QnRPN3R4Um9mZ1BkT2xLQ1Q1SF9wYkVZWDc5N3pMZ0RoNE9jVnhoT0o2cHQwVlF1NGJseVVKUi1kdW16aHfSAb8BQVVfeXFMT01kTGM1Tlk0cTRxbmZvTGQ4cWUzZDJMSGYwaW4yWHpBcFE1RDBxX2lkOHpPWG42X0Z0SkV2RmhGUTkwdzRrS1IzODJDb2l5T1pmSTVWV3Z6TGlmSXVibGxnVUctZkJLLVlWaXdDTV8tYVFwMmsxR0phR0Q3S2JyTmxXZ3FiTnI4RHVOelppZ3BZcFNXNDJBbWFON1YwVGJtajJmODU5VDFjTVA1RzRmUUZMN05fd1hyVmxmZFlBNlU?oc=5",
-      "domain": "pittnews.com",
-      "source_country": "United States",
-      "type": "Registry / Enforcement",
-      "status": "Enforcement / Administration",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Registered rental units; ordinance-specific coverage",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS"
-    },
-    {
-      "state": "CA",
-      "state_name": "California",
       "locality": "Santa Barbara",
       "published": "2026-11-16T08:00:00Z",
       "title": "Local Investor Pays Nearly $12 Million for 40-Unit Santa Barbara Apartment Property Amid Rent Control Uncertainty",
@@ -407,6 +420,24 @@
       "discovery_provider": "Google News RSS"
     },
     {
+      "state": "CA",
+      "state_name": "California",
+      "locality": "Oakland",
+      "published": "2026-11-16T08:00:00Z",
+      "title": "A mandatory rental registry could improve housing in Oakland, experts say",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRmVaM1RxSHBxMVZSeTRmZ1NNb3l6V2h1Unk3SEtQaWFQQVFEa3dBTkUyYWF2QXFoMXBYU3FoUXhhN3NaZ19zR2ZUeUtJNVowbHlldXAwdURGbXFWTDhCV3ZZcTFuRmlFSll4Ml82SXAxT1dGajQwUFNzekM3QnRPN3R4Um9mZ1BkT2xLQ1Q1SF9wYkVZWDc5N3pMZ0RoNE9jVnhoT0o2cHQwVlF1NGJseVVKUi1kdW16aHfSAb8BQVVfeXFMT01kTGM1Tlk0cTRxbmZvTGQ4cWUzZDJMSGYwaW4yWHpBcFE1RDBxX2lkOHpPWG42X0Z0SkV2RmhGUTkwdzRrS1IzODJDb2l5T1pmSTVWV3Z6TGlmSXVibGxnVUctZkJLLVlWaXdDTV8tYVFwMmsxR0phR0Q3S2JyTmxXZ3FiTnI4RHVOelppZ3BZcFNXNDJBbWFON1YwVGJtajJmODU5VDFjTVA1RzRmUUZMN05fd1hyVmxmZFlBNlU?oc=5",
+      "domain": "pittnews.com",
+      "source_country": "United States",
+      "type": "Registry / Enforcement",
+      "status": "Enforcement / Administration",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Registered rental units; ordinance-specific coverage",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
+    },
+    {
       "state": "NJ",
       "state_name": "New Jersey",
       "locality": "Jersey City",
@@ -421,8 +452,7 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
+      "discovery_provider": "Google News RSS"
     },
     {
       "state": "MD",
@@ -491,8 +521,7 @@
       "direction_score": -1,
       "property_scope": "Rental housing / multifamily mentioned",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
+      "discovery_provider": "Google News RSS"
     },
     {
       "state": "NJ",
@@ -507,24 +536,6 @@
       "status": "Discovery",
       "direction": "Restrictive",
       "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
-    },
-    {
-      "state": "CA",
-      "state_name": "California",
-      "locality": "",
-      "published": "2026-11-09T08:00:00Z",
-      "title": "Wrubel widens lead in District 1, ‘right to housing’ slate nears Rent Board sweep",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTlFQbFBld3l5M1pESkVTbnZFVGstaXphTEtJVFBvaGNnUlRZYmxHcW43bHJZUUMtOEFEdXJwNHJ3QWhsT2dPY3ZSSGJNcW9lcHFvNzBHS2c3UFNlZWUwY3dKdjhDRzVfWkFSZjZEelFtSkR6cXl0ZnRaWFk1azRTV1FKZm9RVENURFJQcHZpR0NUbjFVU21CcG93?oc=5",
-      "domain": "berkeleyside.org",
-      "source_country": "United States",
-      "type": "Tenant / Rental Policy",
-      "status": "Discovery",
-      "direction": "Neutral",
-      "direction_score": 0,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
       "discovery_provider": "Google News RSS"
@@ -544,8 +555,7 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
+      "discovery_provider": "Google News RSS"
     },
     {
       "state": "CA",
@@ -562,8 +572,24 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
+      "discovery_provider": "Google News RSS"
+    },
+    {
+      "state": "CA",
+      "state_name": "California",
+      "locality": "",
+      "published": "2026-11-09T08:00:00Z",
+      "title": "Wrubel widens lead in District 1, ‘right to housing’ slate nears Rent Board sweep",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTlFQbFBld3l5M1pESkVTbnZFVGstaXphTEtJVFBvaGNnUlRZYmxHcW43bHJZUUMtOEFEdXJwNHJ3QWhsT2dPY3ZSSGJNcW9lcHFvNzBHS2c3UFNlZWUwY3dKdjhDRzVfWkFSZjZEelFtSkR6cXl0ZnRaWFk1azRTV1FKZm9RVENURFJQcHZpR0NUbjFVU21CcG93?oc=5",
+      "domain": "berkeleyside.org",
+      "source_country": "United States",
+      "type": "Tenant / Rental Policy",
+      "status": "Discovery",
+      "direction": "Neutral",
+      "direction_score": 0,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
     },
     {
       "state": "ME",
@@ -765,9 +791,44 @@
   "state_feeds": {
     "AL": [],
     "AK": [],
-    "AZ": [],
+    "AZ": [
+      {
+        "state": "AZ",
+        "state_name": "Arizona",
+        "locality": "",
+        "published": "2026-12-04T18:59:00Z",
+        "title": "South Tucson leaders vote to fight Arizona rent control ban",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMmZkekN0aEcwcUlLQVFPYXd6SlhKV2hEVEpIOGVSM05TZUlYcWY2Z2d0di1iS3h2bVZWdEkwS0RVR0FFZTMyTW9idXRhMW8tLWpIVjVNMVdlSm1VQkVxcDg3Q0lOV3YtcGFqajNTSlVhSG1ZVDhRTUxnNk00Z0pzaHFRZlJwblZ6cjduT055NV9lVk1yY3lFS29LcGZjUUdxNjQ3ZFZMZEJkTDRWQTJPbkd6eXRBOG43Ull0SWtKTzNVOGYwQmFGcGJYS3l1NkVsbklSbTJXcXE?oc=5",
+        "domain": "kvoa.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Proposed / Process",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      }
+    ],
     "AR": [],
     "CA": [
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Pasadena",
+        "published": "2026-12-03T16:45:27Z",
+        "title": "Pasadena’s Rent Stabilization Department Ended Its Fiscal Year In the Black for the First Time \n\nPasadena’s Rent Stabilization Department finished the 2026 fiscal year with a positive cash position for the first time since it was created in December 2023, according to a budget update prepared for the Pasadena Rental Housing Board’s meeting Thursday, Dec. 3. \n---> https://pasadenanow.com/main/pasadenas-rent-stabilization-department-ended-its-fiscal-year-in-the-black-for-the-first-time",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbmVSNUxteXFWemJFcVlNV2JVaUlNRElzUjBxNTNheWVRTnhqMGhkajVEY1BUMTUxWnppazlDVXVhSktreVFaTGcwdHJqWXRrRnFJNzRhWHA4M2ZfMkl0azRSOG40R3owYU43b0thMlpmdkxlTnVjOEtLNi1KRktQSzdRN2duWUh5clc4OTRNX1oxR011RjZsdDZCaVRpTDBydGFiQlRlNUs2QzNHYWd2T0ctX2hqYnRIb0o3S1NEeXNfU3VGYWtNT0pNTXNodUlnRGhNWmNZVld6VDg?oc=5",
+        "domain": "facebook.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
       {
         "state": "CA",
         "state_name": "California",
@@ -893,23 +954,6 @@
       {
         "state": "CA",
         "state_name": "California",
-        "locality": "Oakland",
-        "published": "2026-11-16T08:00:00Z",
-        "title": "A mandatory rental registry could improve housing in Oakland, experts say",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRmVaM1RxSHBxMVZSeTRmZ1NNb3l6V2h1Unk3SEtQaWFQQVFEa3dBTkUyYWF2QXFoMXBYU3FoUXhhN3NaZ19zR2ZUeUtJNVowbHlldXAwdURGbXFWTDhCV3ZZcTFuRmlFSll4Ml82SXAxT1dGajQwUFNzekM3QnRPN3R4Um9mZ1BkT2xLQ1Q1SF9wYkVZWDc5N3pMZ0RoNE9jVnhoT0o2cHQwVlF1NGJseVVKUi1kdW16aHfSAb8BQVVfeXFMT01kTGM1Tlk0cTRxbmZvTGQ4cWUzZDJMSGYwaW4yWHpBcFE1RDBxX2lkOHpPWG42X0Z0SkV2RmhGUTkwdzRrS1IzODJDb2l5T1pmSTVWV3Z6TGlmSXVibGxnVUctZkJLLVlWaXdDTV8tYVFwMmsxR0phR0Q3S2JyTmxXZ3FiTnI4RHVOelppZ3BZcFNXNDJBbWFON1YwVGJtajJmODU5VDFjTVA1RzRmUUZMN05fd1hyVmxmZFlBNlU?oc=5",
-        "domain": "pittnews.com",
-        "source_country": "United States",
-        "type": "Registry / Enforcement",
-        "status": "Enforcement / Administration",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Registered rental units; ordinance-specific coverage",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
         "locality": "Santa Barbara",
         "published": "2026-11-16T08:00:00Z",
         "title": "Local Investor Pays Nearly $12 Million for 40-Unit Santa Barbara Apartment Property Amid Rent Control Uncertainty",
@@ -923,6 +967,24 @@
         "property_scope": "Rental housing / multifamily mentioned",
         "source_tier": "C",
         "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Oakland",
+        "published": "2026-11-16T08:00:00Z",
+        "title": "A mandatory rental registry could improve housing in Oakland, experts say",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRmVaM1RxSHBxMVZSeTRmZ1NNb3l6V2h1Unk3SEtQaWFQQVFEa3dBTkUyYWF2QXFoMXBYU3FoUXhhN3NaZ19zR2ZUeUtJNVowbHlldXAwdURGbXFWTDhCV3ZZcTFuRmlFSll4Ml82SXAxT1dGajQwUFNzekM3QnRPN3R4Um9mZ1BkT2xLQ1Q1SF9wYkVZWDc5N3pMZ0RoNE9jVnhoT0o2cHQwVlF1NGJseVVKUi1kdW16aHfSAb8BQVVfeXFMT01kTGM1Tlk0cTRxbmZvTGQ4cWUzZDJMSGYwaW4yWHpBcFE1RDBxX2lkOHpPWG42X0Z0SkV2RmhGUTkwdzRrS1IzODJDb2l5T1pmSTVWV3Z6TGlmSXVibGxnVUctZkJLLVlWaXdDTV8tYVFwMmsxR0phR0Q3S2JyTmxXZ3FiTnI4RHVOelppZ3BZcFNXNDJBbWFON1YwVGJtajJmODU5VDFjTVA1RzRmUUZMN05fd1hyVmxmZFlBNlU?oc=5",
+        "domain": "pittnews.com",
+        "source_country": "United States",
+        "type": "Registry / Enforcement",
+        "status": "Enforcement / Administration",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Registered rental units; ordinance-specific coverage",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "CA",
@@ -944,6 +1006,23 @@
       {
         "state": "CA",
         "state_name": "California",
+        "locality": "Berkeley",
+        "published": "2026-11-09T08:00:00Z",
+        "title": "Berkeley Heights Council to Discuss Rent Stabilization, Sewer Fees on Tuesday",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQTBDVk1lYlJiLVozSHFGZ3NHRzJ6aTZOdEMyVkhXV3NURWd5UklBb056SEsxMUNydlcyaXdmOWdiM1I4VWdBV18tQWtCX3psNklCVlZKdVFEOHZyTzl5T0pMRnhQelVOb1NONmUzMDZyeEJUVW4xelNnemdRZTZGSEZKRWszQTJBRU5WY3ZhNWVoUXluMldQRXB2TkVZejZGNjNocllnMVFXTmgzNTc5ZV9aUmpUOHZwalEwajl4SjF5ZjNUY05kWDNwUWtsaFJNa0dxOF9sU0h1NDNkQkNiaGNKN1BOQkE?oc=5",
+        "domain": "tapinto.net",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "CA",
+        "state_name": "California",
         "locality": "",
         "published": "2026-11-09T08:00:00Z",
         "title": "Wrubel widens lead in District 1, ‘right to housing’ slate nears Rent Board sweep",
@@ -957,24 +1036,6 @@
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
         "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Berkeley",
-        "published": "2026-11-09T08:00:00Z",
-        "title": "Berkeley Heights Council to Discuss Rent Stabilization, Sewer Fees on Tuesday",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQTBDVk1lYlJiLVozSHFGZ3NHRzJ6aTZOdEMyVkhXV3NURWd5UklBb056SEsxMUNydlcyaXdmOWdiM1I4VWdBV18tQWtCX3psNklCVlZKdVFEOHZyTzl5T0pMRnhQelVOb1NONmUzMDZyeEJUVW4xelNnemdRZTZGSEZKRWszQTJBRU5WY3ZhNWVoUXluMldQRXB2TkVZejZGNjNocllnMVFXTmgzNTc5ZV9aUmpUOHZwalEwajl4SjF5ZjNUY05kWDNwUWtsaFJNa0dxOF9sU0h1NDNkQkNiaGNKN1BOQkE?oc=5",
-        "domain": "tapinto.net",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
       },
       {
         "state": "CA",
@@ -1102,25 +1163,7 @@
         "state": "ME",
         "state_name": "Maine",
         "locality": "",
-        "published": "2026-11-24T01:47:00Z",
-        "title": "Maine lot-rent cap proposal excludes widow, 82, who says a $50 hike could put essentials at risk",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVmtIc1FleURyNThUTVI0Wi1iWVl1TEE0NFR3bXpld0dmd3liM0hVWUFnZGRtQ284X2NSRXlfQXYtdG90cm8tWU1QYXlvWHZkVG45b2hzMjFheW5uZklhZjZWV0RtbjVQaG9VN2E2cEM2NzJBUWx4b3kxdFkyUkRsQXV3cG9aMTUx?oc=5",
-        "domain": "yahoo.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Proposed / Process",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
-      },
-      {
-        "state": "ME",
-        "state_name": "Maine",
-        "locality": "",
-        "published": "2026-11-23T06:00:00Z",
+        "published": "2026-11-23T08:00:00Z",
         "title": "Most Lewiston mobile home residents wouldn’t be covered by the city’s proposed rent cap",
         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTHJSRE0wZDVHemkxTDhJdF9ldlFjNi1ieV9US3FQTjhqNWg5RWl3YkRmZTNlYnZ2c2lnLXRRRnlzLURkT0pPQ0lfYUx6OFljU0lrUmtWMGNPaGZVaHpsbXRyTnhMNjh6WUp1d1lEcE00TlZsSzhXb200QWoxUjdDTWwxWUVBZF9KT0ZDTy1QNWJKclNsb2R4Y3J6WjVBYVJEd2dlbzdKQkF0LWVaOEE?oc=5",
         "domain": "bangordailynews.com",
@@ -1131,8 +1174,24 @@
         "direction_score": 1,
         "property_scope": "Mobile / manufactured housing",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "ME",
+        "state_name": "Maine",
+        "locality": "",
+        "published": "2026-11-23T08:00:00Z",
+        "title": "Maine lot-rent cap proposal excludes widow, 82, who says a $50 hike could put essentials at risk",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVmtIc1FleURyNThUTVI0Wi1iWVl1TEE0NFR3bXpld0dmd3liM0hVWUFnZGRtQ284X2NSRXlfQXYtdG90cm8tWU1QYXlvWHZkVG45b2hzMjFheW5uZklhZjZWV0RtbjVQaG9VN2E2cEM2NzJBUWx4b3kxdFkyUkRsQXV3cG9aMTUx?oc=5",
+        "domain": "yahoo.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Proposed / Process",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
       },
       {
         "state": "ME",
@@ -1258,10 +1317,10 @@
         "state": "NJ",
         "state_name": "New Jersey",
         "locality": "Jersey City",
-        "published": "2026-11-25T08:00:00Z",
-        "title": "A rush to rent control in Jersey City ends in a setback for DSA council members",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcFp3Y25ORFFoWjd3QjlLNW9sMzd3ZkpmNlZqTGt4aEpObDJJSEhJQm9nQUVycEF2dEFITExlTlZ5OGd0Q0xKd1FHaENfVE1kUUdHeWE0bmZDZEJqWXZWUVp6Q3QwNzVmdjI5VWN5UWlXaE9obzloNVE2bVk4Q1hVU212cnFwdzE5ZkZDWWZNTzl2LWpzd0xPWEtZdWVVTFVSd241YWI5TGprZw?oc=5",
-        "domain": "gothamist.com",
+        "published": "2026-11-23T19:38:00Z",
+        "title": "Jersey City rent control push stalls as LeFrak strikes affordability deal",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOUNQaEpUbnNSZUxHeVdiUnBvQ2d2d3YwZktucDloanpkQk5lRkZnWDM2a0lBSFdpY1VUM3dFTURLR1ZhVlZ2MXFQV2VYV0l6bFE3cUhPY3hkVmRUWFd1YUp4MzRMOEZQYlZFS05OYmZHRTIzTHV2bVV4MTFoaGpiU3dpQnNwY2pQdGFDVjM1SVE1TXNpTUhkaXd1VFFGNDVCbWZZc0ZZa0djZ0Via3FMazZoYw?oc=5",
+        "domain": "therealdeal.com",
         "source_country": "United States",
         "type": "Rent Amount Control",
         "status": "Discovery",
@@ -1275,10 +1334,10 @@
         "state": "NJ",
         "state_name": "New Jersey",
         "locality": "Jersey City",
-        "published": "2026-11-23T19:38:00Z",
-        "title": "Jersey City rent control push stalls as LeFrak strikes affordability deal",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOUNQaEpUbnNSZUxHeVdiUnBvQ2d2d3YwZktucDloanpkQk5lRkZnWDM2a0lBSFdpY1VUM3dFTURLR1ZhVlZ2MXFQV2VYV0l6bFE3cUhPY3hkVmRUWFd1YUp4MzRMOEZQYlZFS05OYmZHRTIzTHV2bVV4MTFoaGpiU3dpQnNwY2pQdGFDVjM1SVE1TXNpTUhkaXd1VFFGNDVCbWZZc0ZZa0djZ0Via3FMazZoYw?oc=5",
-        "domain": "therealdeal.com",
+        "published": "2026-11-22T17:40:59Z",
+        "title": "A rush to rent control in Jersey City ends in a setback for DSA council members",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcFp3Y25ORFFoWjd3QjlLNW9sMzd3ZkpmNlZqTGt4aEpObDJJSEhJQm9nQUVycEF2dEFITExlTlZ5OGd0Q0xKd1FHaENfVE1kUUdHeWE0bmZDZEJqWXZWUVp6Q3QwNzVmdjI5VWN5UWlXaE9obzloNVE2bVk4Q1hVU212cnFwdzE5ZkZDWWZNTzl2LWpzd0xPWEtZdWVVTFVSd241YWI5TGprZw?oc=5",
+        "domain": "gothamist.com",
         "source_country": "United States",
         "type": "Rent Amount Control",
         "status": "Discovery",
@@ -1337,8 +1396,7 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
+        "discovery_provider": "Google News RSS"
       },
       {
         "state": "NJ",
@@ -1355,8 +1413,7 @@
         "direction_score": -1,
         "property_scope": "Rental housing / multifamily mentioned",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
+        "discovery_provider": "Google News RSS"
       },
       {
         "state": "NJ",
@@ -1373,8 +1430,7 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
+        "discovery_provider": "Google News RSS"
       },
       {
         "state": "NJ",
@@ -1391,8 +1447,7 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
+        "discovery_provider": "Google News RSS"
       },
       {
         "state": "NJ",
@@ -1419,7 +1474,7 @@
         "state": "NY",
         "state_name": "New York",
         "locality": "",
-        "published": "2026-12-02T18:04:52Z",
+        "published": "2026-12-04T09:55:16Z",
         "title": "Mamdani’s Rent Control Fairy Tale Is Bad News for New York — But He Keeps Telling It",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcW80UkVaU0Z0T0RsZ05WQjYtaXZ0aUNDTTY0YjZyb1hSNXRBZXZ2R1djODFteGc4dzBFZFBsVjI2alhzX2pQTjVBQnltN1dLS3YwRXoxLXBCc1ZBU1poaC1SVEhGNG5qX0hvdXZlVXg5djBTRFFoQmJodWpEMXh4SHVlZU9KeWpMRzJVbW94QXNTVDVHUnpUWDFlbE5FV1dhTVM1cQ?oc=5",
         "domain": "cato.org",
@@ -1526,6 +1581,60 @@
     "DC": []
   },
   "locality_feeds": {
+    "CA|Pasadena": [
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Pasadena",
+        "published": "2026-12-03T16:45:27Z",
+        "title": "Pasadena’s Rent Stabilization Department Ended Its Fiscal Year In the Black for the First Time \n\nPasadena’s Rent Stabilization Department finished the 2026 fiscal year with a positive cash position for the first time since it was created in December 2023, according to a budget update prepared for the Pasadena Rental Housing Board’s meeting Thursday, Dec. 3. \n---> https://pasadenanow.com/main/pasadenas-rent-stabilization-department-ended-its-fiscal-year-in-the-black-for-the-first-time",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbmVSNUxteXFWemJFcVlNV2JVaUlNRElzUjBxNTNheWVRTnhqMGhkajVEY1BUMTUxWnppazlDVXVhSktreVFaTGcwdHJqWXRrRnFJNzRhWHA4M2ZfMkl0azRSOG40R3owYU43b0thMlpmdkxlTnVjOEtLNi1KRktQSzdRN2duWUh5clc4OTRNX1oxR011RjZsdDZCaVRpTDBydGFiQlRlNUs2QzNHYWd2T0ctX2hqYnRIb0o3S1NEeXNfU3VGYWtNT0pNTXNodUlnRGhNWmNZVld6VDg?oc=5",
+        "domain": "facebook.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Pasadena",
+        "published": "2026-12-03T14:23:54Z",
+        "title": "Pasadena’s Rent Stabilization Department Ended Its Fiscal Year In the Black for the First Time",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZEtLMTlsMEI3UUJNeXF1ODNtRXZBeEFfR3VfNmFCdzVUZzVSQTQ3N09XYUU5c0pHczA1SkNlZzdKc1ltakJpN3E5U0JHRVVyWk9IVUlNOFZXLWt6XzVQOGg4UWx4SDNzSUp1aU50VjVDbTN1MFkyYWhtRExNUXd0VEJwa0xaWHdCZFltcXVuOG5kRTczMVAwWm5LX04zendPbUdLQkN4S0VvcnFEb0ZoVFFKOEM2YTJ1alc2Nk14VQ?oc=5",
+        "domain": "pasadenanow.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Pasadena",
+        "published": "2026-11-30T13:03:52Z",
+        "title": "Deadline Intel: Pasadena Rental Registry Software Proposals and the County’s First Property Tax Installment Both Come Due Dec. 10",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRzRyRmRMaWFKcmc4eE1JZVlVU0p3RDJjWXkzWjQycXVGSV9idTdkeDlwNFc1c3hILTRWMGJlYUtwNjRtVnhNaU91c1JqYWJZQllOSl9pU0N6NjVmRnRpZkl2SXpDWUVQZVFsaTgxclVzUGczY1BncnVqVVB6bnVES0k1aFVlZmtPT25wMl9uRm0xNzlUTFZmc2dieWFjZ2QyRVJ6VEVEYnU1bjNBLUNCM2NZRWxRREZ3OHJjLURlN19lU3NzTzF6SDRiUHhBQWc2Z19uT0VtQmRsV0RPVl9RUUxNb2tjZXZKWlBFQ2RnQ0wzRzJRUzlr?oc=5",
+        "domain": "pasadenanow.com",
+        "source_country": "United States",
+        "type": "Registry / Enforcement",
+        "status": "Proposed / Process",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Registered rental units; ordinance-specific coverage",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
+      }
+    ],
     "CA|Berkeley": [
       {
         "state": "CA",
@@ -1576,8 +1685,7 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
+        "discovery_provider": "Google News RSS"
       },
       {
         "state": "CA",
@@ -1593,43 +1701,6 @@
         "direction": "Restrictive",
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
-      }
-    ],
-    "CA|Pasadena": [
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Pasadena",
-        "published": "2026-12-03T14:23:54Z",
-        "title": "Pasadena’s Rent Stabilization Department Ended Its Fiscal Year In the Black for the First Time",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZEtLMTlsMEI3UUJNeXF1ODNtRXZBeEFfR3VfNmFCdzVUZzVSQTQ3N09XYUU5c0pHczA1SkNlZzdKc1ltakJpN3E5U0JHRVVyWk9IVUlNOFZXLWt6XzVQOGg4UWx4SDNzSUp1aU50VjVDbTN1MFkyYWhtRExNUXd0VEJwa0xaWHdCZFltcXVuOG5kRTczMVAwWm5LX04zendPbUdLQkN4S0VvcnFEb0ZoVFFKOEM2YTJ1alc2Nk14VQ?oc=5",
-        "domain": "pasadenanow.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Pasadena",
-        "published": "2026-11-30T13:03:52Z",
-        "title": "Deadline Intel: Pasadena Rental Registry Software Proposals and the County’s First Property Tax Installment Both Come Due Dec. 10",
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRzRyRmRMaWFKcmc4eE1JZVlVU0p3RDJjWXkzWjQycXVGSV9idTdkeDlwNFc1c3hILTRWMGJlYUtwNjRtVnhNaU91c1JqYWJZQllOSl9pU0N6NjVmRnRpZkl2SXpDWUVQZVFsaTgxclVzUGczY1BncnVqVVB6bnVES0k1aFVlZmtPT25wMl9uRm0xNzlUTFZmc2dieWFjZ2QyRVJ6VEVEYnU1bjNBLUNCM2NZRWxRREZ3OHJjLURlN19lU3NzTzF6SDRiUHhBQWc2Z19uT0VtQmRsV0RPVl9RUUxNb2tjZXZKWlBFQ2RnQ0wzRzJRUzlr?oc=5",
-        "domain": "pasadenanow.com",
-        "source_country": "United States",
-        "type": "Registry / Enforcement",
-        "status": "Proposed / Process",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
         "discovery_provider": "Google News RSS",
         "carried_forward": true
@@ -1666,130 +1737,6 @@
         "status": "Proposed / Process",
         "direction": "Easing",
         "direction_score": -1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
-      }
-    ],
-    "NJ|Jersey City": [
-      {
-        "state": "NJ",
-        "state_name": "New Jersey",
-        "locality": "Jersey City",
-        "published": "2026-11-25T08:00:00Z",
-        "title": "A rush to rent control in Jersey City ends in a setback for DSA council members",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcFp3Y25ORFFoWjd3QjlLNW9sMzd3ZkpmNlZqTGt4aEpObDJJSEhJQm9nQUVycEF2dEFITExlTlZ5OGd0Q0xKd1FHaENfVE1kUUdHeWE0bmZDZEJqWXZWUVp6Q3QwNzVmdjI5VWN5UWlXaE9obzloNVE2bVk4Q1hVU212cnFwdzE5ZkZDWWZNTzl2LWpzd0xPWEtZdWVVTFVSd241YWI5TGprZw?oc=5",
-        "domain": "gothamist.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "NJ",
-        "state_name": "New Jersey",
-        "locality": "Jersey City",
-        "published": "2026-11-23T19:38:00Z",
-        "title": "Jersey City rent control push stalls as LeFrak strikes affordability deal",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOUNQaEpUbnNSZUxHeVdiUnBvQ2d2d3YwZktucDloanpkQk5lRkZnWDM2a0lBSFdpY1VUM3dFTURLR1ZhVlZ2MXFQV2VYV0l6bFE3cUhPY3hkVmRUWFd1YUp4MzRMOEZQYlZFS05OYmZHRTIzTHV2bVV4MTFoaGpiU3dpQnNwY2pQdGFDVjM1SVE1TXNpTUhkaXd1VFFGNDVCbWZZc0ZZa0djZ0Via3FMazZoYw?oc=5",
-        "domain": "therealdeal.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "NJ",
-        "state_name": "New Jersey",
-        "locality": "Jersey City",
-        "published": "2026-11-21T01:05:40Z",
-        "title": "Jersey City Rent Control Rule Proposal a Cautionary Tale for NJ’s Economy",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTXFoUk8xM1BWMERfZlM4WWZJVGNLNmtLNVBUXzBJc1pxbDdITUZ2dDFFcDlQd0ZTMDVYTlZjQi1mSkFFbE53NWVUeUIxN3dMVm1HQzEyVlhCTnNqQ09DNlZzWWNDODNpemxnTjQ5VzJrWHdINUtGM1hGeWJ1ZV9wX0d4c0p5bnVNU2RtS1M1eGV5SkoxU3c?oc=5",
-        "domain": "njbia.org",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Proposed / Process",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "NJ",
-        "state_name": "New Jersey",
-        "locality": "Jersey City",
-        "published": "2026-11-16T08:00:00Z",
-        "title": "Jersey City Rejects Rent Control Expansion, Launches Parking Cameras + More November 2026 Updates",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VdWZDYVhUellBSTFXX2kxT0szOGVkY1BHb2J4Q2FTREREZFBjTWxIOWNzc2tJX3k5SExybUtwODhKdWNxWEhaRThEUVpaMGZzTXlUMVFIaGpEY1Q0UFhuOGhWWk10WmlrTERQcUtWMWxNZVU?oc=5",
-        "domain": "hobokengirl.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "NJ",
-        "state_name": "New Jersey",
-        "locality": "Jersey City",
-        "published": "2026-11-13T08:00:00Z",
-        "title": "Jersey City Council rejects proposal to expand rent control to luxury housing",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNENoRWJBanFrVW84X0hjTHAtWGNMZ1JVSS1OYjBvNWN2dmdWUmpabkdhNDZ3OXhiQUxsaldSR3dkSEMyc2VFRHZpRW5GNFdwMUg3YVhweGEyOW44Vi1VQmxwUTFMN2ptX0dyTG0xSlhwd0FQZG9CenotTWdwM25fWmVURTR6T1NPX0ptTi1ZNTRuck1qMnowMXVkc01FNDNCQzloNXdnMVc5b2s?oc=5",
-        "domain": "hudsoncountyview.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Proposed / Process",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
-      },
-      {
-        "state": "NJ",
-        "state_name": "New Jersey",
-        "locality": "Jersey City",
-        "published": "2026-11-10T08:00:00Z",
-        "title": "Jersey City Council reviews rent control expansion & Newport PILOT at caucus",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUF9OMTdyOER5UFVud1Jlb3BXZXZDa0RPTVppRk42VTRHOXVqalN4dWJtNWdnaTJBTUhHRzZvR2ZLMkFlLVYzb3VpWjhVb0s2TkY1Tng0aEpxTDZfM2RsT1dQOW9mS2ZQM0tLVmQ1RWxsck95M1psUHNuRWNUV212dFhuV3ZIb29vbWpEd0xGdGVTbURvOURjRGNLT1dqenFfeGRxWWxURQ?oc=5",
-        "domain": "hudsoncountyview.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
-      },
-      {
-        "state": "NJ",
-        "state_name": "New Jersey",
-        "locality": "Jersey City",
-        "published": "2026-11-09T08:00:00Z",
-        "title": "Op-Ed: The luxury rent control proposal in Jersey City is a vibe-based policy",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaGtQVUpVQnRibHdHMmFFZzR0bGZFaHB1a0g4X1NaNG55Uk8zazVNMkJjRUFDUWdWYzQ0QnJYdWtNa1d4V2tIVTNYcmFueW1tNTNRMldHT05EX1o4ZXB6TGxRV054VzlnN0hNWkdwSTVNdzY3cEtKOUlaZkYxNm9KaTBHeGM0YU03VTk3QWp0dW1CWTFaU0NpdmpKWVl1bi1aYzZSa0doZHN6QQ?oc=5",
-        "domain": "hudsoncountyview.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Proposed / Process",
-        "direction": "Restrictive",
-        "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
         "discovery_provider": "Google News RSS",
@@ -1852,6 +1799,127 @@
         "source_tier": "C",
         "discovery_provider": "Google News RSS",
         "carried_forward": true
+      }
+    ],
+    "NJ|Jersey City": [
+      {
+        "state": "NJ",
+        "state_name": "New Jersey",
+        "locality": "Jersey City",
+        "published": "2026-11-23T19:38:00Z",
+        "title": "Jersey City rent control push stalls as LeFrak strikes affordability deal",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOUNQaEpUbnNSZUxHeVdiUnBvQ2d2d3YwZktucDloanpkQk5lRkZnWDM2a0lBSFdpY1VUM3dFTURLR1ZhVlZ2MXFQV2VYV0l6bFE3cUhPY3hkVmRUWFd1YUp4MzRMOEZQYlZFS05OYmZHRTIzTHV2bVV4MTFoaGpiU3dpQnNwY2pQdGFDVjM1SVE1TXNpTUhkaXd1VFFGNDVCbWZZc0ZZa0djZ0Via3FMazZoYw?oc=5",
+        "domain": "therealdeal.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "NJ",
+        "state_name": "New Jersey",
+        "locality": "Jersey City",
+        "published": "2026-11-22T17:40:59Z",
+        "title": "A rush to rent control in Jersey City ends in a setback for DSA council members",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcFp3Y25ORFFoWjd3QjlLNW9sMzd3ZkpmNlZqTGt4aEpObDJJSEhJQm9nQUVycEF2dEFITExlTlZ5OGd0Q0xKd1FHaENfVE1kUUdHeWE0bmZDZEJqWXZWUVp6Q3QwNzVmdjI5VWN5UWlXaE9obzloNVE2bVk4Q1hVU212cnFwdzE5ZkZDWWZNTzl2LWpzd0xPWEtZdWVVTFVSd241YWI5TGprZw?oc=5",
+        "domain": "gothamist.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "NJ",
+        "state_name": "New Jersey",
+        "locality": "Jersey City",
+        "published": "2026-11-21T01:05:40Z",
+        "title": "Jersey City Rent Control Rule Proposal a Cautionary Tale for NJ’s Economy",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTXFoUk8xM1BWMERfZlM4WWZJVGNLNmtLNVBUXzBJc1pxbDdITUZ2dDFFcDlQd0ZTMDVYTlZjQi1mSkFFbE53NWVUeUIxN3dMVm1HQzEyVlhCTnNqQ09DNlZzWWNDODNpemxnTjQ5VzJrWHdINUtGM1hGeWJ1ZV9wX0d4c0p5bnVNU2RtS1M1eGV5SkoxU3c?oc=5",
+        "domain": "njbia.org",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Proposed / Process",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "NJ",
+        "state_name": "New Jersey",
+        "locality": "Jersey City",
+        "published": "2026-11-16T08:00:00Z",
+        "title": "Jersey City Rejects Rent Control Expansion, Launches Parking Cameras + More November 2026 Updates",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VdWZDYVhUellBSTFXX2kxT0szOGVkY1BHb2J4Q2FTREREZFBjTWxIOWNzc2tJX3k5SExybUtwODhKdWNxWEhaRThEUVpaMGZzTXlUMVFIaGpEY1Q0UFhuOGhWWk10WmlrTERQcUtWMWxNZVU?oc=5",
+        "domain": "hobokengirl.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "NJ",
+        "state_name": "New Jersey",
+        "locality": "Jersey City",
+        "published": "2026-11-13T08:00:00Z",
+        "title": "Jersey City Council rejects proposal to expand rent control to luxury housing",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNENoRWJBanFrVW84X0hjTHAtWGNMZ1JVSS1OYjBvNWN2dmdWUmpabkdhNDZ3OXhiQUxsaldSR3dkSEMyc2VFRHZpRW5GNFdwMUg3YVhweGEyOW44Vi1VQmxwUTFMN2ptX0dyTG0xSlhwd0FQZG9CenotTWdwM25fWmVURTR6T1NPX0ptTi1ZNTRuck1qMnowMXVkc01FNDNCQzloNXdnMVc5b2s?oc=5",
+        "domain": "hudsoncountyview.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Proposed / Process",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "NJ",
+        "state_name": "New Jersey",
+        "locality": "Jersey City",
+        "published": "2026-11-10T08:00:00Z",
+        "title": "Jersey City Council reviews rent control expansion & Newport PILOT at caucus",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUF9OMTdyOER5UFVud1Jlb3BXZXZDa0RPTVppRk42VTRHOXVqalN4dWJtNWdnaTJBTUhHRzZvR2ZLMkFlLVYzb3VpWjhVb0s2TkY1Tng0aEpxTDZfM2RsT1dQOW9mS2ZQM0tLVmQ1RWxsck95M1psUHNuRWNUV212dFhuV3ZIb29vbWpEd0xGdGVTbURvOURjRGNLT1dqenFfeGRxWWxURQ?oc=5",
+        "domain": "hudsoncountyview.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "NJ",
+        "state_name": "New Jersey",
+        "locality": "Jersey City",
+        "published": "2026-11-09T08:00:00Z",
+        "title": "Op-Ed: The luxury rent control proposal in Jersey City is a vibe-based policy",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaGtQVUpVQnRibHdHMmFFZzR0bGZFaHB1a0g4X1NaNG55Uk8zazVNMkJjRUFDUWdWYzQ0QnJYdWtNa1d4V2tIVTNYcmFueW1tNTNRMldHT05EX1o4ZXB6TGxRV054VzlnN0hNWkdwSTVNdzY3cEtKOUlaZkYxNm9KaTBHeGM0YU03VTk3QWp0dW1CWTFaU0NpdmpKWVl1bi1aYzZSa0doZHN6QQ?oc=5",
+        "domain": "hudsoncountyview.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Proposed / Process",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
       }
     ],
     "MD|Frederick": [
@@ -1962,7 +2030,8 @@
         "direction_score": 1,
         "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       }
     ],
     "ME|Portland": [
@@ -2026,7 +2095,7 @@
     ]
   },
   "direction_counts": {
-    "Restrictive": 35,
+    "Restrictive": 37,
     "Easing": 5,
     "Neutral": 3
   },
@@ -2038,17 +2107,12 @@
       "google_news_rss": 4
     },
     "errors": 4,
-    "retained_articles": 43
+    "retained_articles": 45
   },
   "errors": [
     {
       "provider": "GDELT",
-      "query": 4,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "provider": "GDELT",
-      "query": 1,
+      "query": 2,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
@@ -2058,7 +2122,12 @@
     },
     {
       "provider": "GDELT",
-      "query": 2,
+      "query": 4,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "provider": "GDELT",
+      "query": 1,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
