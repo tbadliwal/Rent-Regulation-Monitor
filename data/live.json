@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:00:03.294201Z",
+  "generated_at": "2026-12-05T08:03:44.117692Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
@@ -200,23 +200,6 @@
       "state_name": "Maine",
       "locality": "",
       "published": "2026-11-23T08:00:00Z",
-      "title": "Most Lewiston mobile home residents wouldn’t be covered by the city’s proposed rent cap",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTHJSRE0wZDVHemkxTDhJdF9ldlFjNi1ieV9US3FQTjhqNWg5RWl3YkRmZTNlYnZ2c2lnLXRRRnlzLURkT0pPQ0lfYUx6OFljU0lrUmtWMGNPaGZVaHpsbXRyTnhMNjh6WUp1d1lEcE00TlZsSzhXb200QWoxUjdDTWwxWUVBZF9KT0ZDTy1QNWJKclNsb2R4Y3J6WjVBYVJEd2dlbzdKQkF0LWVaOEE?oc=5",
-      "domain": "bangordailynews.com",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Proposed / Process",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Mobile / manufactured housing",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS"
-    },
-    {
-      "state": "ME",
-      "state_name": "Maine",
-      "locality": "",
-      "published": "2026-11-23T08:00:00Z",
       "title": "Maine lot-rent cap proposal excludes widow, 82, who says a $50 hike could put essentials at risk",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVmtIc1FleURyNThUTVI0Wi1iWVl1TEE0NFR3bXpld0dmd3liM0hVWUFnZGRtQ284X2NSRXlfQXYtdG90cm8tWU1QYXlvWHZkVG45b2hzMjFheW5uZklhZjZWV0RtbjVQaG9VN2E2cEM2NzJBUWx4b3kxdFkyUkRsQXV3cG9aMTUx?oc=5",
       "domain": "yahoo.com",
@@ -226,6 +209,23 @@
       "direction": "Restrictive",
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
+    {
+      "state": "ME",
+      "state_name": "Maine",
+      "locality": "",
+      "published": "2026-11-23T08:00:00Z",
+      "title": "Most Lewiston mobile home residents wouldn’t be covered by the city’s proposed rent cap",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTHJSRE0wZDVHemkxTDhJdF9ldlFjNi1ieV9US3FQTjhqNWg5RWl3YkRmZTNlYnZ2c2lnLXRRRnlzLURkT0pPQ0lfYUx6OFljU0lrUmtWMGNPaGZVaHpsbXRyTnhMNjh6WUp1d1lEcE00TlZsSzhXb200QWoxUjdDTWwxWUVBZF9KT0ZDTy1QNWJKclNsb2R4Y3J6WjVBYVJEd2dlbzdKQkF0LWVaOEE?oc=5",
+      "domain": "bangordailynews.com",
+      "source_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Proposed / Process",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Mobile / manufactured housing",
       "source_tier": "C",
       "discovery_provider": "Google News RSS"
     },
@@ -296,7 +296,8 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "NJ",
@@ -521,7 +522,8 @@
       "direction_score": -1,
       "property_scope": "Rental housing / multifamily mentioned",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "NJ",
@@ -536,6 +538,23 @@
       "status": "Discovery",
       "direction": "Restrictive",
       "direction_score": 1,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
+    {
+      "state": "CA",
+      "state_name": "California",
+      "locality": "",
+      "published": "2026-11-09T08:00:00Z",
+      "title": "Wrubel widens lead in District 1, ‘right to housing’ slate nears Rent Board sweep",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTlFQbFBld3l5M1pESkVTbnZFVGstaXphTEtJVFBvaGNnUlRZYmxHcW43bHJZUUMtOEFEdXJwNHJ3QWhsT2dPY3ZSSGJNcW9lcHFvNzBHS2c3UFNlZWUwY3dKdjhDRzVfWkFSZjZEelFtSkR6cXl0ZnRaWFk1azRTV1FKZm9RVENURFJQcHZpR0NUbjFVU21CcG93?oc=5",
+      "domain": "berkeleyside.org",
+      "source_country": "United States",
+      "type": "Tenant / Rental Policy",
+      "status": "Discovery",
+      "direction": "Neutral",
+      "direction_score": 0,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
       "discovery_provider": "Google News RSS"
@@ -570,23 +589,6 @@
       "status": "Discovery",
       "direction": "Restrictive",
       "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS"
-    },
-    {
-      "state": "CA",
-      "state_name": "California",
-      "locality": "",
-      "published": "2026-11-09T08:00:00Z",
-      "title": "Wrubel widens lead in District 1, ‘right to housing’ slate nears Rent Board sweep",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTlFQbFBld3l5M1pESkVTbnZFVGstaXphTEtJVFBvaGNnUlRZYmxHcW43bHJZUUMtOEFEdXJwNHJ3QWhsT2dPY3ZSSGJNcW9lcHFvNzBHS2c3UFNlZWUwY3dKdjhDRzVfWkFSZjZEelFtSkR6cXl0ZnRaWFk1azRTV1FKZm9RVENURFJQcHZpR0NUbjFVU21CcG93?oc=5",
-      "domain": "berkeleyside.org",
-      "source_country": "United States",
-      "type": "Tenant / Rental Policy",
-      "status": "Discovery",
-      "direction": "Neutral",
-      "direction_score": 0,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
       "discovery_provider": "Google News RSS"
@@ -641,7 +643,8 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "NJ",
@@ -693,96 +696,6 @@
       "direction": "Restrictive",
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
-    },
-    {
-      "state": "RI",
-      "state_name": "Rhode Island",
-      "locality": "Providence",
-      "published": "2026-11-04T08:00:00Z",
-      "title": "Providence’s Pro-Housing Mayor Vetoed Rent Control. Then, He Lost Re-Election.",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc3hQY1I0bG5ER3RoRlQ1TUhrOGVrdmZBaVNORDkxckxBTnFWclFaelJPRTJNQ2p4OU9IUU84eDJWSXd2V2s2TmIxWkMwbUZzVUtLaGE3SEx3czFvWkxCVjFUci1CMEFiXzEzM2g5OW1XN1J2MGRGQW1YWGZQSkVWWk9Ib3daZlNpM0ptNnV1eDliaUt2U3VIY0xXdkxzODhwck9WNGo4SW43MFdhRm5rNg?oc=5",
-      "domain": "shelterforce.org",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Discovery",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
-    },
-    {
-      "state": "CA",
-      "state_name": "California",
-      "locality": "Berkeley",
-      "published": "2026-11-04T08:00:00Z",
-      "title": "Berkeley voters likely to approve Measure X to amend city’s rent stabilization ordinance",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa1NBaVBRd21hdjRVd1JMQ0JXeEthcDQyenFoMnk1d1dDVDNaNmV6X3lMckQyazJxZmw3SmV5dkJnTTBxRmNTSXZEOGhONzhDaEpSbUxhMi1nTE9oVzhTVEk4MkkxM3Ftc1RFSDlTalNDQmk4R0RQNGlfYzY5c0hPSHFxdzFoczg?oc=5",
-      "domain": "localnewsmatters.org",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Proposed / Process",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
-    },
-    {
-      "state": "ME",
-      "state_name": "Maine",
-      "locality": "",
-      "published": "2026-11-04T08:00:00Z",
-      "title": "Standish voters pass mobile home rent control, split on charter changes",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNFVVaGdGazc2d1pYVkxTZDZJT1hrOU45czNlMFpRMWgtaTJuNXdwbU1tUjJLdDVXTzdyRkFOTGp0Y2NYYjMxUFNOcS1SbDEzbkhLMVFNaDZ5UEt0cGQ2LVktMFd3UTRPWFA4cDhldWtJa09nSW5sN0FwVkVBWXRmNzlUOEhBTmt4VlZKMzJwOVNhMHdMV0FVelFHYnVBdV9qM2didVExY3lKR3Q2YTBr?oc=5",
-      "domain": "pressherald.com",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Proposed / Process",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Mobile / manufactured housing",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
-    },
-    {
-      "state": "CA",
-      "state_name": "California",
-      "locality": "Salinas",
-      "published": "2026-11-04T08:00:00Z",
-      "title": "Salinas voters reject bid to repeal rent stabilization",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaURhNS0ybmd4UUNOQjRIWGVYVWNyVzUyT3lIekdIamNLaThOaW9jWDE4bndNeXdxUVpqanpabTBlWDhCTzNteDMwZWpYdENzcnB0UkNtY1BQcWY2VnppazhyTVBJX2JhTnF1MFg3bkNzNzlJZmY5T0dySy1oZ2hVbW52ZktEeDFFVUw2U2IteG1mUlg1WTBydUMzOGxGdnIwV0xRcGRIdk9US2hULThaVWNKTE5MZzdmVzdCRlZxR1VvT1dX?oc=5",
-      "domain": "thecalifornian.com",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Proposed / Process",
-      "direction": "Easing",
-      "direction_score": -1,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
-    },
-    {
-      "state": "NY",
-      "state_name": "New York",
-      "locality": "",
-      "published": "2026-11-03T21:46:41Z",
-      "title": "New York AG pushes for reconsideration of injunction on algorithmic rent-setting ban",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdDNwX3ZfY0c1UENOWnhNTnBNdTlrdmxWdjFHd0FTYTEwU1dLNFNmLW9IM29nTTZFbjF0VkRERV84MlJrWjBmd001RnRlTnQxdTd6YUtrc01hRUVqdi1GYkwxMUpJYlYxcHk1RFFuc3hVdnY1OGdyNmhycU5JajVkXzlzaWdId2NzN3ctaXNyZ3ZFRVV3YkFGS3E4dFJtdDJEaFhRb0duaUYzVGRhaEpPUFo4YTI4MmgyYTFQcmFfcXhNaGNQTnfSAVpBVV95cUxPU3NTeE5seWt5dktiZEw2RzV4aFljOUN3YkhWNWNTbGN2TlNWNnVNX2JCSWtNZzBVSmFsWjJZZWkzb3VNeWJ5QXh1a3VtMms4dkxJQWFmNDh4MVE?oc=5",
-      "domain": "mlex.com",
-      "source_country": "United States",
-      "type": "Algorithmic Pricing",
-      "status": "Proposed / Process",
-      "direction": "Neutral",
-      "direction_score": 0,
-      "property_scope": "Landlords / properties using covered pricing software",
       "source_tier": "C",
       "discovery_provider": "Google News RSS",
       "carried_forward": true
@@ -1006,23 +919,6 @@
       {
         "state": "CA",
         "state_name": "California",
-        "locality": "Berkeley",
-        "published": "2026-11-09T08:00:00Z",
-        "title": "Berkeley Heights Council to Discuss Rent Stabilization, Sewer Fees on Tuesday",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQTBDVk1lYlJiLVozSHFGZ3NHRzJ6aTZOdEMyVkhXV3NURWd5UklBb056SEsxMUNydlcyaXdmOWdiM1I4VWdBV18tQWtCX3psNklCVlZKdVFEOHZyTzl5T0pMRnhQelVOb1NONmUzMDZyeEJUVW4xelNnemdRZTZGSEZKRWszQTJBRU5WY3ZhNWVoUXluMldQRXB2TkVZejZGNjNocllnMVFXTmgzNTc5ZV9aUmpUOHZwalEwajl4SjF5ZjNUY05kWDNwUWtsaFJNa0dxOF9sU0h1NDNkQkNiaGNKN1BOQkE?oc=5",
-        "domain": "tapinto.net",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
         "locality": "",
         "published": "2026-11-09T08:00:00Z",
         "title": "Wrubel widens lead in District 1, ‘right to housing’ slate nears Rent Board sweep",
@@ -1033,6 +929,23 @@
         "status": "Discovery",
         "direction": "Neutral",
         "direction_score": 0,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Berkeley",
+        "published": "2026-11-09T08:00:00Z",
+        "title": "Berkeley Heights Council to Discuss Rent Stabilization, Sewer Fees on Tuesday",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQTBDVk1lYlJiLVozSHFGZ3NHRzJ6aTZOdEMyVkhXV3NURWd5UklBb056SEsxMUNydlcyaXdmOWdiM1I4VWdBV18tQWtCX3psNklCVlZKdVFEOHZyTzl5T0pMRnhQelVOb1NONmUzMDZyeEJUVW4xelNnemdRZTZGSEZKRWszQTJBRU5WY3ZhNWVoUXluMldQRXB2TkVZejZGNjNocllnMVFXTmgzNTc5ZV9aUmpUOHZwalEwajl4SjF5ZjNUY05kWDNwUWtsaFJNa0dxOF9sU0h1NDNkQkNiaGNKN1BOQkE?oc=5",
+        "domain": "tapinto.net",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
         "discovery_provider": "Google News RSS"
@@ -1052,7 +965,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "CA",
@@ -1085,42 +999,6 @@
         "status": "Proposed / Process",
         "direction": "Restrictive",
         "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Berkeley",
-        "published": "2026-11-04T08:00:00Z",
-        "title": "Berkeley voters likely to approve Measure X to amend city’s rent stabilization ordinance",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa1NBaVBRd21hdjRVd1JMQ0JXeEthcDQyenFoMnk1d1dDVDNaNmV6X3lMckQyazJxZmw3SmV5dkJnTTBxRmNTSXZEOGhONzhDaEpSbUxhMi1nTE9oVzhTVEk4MkkxM3Ftc1RFSDlTalNDQmk4R0RQNGlfYzY5c0hPSHFxdzFoczg?oc=5",
-        "domain": "localnewsmatters.org",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Proposed / Process",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Salinas",
-        "published": "2026-11-04T08:00:00Z",
-        "title": "Salinas voters reject bid to repeal rent stabilization",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaURhNS0ybmd4UUNOQjRIWGVYVWNyVzUyT3lIekdIamNLaThOaW9jWDE4bndNeXdxUVpqanpabTBlWDhCTzNteDMwZWpYdENzcnB0UkNtY1BQcWY2VnppazhyTVBJX2JhTnF1MFg3bkNzNzlJZmY5T0dySy1oZ2hVbW52ZktEeDFFVUw2U2IteG1mUlg1WTBydUMzOGxGdnIwV0xRcGRIdk9US2hULThaVWNKTE5MZzdmVzdCRlZxR1VvT1dX?oc=5",
-        "domain": "thecalifornian.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Proposed / Process",
-        "direction": "Easing",
-        "direction_score": -1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
         "discovery_provider": "Google News RSS",
@@ -1164,23 +1042,6 @@
         "state_name": "Maine",
         "locality": "",
         "published": "2026-11-23T08:00:00Z",
-        "title": "Most Lewiston mobile home residents wouldn’t be covered by the city’s proposed rent cap",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTHJSRE0wZDVHemkxTDhJdF9ldlFjNi1ieV9US3FQTjhqNWg5RWl3YkRmZTNlYnZ2c2lnLXRRRnlzLURkT0pPQ0lfYUx6OFljU0lrUmtWMGNPaGZVaHpsbXRyTnhMNjh6WUp1d1lEcE00TlZsSzhXb200QWoxUjdDTWwxWUVBZF9KT0ZDTy1QNWJKclNsb2R4Y3J6WjVBYVJEd2dlbzdKQkF0LWVaOEE?oc=5",
-        "domain": "bangordailynews.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Proposed / Process",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Mobile / manufactured housing",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "ME",
-        "state_name": "Maine",
-        "locality": "",
-        "published": "2026-11-23T08:00:00Z",
         "title": "Maine lot-rent cap proposal excludes widow, 82, who says a $50 hike could put essentials at risk",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVmtIc1FleURyNThUTVI0Wi1iWVl1TEE0NFR3bXpld0dmd3liM0hVWUFnZGRtQ284X2NSRXlfQXYtdG90cm8tWU1QYXlvWHZkVG45b2hzMjFheW5uZklhZjZWV0RtbjVQaG9VN2E2cEM2NzJBUWx4b3kxdFkyUkRsQXV3cG9aMTUx?oc=5",
         "domain": "yahoo.com",
@@ -1190,6 +1051,23 @@
         "direction": "Restrictive",
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "ME",
+        "state_name": "Maine",
+        "locality": "",
+        "published": "2026-11-23T08:00:00Z",
+        "title": "Most Lewiston mobile home residents wouldn’t be covered by the city’s proposed rent cap",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTHJSRE0wZDVHemkxTDhJdF9ldlFjNi1ieV9US3FQTjhqNWg5RWl3YkRmZTNlYnZ2c2lnLXRRRnlzLURkT0pPQ0lfYUx6OFljU0lrUmtWMGNPaGZVaHpsbXRyTnhMNjh6WUp1d1lEcE00TlZsSzhXb200QWoxUjdDTWwxWUVBZF9KT0ZDTy1QNWJKclNsb2R4Y3J6WjVBYVJEd2dlbzdKQkF0LWVaOEE?oc=5",
+        "domain": "bangordailynews.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Proposed / Process",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Mobile / manufactured housing",
         "source_tier": "C",
         "discovery_provider": "Google News RSS"
       },
@@ -1227,24 +1105,6 @@
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
         "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "ME",
-        "state_name": "Maine",
-        "locality": "",
-        "published": "2026-11-04T08:00:00Z",
-        "title": "Standish voters pass mobile home rent control, split on charter changes",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNFVVaGdGazc2d1pYVkxTZDZJT1hrOU45czNlMFpRMWgtaTJuNXdwbU1tUjJLdDVXTzdyRkFOTGp0Y2NYYjMxUFNOcS1SbDEzbkhLMVFNaDZ5UEt0cGQ2LVktMFd3UTRPWFA4cDhldWtJa09nSW5sN0FwVkVBWXRmNzlUOEhBTmt4VlZKMzJwOVNhMHdMV0FVelFHYnVBdV9qM2didVExY3lKR3Q2YTBr?oc=5",
-        "domain": "pressherald.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Proposed / Process",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Mobile / manufactured housing",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
       }
     ],
     "MD": [
@@ -1413,7 +1273,8 @@
         "direction_score": -1,
         "property_scope": "Rental housing / multifamily mentioned",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "NJ",
@@ -1521,24 +1382,6 @@
         "property_scope": "Landlords / properties using covered pricing software",
         "source_tier": "C",
         "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "NY",
-        "state_name": "New York",
-        "locality": "",
-        "published": "2026-11-03T21:46:41Z",
-        "title": "New York AG pushes for reconsideration of injunction on algorithmic rent-setting ban",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdDNwX3ZfY0c1UENOWnhNTnBNdTlrdmxWdjFHd0FTYTEwU1dLNFNmLW9IM29nTTZFbjF0VkRERV84MlJrWjBmd001RnRlTnQxdTd6YUtrc01hRUVqdi1GYkwxMUpJYlYxcHk1RFFuc3hVdnY1OGdyNmhycU5JajVkXzlzaWdId2NzN3ctaXNyZ3ZFRVV3YkFGS3E4dFJtdDJEaFhRb0duaUYzVGRhaEpPUFo4YTI4MmgyYTFQcmFfcXhNaGNQTnfSAVpBVV95cUxPU3NTeE5seWt5dktiZEw2RzV4aFljOUN3YkhWNWNTbGN2TlNWNnVNX2JCSWtNZzBVSmFsWjJZZWkzb3VNeWJ5QXh1a3VtMms4dkxJQWFmNDh4MVE?oc=5",
-        "domain": "mlex.com",
-        "source_country": "United States",
-        "type": "Algorithmic Pricing",
-        "status": "Proposed / Process",
-        "direction": "Neutral",
-        "direction_score": 0,
-        "property_scope": "Landlords / properties using covered pricing software",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
       }
     ],
     "NC": [],
@@ -1547,26 +1390,7 @@
     "OK": [],
     "OR": [],
     "PA": [],
-    "RI": [
-      {
-        "state": "RI",
-        "state_name": "Rhode Island",
-        "locality": "Providence",
-        "published": "2026-11-04T08:00:00Z",
-        "title": "Providence’s Pro-Housing Mayor Vetoed Rent Control. Then, He Lost Re-Election.",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc3hQY1I0bG5ER3RoRlQ1TUhrOGVrdmZBaVNORDkxckxBTnFWclFaelJPRTJNQ2p4OU9IUU84eDJWSXd2V2s2TmIxWkMwbUZzVUtLaGE3SEx3czFvWkxCVjFUci1CMEFiXzEzM2g5OW1XN1J2MGRGQW1YWGZQSkVWWk9Ib3daZlNpM0ptNnV1eDliaUt2U3VIY0xXdkxzODhwck9WNGo4SW43MFdhRm5rNg?oc=5",
-        "domain": "shelterforce.org",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
-      }
-    ],
+    "RI": [],
     "SC": [],
     "SD": [],
     "TN": [],
@@ -1686,24 +1510,6 @@
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
         "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Berkeley",
-        "published": "2026-11-04T08:00:00Z",
-        "title": "Berkeley voters likely to approve Measure X to amend city’s rent stabilization ordinance",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa1NBaVBRd21hdjRVd1JMQ0JXeEthcDQyenFoMnk1d1dDVDNaNmV6X3lMckQyazJxZmw3SmV5dkJnTTBxRmNTSXZEOGhONzhDaEpSbUxhMi1nTE9oVzhTVEk4MkkxM3Ftc1RFSDlTalNDQmk4R0RQNGlfYzY5c0hPSHFxdzFoczg?oc=5",
-        "domain": "localnewsmatters.org",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Proposed / Process",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
       }
     ],
     "CA|Salinas": [
@@ -1723,24 +1529,6 @@
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
         "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Salinas",
-        "published": "2026-11-04T08:00:00Z",
-        "title": "Salinas voters reject bid to repeal rent stabilization",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaURhNS0ybmd4UUNOQjRIWGVYVWNyVzUyT3lIekdIamNLaThOaW9jWDE4bndNeXdxUVpqanpabTBlWDhCTzNteDMwZWpYdENzcnB0UkNtY1BQcWY2VnppazhyTVBJX2JhTnF1MFg3bkNzNzlJZmY5T0dySy1oZ2hVbW52ZktEeDFFVUw2U2IteG1mUlg1WTBydUMzOGxGdnIwV0xRcGRIdk9US2hULThaVWNKTE5MZzdmVzdCRlZxR1VvT1dX?oc=5",
-        "domain": "thecalifornian.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Proposed / Process",
-        "direction": "Easing",
-        "direction_score": -1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
       }
     ],
     "CA|Santa Monica": [
@@ -2072,32 +1860,12 @@
         "discovery_provider": "Google News RSS",
         "carried_forward": true
       }
-    ],
-    "RI|Providence": [
-      {
-        "state": "RI",
-        "state_name": "Rhode Island",
-        "locality": "Providence",
-        "published": "2026-11-04T08:00:00Z",
-        "title": "Providence’s Pro-Housing Mayor Vetoed Rent Control. Then, He Lost Re-Election.",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc3hQY1I0bG5ER3RoRlQ1TUhrOGVrdmZBaVNORDkxckxBTnFWclFaelJPRTJNQ2p4OU9IUU84eDJWSXd2V2s2TmIxWkMwbUZzVUtLaGE3SEx3czFvWkxCVjFUci1CMEFiXzEzM2g5OW1XN1J2MGRGQW1YWGZQSkVWWk9Ib3daZlNpM0ptNnV1eDliaUt2U3VIY0xXdkxzODhwck9WNGo4SW43MFdhRm5rNg?oc=5",
-        "domain": "shelterforce.org",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
-      }
     ]
   },
   "direction_counts": {
-    "Restrictive": 37,
-    "Easing": 5,
-    "Neutral": 3
+    "Restrictive": 34,
+    "Easing": 4,
+    "Neutral": 2
   },
   "health": {
     "queries": 8,
@@ -2107,7 +1875,7 @@
       "google_news_rss": 4
     },
     "errors": 4,
-    "retained_articles": 45
+    "retained_articles": 40
   },
   "errors": [
     {
@@ -2117,7 +1885,7 @@
     },
     {
       "provider": "GDELT",
-      "query": 3,
+      "query": 1,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
@@ -2127,7 +1895,7 @@
     },
     {
       "provider": "GDELT",
-      "query": 1,
+      "query": 3,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
