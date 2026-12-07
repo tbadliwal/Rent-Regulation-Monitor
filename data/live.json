@@ -1,9 +1,26 @@
 {
-  "generated_at": "2026-12-06T20:43:39.646846Z",
-  "status": "ok",
+  "generated_at": "2026-12-07T08:36:40.992538Z",
+  "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
   "articles": [
+    {
+      "state": "CA",
+      "state_name": "California",
+      "locality": "Santa Barbara",
+      "published": "2026-12-07T01:10:27Z",
+      "title": "Q&A: Rent Stabilization with Santa Barbara City Councilmember Wendy Santamaria",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ1puNkRpb013QXZ6bHlEY1gxZ1dvLWlDRDlEVElUVkxVMG1hSnNtYkw3WnF5Q2Z5NnlKUFdPYjNCd0N3RzVUenRDWERJTE5ZVEtTckVnYTVGRGNkeXA2RzdKYVlvSmNvNDVENDVoSUpYX2xUVG1ONF9zbklVVGRrWTFCVUxFbmZYTkhmM0xWdktMMy0wNk54MFpkVlU4aXd6TDVCM3dpaC0tQlZOSHFV?oc=5",
+      "domain": "independent.com",
+      "source_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Discovery",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
     {
       "state": "NY",
       "state_name": "New York",
@@ -59,7 +76,7 @@
       "state": "NY",
       "state_name": "New York",
       "locality": "",
-      "published": "2026-12-05T14:03:04Z",
+      "published": "2026-12-05T12:05:09Z",
       "title": "Mamdani’s Rent Control Fairy Tale Is Bad News for New York — But He Keeps Telling It",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcW80UkVaU0Z0T0RsZ05WQjYtaXZ0aUNDTTY0YjZyb1hSNXRBZXZ2R1djODFteGc4dzBFZFBsVjI2alhzX2pQTjVBQnltN1dLS3YwRXoxLXBCc1ZBU1poaC1SVEhGNG5qX0hvdXZlVXg5djBTRFFoQmJodWpEMXh4SHVlZU9KeWpMRzJVbW94QXNTVDVHUnpUWDFlbE5FV1dhTVM1cQ?oc=5",
       "domain": "cato.org",
@@ -286,9 +303,9 @@
       "state": "NJ",
       "state_name": "New Jersey",
       "locality": "Jersey City",
-      "published": "2026-11-22T21:30:00Z",
+      "published": "2026-11-22T17:40:59Z",
       "title": "A rush to rent control in Jersey City ends in a setback for DSA council members",
-      "url": "https://gothamist.com/news/a-rush-to-rent-control-in-jersey-city-ends-in-a-setback-for-dsa-council-members",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcFp3Y25ORFFoWjd3QjlLNW9sMzd3ZkpmNlZqTGt4aEpObDJJSEhJQm9nQUVycEF2dEFITExlTlZ5OGd0Q0xKd1FHaENfVE1kUUdHeWE0bmZDZEJqWXZWUVp6Q3QwNzVmdjI5VWN5UWlXaE9obzloNVE2bVk4Q1hVU212cnFwdzE5ZkZDWWZNTzl2LWpzd0xPWEtZdWVVTFVSd241YWI5TGprZw?oc=5",
       "domain": "gothamist.com",
       "source_country": "United States",
       "type": "Rent Amount Control",
@@ -297,7 +314,7 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "GDELT"
+      "discovery_provider": "Google News RSS"
     },
     {
       "state": "MD",
@@ -488,7 +505,8 @@
       "direction_score": 1,
       "property_scope": "Registered rental units; ordinance-specific coverage",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "NJ",
@@ -595,6 +613,23 @@
       "discovery_provider": "Google News RSS"
     },
     {
+      "state": "CA",
+      "state_name": "California",
+      "locality": "",
+      "published": "2026-11-09T08:00:00Z",
+      "title": "Wrubel widens lead in District 1, ‘right to housing’ slate nears Rent Board sweep",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTlFQbFBld3l5M1pESkVTbnZFVGstaXphTEtJVFBvaGNnUlRZYmxHcW43bHJZUUMtOEFEdXJwNHJ3QWhsT2dPY3ZSSGJNcW9lcHFvNzBHS2c3UFNlZWUwY3dKdjhDRzVfWkFSZjZEelFtSkR6cXl0ZnRaWFk1azRTV1FKZm9RVENURFJQcHZpR0NUbjFVU21CcG93?oc=5",
+      "domain": "berkeleyside.org",
+      "source_country": "United States",
+      "type": "Tenant / Rental Policy",
+      "status": "Discovery",
+      "direction": "Neutral",
+      "direction_score": 0,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
+    {
       "state": "NJ",
       "state_name": "New Jersey",
       "locality": "Jersey City",
@@ -629,23 +664,6 @@
       "discovery_provider": "Google News RSS"
     },
     {
-      "state": "CA",
-      "state_name": "California",
-      "locality": "",
-      "published": "2026-11-09T08:00:00Z",
-      "title": "Wrubel widens lead in District 1, ‘right to housing’ slate nears Rent Board sweep",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTlFQbFBld3l5M1pESkVTbnZFVGstaXphTEtJVFBvaGNnUlRZYmxHcW43bHJZUUMtOEFEdXJwNHJ3QWhsT2dPY3ZSSGJNcW9lcHFvNzBHS2c3UFNlZWUwY3dKdjhDRzVfWkFSZjZEelFtSkR6cXl0ZnRaWFk1azRTV1FKZm9RVENURFJQcHZpR0NUbjFVU21CcG93?oc=5",
-      "domain": "berkeleyside.org",
-      "source_country": "United States",
-      "type": "Tenant / Rental Policy",
-      "status": "Discovery",
-      "direction": "Neutral",
-      "direction_score": 0,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS"
-    },
-    {
       "state": "ME",
       "state_name": "Maine",
       "locality": "",
@@ -660,7 +678,8 @@
       "direction_score": -1,
       "property_scope": "Mobile / manufactured housing",
       "source_tier": "C",
-      "discovery_provider": "GDELT"
+      "discovery_provider": "GDELT",
+      "carried_forward": true
     },
     {
       "state": "ME",
@@ -677,7 +696,8 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     }
   ],
   "state_feeds": {
@@ -704,6 +724,23 @@
     ],
     "AR": [],
     "CA": [
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Santa Barbara",
+        "published": "2026-12-07T01:10:27Z",
+        "title": "Q&A: Rent Stabilization with Santa Barbara City Councilmember Wendy Santamaria",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ1puNkRpb013QXZ6bHlEY1gxZ1dvLWlDRDlEVElUVkxVMG1hSnNtYkw3WnF5Q2Z5NnlKUFdPYjNCd0N3RzVUenRDWERJTE5ZVEtTckVnYTVGRGNkeXA2RzdKYVlvSmNvNDVENDVoSUpYX2xUVG1ONF9zbklVVGRrWTFCVUxFbmZYTkhmM0xWdktMMy0wNk54MFpkVlU4aXd6TDVCM3dpaC0tQlZOSHFV?oc=5",
+        "domain": "independent.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
       {
         "state": "CA",
         "state_name": "California",
@@ -911,7 +948,8 @@
         "direction_score": 1,
         "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "CA",
@@ -933,23 +971,6 @@
       {
         "state": "CA",
         "state_name": "California",
-        "locality": "Berkeley",
-        "published": "2026-11-09T08:00:00Z",
-        "title": "Berkeley Heights Council to Discuss Rent Stabilization, Sewer Fees on Tuesday",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQTBDVk1lYlJiLVozSHFGZ3NHRzJ6aTZOdEMyVkhXV3NURWd5UklBb056SEsxMUNydlcyaXdmOWdiM1I4VWdBV18tQWtCX3psNklCVlZKdVFEOHZyTzl5T0pMRnhQelVOb1NONmUzMDZyeEJUVW4xelNnemdRZTZGSEZKRWszQTJBRU5WY3ZhNWVoUXluMldQRXB2TkVZejZGNjNocllnMVFXTmgzNTc5ZV9aUmpUOHZwalEwajl4SjF5ZjNUY05kWDNwUWtsaFJNa0dxOF9sU0h1NDNkQkNiaGNKN1BOQkE?oc=5",
-        "domain": "tapinto.net",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
         "locality": "",
         "published": "2026-11-09T08:00:00Z",
         "title": "Wrubel widens lead in District 1, ‘right to housing’ slate nears Rent Board sweep",
@@ -960,6 +981,23 @@
         "status": "Discovery",
         "direction": "Neutral",
         "direction_score": 0,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Berkeley",
+        "published": "2026-11-09T08:00:00Z",
+        "title": "Berkeley Heights Council to Discuss Rent Stabilization, Sewer Fees on Tuesday",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQTBDVk1lYlJiLVozSHFGZ3NHRzJ6aTZOdEMyVkhXV3NURWd5UklBb056SEsxMUNydlcyaXdmOWdiM1I4VWdBV18tQWtCX3psNklCVlZKdVFEOHZyTzl5T0pMRnhQelVOb1NONmUzMDZyeEJUVW4xelNnemdRZTZGSEZKRWszQTJBRU5WY3ZhNWVoUXluMldQRXB2TkVZejZGNjNocllnMVFXTmgzNTc5ZV9aUmpUOHZwalEwajl4SjF5ZjNUY05kWDNwUWtsaFJNa0dxOF9sU0h1NDNkQkNiaGNKN1BOQkE?oc=5",
+        "domain": "tapinto.net",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
         "discovery_provider": "Google News RSS"
@@ -1046,7 +1084,8 @@
         "direction_score": -1,
         "property_scope": "Mobile / manufactured housing",
         "source_tier": "C",
-        "discovery_provider": "GDELT"
+        "discovery_provider": "GDELT",
+        "carried_forward": true
       },
       {
         "state": "ME",
@@ -1063,7 +1102,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       }
     ],
     "MD": [
@@ -1153,9 +1193,9 @@
         "state": "NJ",
         "state_name": "New Jersey",
         "locality": "Jersey City",
-        "published": "2026-11-22T21:30:00Z",
+        "published": "2026-11-22T17:40:59Z",
         "title": "A rush to rent control in Jersey City ends in a setback for DSA council members",
-        "url": "https://gothamist.com/news/a-rush-to-rent-control-in-jersey-city-ends-in-a-setback-for-dsa-council-members",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcFp3Y25ORFFoWjd3QjlLNW9sMzd3ZkpmNlZqTGt4aEpObDJJSEhJQm9nQUVycEF2dEFITExlTlZ5OGd0Q0xKd1FHaENfVE1kUUdHeWE0bmZDZEJqWXZWUVp6Q3QwNzVmdjI5VWN5UWlXaE9obzloNVE2bVk4Q1hVU212cnFwdzE5ZkZDWWZNTzl2LWpzd0xPWEtZdWVVTFVSd241YWI5TGprZw?oc=5",
         "domain": "gothamist.com",
         "source_country": "United States",
         "type": "Rent Amount Control",
@@ -1164,7 +1204,7 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "GDELT"
+        "discovery_provider": "Google News RSS"
       },
       {
         "state": "NJ",
@@ -1293,7 +1333,7 @@
         "state": "NY",
         "state_name": "New York",
         "locality": "",
-        "published": "2026-12-05T14:03:04Z",
+        "published": "2026-12-05T12:05:09Z",
         "title": "Mamdani’s Rent Control Fairy Tale Is Bad News for New York — But He Keeps Telling It",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcW80UkVaU0Z0T0RsZ05WQjYtaXZ0aUNDTTY0YjZyb1hSNXRBZXZ2R1djODFteGc4dzBFZFBsVjI2alhzX2pQTjVBQnltN1dLS3YwRXoxLXBCc1ZBU1poaC1SVEhGNG5qX0hvdXZlVXg5djBTRFFoQmJodWpEMXh4SHVlZU9KeWpMRzJVbW94QXNTVDVHUnpUWDFlbE5FV1dhTVM1cQ?oc=5",
         "domain": "cato.org",
@@ -1363,6 +1403,59 @@
     "DC": []
   },
   "locality_feeds": {
+    "CA|Santa Barbara": [
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Santa Barbara",
+        "published": "2026-12-07T01:10:27Z",
+        "title": "Q&A: Rent Stabilization with Santa Barbara City Councilmember Wendy Santamaria",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ1puNkRpb013QXZ6bHlEY1gxZ1dvLWlDRDlEVElUVkxVMG1hSnNtYkw3WnF5Q2Z5NnlKUFdPYjNCd0N3RzVUenRDWERJTE5ZVEtTckVnYTVGRGNkeXA2RzdKYVlvSmNvNDVENDVoSUpYX2xUVG1ONF9zbklVVGRrWTFCVUxFbmZYTkhmM0xWdktMMy0wNk54MFpkVlU4aXd6TDVCM3dpaC0tQlZOSHFV?oc=5",
+        "domain": "independent.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Santa Barbara",
+        "published": "2026-11-18T08:00:00Z",
+        "title": "Santa Barbara extends rent freeze until June vote on rent stabilization ordinance",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUm16dU9xWEZOWkxUNHNsNmVDanpfeWd6VWRvYlNwWEpSbDM2ZV80Z2gwSG1XNHRON0VFTXpnTVBzRHM3WnhHSVBIOXFPZU9XSHFFZU9sOFMtb2paSk1oazJqWnMyLUVYeDVQY2NySnhrN21Wb3dmcmo2V3ZWeHoxTmxXYWFIaGpmZXdvcksxaFJkSUNsSkZUb1lnNzhKb1d4c0pvTEo1aUhyVjE1MS1rNWg5UTc0Q0JoNEFj?oc=5",
+        "domain": "newspress.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Proposed / Process",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Santa Barbara",
+        "published": "2026-11-16T08:00:00Z",
+        "title": "Local Investor Pays Nearly $12 Million for 40-Unit Santa Barbara Apartment Property Amid Rent Control Uncertainty",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPN1h0bF83TmY5TVptT0JCS0d6d2wxMkdyRWNCemhVeWx2VlA1dWpyWUpvMkg3M0pfZGJvRGluOWpGZWE1dUhvZ2NBaXpyMWFVUEZPV0FtMzZzWlJOWjdLdkRMUWJHYWpyYVV0SUZ2MFZWMnhRV2JsX1ZxdThaZHdPeEdNNzdQWEIyMkZxOXZNbHJRZWF1MU1OX2duMjM4eU1reGZWTW4zdWRPT0R5UmxXTl9VMnp6ejdaUlUwQlFxeG5meklkc0JXd2tQNjZGa3dSaC1wY292ak5QMjhVOWsxYTduWkQ0SkE?oc=5",
+        "domain": "independent.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Rental housing / multifamily mentioned",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      }
+    ],
     "NY|New York": [
       {
         "state": "NY",
@@ -1607,9 +1700,9 @@
         "state": "NJ",
         "state_name": "New Jersey",
         "locality": "Jersey City",
-        "published": "2026-11-22T21:30:00Z",
+        "published": "2026-11-22T17:40:59Z",
         "title": "A rush to rent control in Jersey City ends in a setback for DSA council members",
-        "url": "https://gothamist.com/news/a-rush-to-rent-control-in-jersey-city-ends-in-a-setback-for-dsa-council-members",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcFp3Y25ORFFoWjd3QjlLNW9sMzd3ZkpmNlZqTGt4aEpObDJJSEhJQm9nQUVycEF2dEFITExlTlZ5OGd0Q0xKd1FHaENfVE1kUUdHeWE0bmZDZEJqWXZWUVp6Q3QwNzVmdjI5VWN5UWlXaE9obzloNVE2bVk4Q1hVU212cnFwdzE5ZkZDWWZNTzl2LWpzd0xPWEtZdWVVTFVSd241YWI5TGprZw?oc=5",
         "domain": "gothamist.com",
         "source_country": "United States",
         "type": "Rent Amount Control",
@@ -1618,7 +1711,7 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "GDELT"
+        "discovery_provider": "Google News RSS"
       },
       {
         "state": "NJ",
@@ -1762,42 +1855,6 @@
         "carried_forward": true
       }
     ],
-    "CA|Santa Barbara": [
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Santa Barbara",
-        "published": "2026-11-18T08:00:00Z",
-        "title": "Santa Barbara extends rent freeze until June vote on rent stabilization ordinance",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUm16dU9xWEZOWkxUNHNsNmVDanpfeWd6VWRvYlNwWEpSbDM2ZV80Z2gwSG1XNHRON0VFTXpnTVBzRHM3WnhHSVBIOXFPZU9XSHFFZU9sOFMtb2paSk1oazJqWnMyLUVYeDVQY2NySnhrN21Wb3dmcmo2V3ZWeHoxTmxXYWFIaGpmZXdvcksxaFJkSUNsSkZUb1lnNzhKb1d4c0pvTEo1aUhyVjE1MS1rNWg5UTc0Q0JoNEFj?oc=5",
-        "domain": "newspress.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Proposed / Process",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Santa Barbara",
-        "published": "2026-11-16T08:00:00Z",
-        "title": "Local Investor Pays Nearly $12 Million for 40-Unit Santa Barbara Apartment Property Amid Rent Control Uncertainty",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPN1h0bF83TmY5TVptT0JCS0d6d2wxMkdyRWNCemhVeWx2VlA1dWpyWUpvMkg3M0pfZGJvRGluOWpGZWE1dUhvZ2NBaXpyMWFVUEZPV0FtMzZzWlJOWjdLdkRMUWJHYWpyYVV0SUZ2MFZWMnhRV2JsX1ZxdThaZHdPeEdNNzdQWEIyMkZxOXZNbHJRZWF1MU1OX2duMjM4eU1reGZWTW4zdWRPT0R5UmxXTl9VMnp6ejdaUlUwQlFxeG5meklkc0JXd2tQNjZGa3dSaC1wY292ak5QMjhVOWsxYTduWkQ0SkE?oc=5",
-        "domain": "independent.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Rental housing / multifamily mentioned",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS"
-      }
-    ],
     "CA|Oakland": [
       {
         "state": "CA",
@@ -1814,7 +1871,8 @@
         "direction_score": 1,
         "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       }
     ],
     "ME|Portland": [
@@ -1833,25 +1891,47 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       }
     ]
   },
   "direction_counts": {
-    "Restrictive": 32,
+    "Restrictive": 33,
     "Easing": 4,
     "Neutral": 3
   },
   "health": {
     "queries": 8,
-    "successful_queries": 8,
+    "successful_queries": 4,
     "provider_success": {
-      "gdelt": 4,
+      "gdelt": 0,
       "google_news_rss": 4
     },
-    "errors": 0,
-    "retained_articles": 39
+    "errors": 4,
+    "retained_articles": 40
   },
-  "errors": [],
+  "errors": [
+    {
+      "provider": "GDELT",
+      "query": 1,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "provider": "GDELT",
+      "query": 2,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "provider": "GDELT",
+      "query": 4,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "provider": "GDELT",
+      "query": 3,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    }
+  ],
   "method": "Parallel GDELT DOC 2.0 plus U.S.-localized Google News RSS topical discovery; U.S.-jurisdiction filter; state/locality assignment after retrieval; 30-day window; prior snapshot preserved only if all upstream queries fail."
 }
