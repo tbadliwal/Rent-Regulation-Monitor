@@ -1,9 +1,26 @@
 {
-  "generated_at": "2026-12-09T11:42:35.298944Z",
+  "generated_at": "2026-12-10T03:20:56.464769Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
   "articles": [
+    {
+      "state": "IL",
+      "state_name": "Illinois",
+      "locality": "Urbana residents consider",
+      "published": "2026-12-09T19:03:04Z",
+      "title": "Urbana residents consider rent control as Illinois bill proposes lifting ban",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSEZDOHN2TVoybXJKWXVTdXBlZ1dsZTdzdG95ZG5mLWRxOVZiYVNueU9rRkl4cTBFZG9rbnYxYW1pZHZFZG5nSDQ4WnJsRGkxUjVCY3JWaGFsZWVvOHllZFJUN1ZTZmJNOGJ6anAxY29fTElvMWctUjQwSWhpczhIdkhZSFN3akNmVGE0MEYzd2E1eVUzRlVRajB4ZExSdHVGLXVHOTc4SkM1SS04WnNFNF83VVI?oc=5",
+      "domain": "cu-citizenaccess.org",
+      "source_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Proposed / Process",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
     {
       "state": "CA",
       "state_name": "California",
@@ -174,7 +191,8 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "CA",
@@ -356,7 +374,7 @@
       "state": "NY",
       "state_name": "New York",
       "locality": "New York City",
-      "published": "2026-11-24T15:19:23Z",
+      "published": "2026-11-24T08:00:00Z",
       "title": "How Rent Control Leaves Vacant Tens of Thousands of New York City Apartments",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVUlDbTV5QjVBSXdJODRkd1pCbVFjU2p1dllTTkhkQUd3cnBWN294VkFVdVNHOU1MRElFLUxCZ2xUOGdRdm9rdXVNWklFT3lqbmRSbmtPTnZ1UnM3blMzbGU5LXBxbl84M0RDM2pyU0x4VW1kV1JSRzNuU0wtWHhidDlXUDJRVzRqSDgxRng1OE9jNGNNenlQMkhBRktQRThBbVg3SHFYMHVFQ2lO?oc=5",
       "domain": "aei.org",
@@ -367,8 +385,7 @@
       "direction_score": 1,
       "property_scope": "Rental housing / multifamily mentioned",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
+      "discovery_provider": "Google News RSS"
     },
     {
       "state": "NY",
@@ -579,6 +596,23 @@
       "discovery_provider": "Google News RSS"
     },
     {
+      "state": "NY",
+      "state_name": "New York",
+      "locality": "",
+      "published": "2026-11-16T08:00:00Z",
+      "title": "Realpage’s New York lawsuit tests the limits of algorithmic rent-pricing bans",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWVJ5WG56V3Y0Rk9JWjhtdUhCUG10b3FBdVM3MHdaNHdaYU9pc1RQTlFuZXF4b0xlZ2VrNTliSm10MGQ0RW5tN2dIVEpPOVJtYkVSUHc1R01XU1A5ZHF3a184MW5pWFZrUlYwTW5XejdJZ1lVSHl6OVRiZFJoUDVBZUxHRzVKZmg4c2lqTTl0Zmt3clh1MlE?oc=5",
+      "domain": "multifamilydive.com",
+      "source_country": "United States",
+      "type": "Algorithmic Pricing",
+      "status": "Litigation",
+      "direction": "Neutral",
+      "direction_score": 0,
+      "property_scope": "Landlords / properties using covered pricing software",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
+    {
       "state": "CA",
       "state_name": "California",
       "locality": "Santa Barbara",
@@ -609,23 +643,6 @@
       "direction": "Restrictive",
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS"
-    },
-    {
-      "state": "NY",
-      "state_name": "New York",
-      "locality": "",
-      "published": "2026-11-16T08:00:00Z",
-      "title": "Realpage’s New York lawsuit tests the limits of algorithmic rent-pricing bans",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWVJ5WG56V3Y0Rk9JWjhtdUhCUG10b3FBdVM3MHdaNHdaYU9pc1RQTlFuZXF4b0xlZ2VrNTliSm10MGQ0RW5tN2dIVEpPOVJtYkVSUHc1R01XU1A5ZHF3a184MW5pWFZrUlYwTW5XejdJZ1lVSHl6OVRiZFJoUDVBZUxHRzVKZmg4c2lqTTl0Zmt3clh1MlE?oc=5",
-      "domain": "multifamilydive.com",
-      "source_country": "United States",
-      "type": "Algorithmic Pricing",
-      "status": "Litigation",
-      "direction": "Neutral",
-      "direction_score": 0,
-      "property_scope": "Landlords / properties using covered pricing software",
       "source_tier": "C",
       "discovery_provider": "Google News RSS"
     },
@@ -966,7 +983,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "CA",
@@ -1293,7 +1311,25 @@
     "GA": [],
     "HI": [],
     "ID": [],
-    "IL": [],
+    "IL": [
+      {
+        "state": "IL",
+        "state_name": "Illinois",
+        "locality": "Urbana residents consider",
+        "published": "2026-12-09T19:03:04Z",
+        "title": "Urbana residents consider rent control as Illinois bill proposes lifting ban",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSEZDOHN2TVoybXJKWXVTdXBlZ1dsZTdzdG95ZG5mLWRxOVZiYVNueU9rRkl4cTBFZG9rbnYxYW1pZHZFZG5nSDQ4WnJsRGkxUjVCY3JWaGFsZWVvOHllZFJUN1ZTZmJNOGJ6anAxY29fTElvMWctUjQwSWhpczhIdkhZSFN3akNmVGE0MEYzd2E1eVUzRlVRajB4ZExSdHVGLXVHOTc4SkM1SS04WnNFNF83VVI?oc=5",
+        "domain": "cu-citizenaccess.org",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Proposed / Process",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      }
+    ],
     "IN": [],
     "IA": [],
     "KS": [],
@@ -1579,7 +1615,7 @@
         "state": "NY",
         "state_name": "New York",
         "locality": "New York City",
-        "published": "2026-11-24T15:19:23Z",
+        "published": "2026-11-24T08:00:00Z",
         "title": "How Rent Control Leaves Vacant Tens of Thousands of New York City Apartments",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVUlDbTV5QjVBSXdJODRkd1pCbVFjU2p1dllTTkhkQUd3cnBWN294VkFVdVNHOU1MRElFLUxCZ2xUOGdRdm9rdXVNWklFT3lqbmRSbmtPTnZ1UnM3blMzbGU5LXBxbl84M0RDM2pyU0x4VW1kV1JSRzNuU0wtWHhidDlXUDJRVzRqSDgxRng1OE9jNGNNenlQMkhBRktQRThBbVg3SHFYMHVFQ2lO?oc=5",
         "domain": "aei.org",
@@ -1590,8 +1626,7 @@
         "direction_score": 1,
         "property_scope": "Rental housing / multifamily mentioned",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
+        "discovery_provider": "Google News RSS"
       },
       {
         "state": "NY",
@@ -1649,6 +1684,25 @@
     "DC": []
   },
   "locality_feeds": {
+    "IL|Urbana residents consider": [
+      {
+        "state": "IL",
+        "state_name": "Illinois",
+        "locality": "Urbana residents consider",
+        "published": "2026-12-09T19:03:04Z",
+        "title": "Urbana residents consider rent control as Illinois bill proposes lifting ban",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSEZDOHN2TVoybXJKWXVTdXBlZ1dsZTdzdG95ZG5mLWRxOVZiYVNueU9rRkl4cTBFZG9rbnYxYW1pZHZFZG5nSDQ4WnJsRGkxUjVCY3JWaGFsZWVvOHllZFJUN1ZTZmJNOGJ6anAxY29fTElvMWctUjQwSWhpczhIdkhZSFN3akNmVGE0MEYzd2E1eVUzRlVRajB4ZExSdHVGLXVHOTc4SkM1SS04WnNFNF83VVI?oc=5",
+        "domain": "cu-citizenaccess.org",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Proposed / Process",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      }
+    ],
     "CA|Santa Barbara": [
       {
         "state": "CA",
@@ -2034,7 +2088,7 @@
         "state": "NY",
         "state_name": "New York",
         "locality": "New York City",
-        "published": "2026-11-24T15:19:23Z",
+        "published": "2026-11-24T08:00:00Z",
         "title": "How Rent Control Leaves Vacant Tens of Thousands of New York City Apartments",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVUlDbTV5QjVBSXdJODRkd1pCbVFjU2p1dllTTkhkQUd3cnBWN294VkFVdVNHOU1MRElFLUxCZ2xUOGdRdm9rdXVNWklFT3lqbmRSbmtPTnZ1UnM3blMzbGU5LXBxbl84M0RDM2pyU0x4VW1kV1JSRzNuU0wtWHhidDlXUDJRVzRqSDgxRng1OE9jNGNNenlQMkhBRktQRThBbVg3SHFYMHVFQ2lO?oc=5",
         "domain": "aei.org",
@@ -2045,8 +2099,7 @@
         "direction_score": 1,
         "property_scope": "Rental housing / multifamily mentioned",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
+        "discovery_provider": "Google News RSS"
       }
     ],
     "NJ|Jersey City": [
@@ -2249,7 +2302,7 @@
     ]
   },
   "direction_counts": {
-    "Restrictive": 39,
+    "Restrictive": 40,
     "Easing": 4,
     "Neutral": 4
   },
@@ -2261,12 +2314,17 @@
       "google_news_rss": 4
     },
     "errors": 4,
-    "retained_articles": 47
+    "retained_articles": 48
   },
   "errors": [
     {
       "provider": "GDELT",
       "query": 3,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "provider": "GDELT",
+      "query": 1,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
@@ -2277,11 +2335,6 @@
     {
       "provider": "GDELT",
       "query": 4,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "provider": "GDELT",
-      "query": 1,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
