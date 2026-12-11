@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:09:00.554599Z",
+  "generated_at": "2026-12-11T15:25:01.873087Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
@@ -138,7 +138,8 @@
       "direction_score": -1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "NY",
@@ -478,6 +479,23 @@
       "state_name": "Maine",
       "locality": "",
       "published": "2026-11-23T08:00:00Z",
+      "title": "Most Lewiston mobile home residents wouldn’t be covered by the city’s proposed rent cap",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR0JCb2RNSGI0OWZiU0tpOXM0Y2RzRExCLTBfTTV1V0ZFLVFMVnN1bWl2M1pTTHVBOEQ5SUZmaFVsZ09WWG4tNHJ3Q0xTSEVZeWxsWU5NTTV2Smc2ZzhlNkYwM1ZRWEdCZnlNZjV1MkFUSlF1OVBHV2NxOGRHTHAzYWpXUmFfTDZJTDhVaU1BTWxPckp3VmItNzZicm5RbGdfcm0wLTkxNDVsMkxLdlB6S2NnbWxmQWI3Y1JIek5xZlo5RXZM?oc=5",
+      "domain": "bangordailynews.com",
+      "source_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Proposed / Process",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Mobile / manufactured housing",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
+    {
+      "state": "ME",
+      "state_name": "Maine",
+      "locality": "",
+      "published": "2026-11-23T08:00:00Z",
       "title": "Maine lot-rent cap proposal excludes widow, 82, who says a $50 hike could put essentials at risk",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVmtIc1FleURyNThUTVI0Wi1iWVl1TEE0NFR3bXpld0dmd3liM0hVWUFnZGRtQ284X2NSRXlfQXYtdG90cm8tWU1QYXlvWHZkVG45b2hzMjFheW5uZklhZjZWV0RtbjVQaG9VN2E2cEM2NzJBUWx4b3kxdFkyUkRsQXV3cG9aMTUx?oc=5",
       "domain": "yahoo.com",
@@ -487,23 +505,6 @@
       "direction": "Restrictive",
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS"
-    },
-    {
-      "state": "ME",
-      "state_name": "Maine",
-      "locality": "",
-      "published": "2026-11-23T08:00:00Z",
-      "title": "Most Lewiston mobile home residents wouldn’t be covered by the city’s proposed rent cap",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTHJSRE0wZDVHemkxTDhJdF9ldlFjNi1ieV9US3FQTjhqNWg5RWl3YkRmZTNlYnZ2c2lnLXRRRnlzLURkT0pPQ0lfYUx6OFljU0lrUmtWMGNPaGZVaHpsbXRyTnhMNjh6WUp1d1lEcE00TlZsSzhXb200QWoxUjdDTWwxWUVBZF9KT0ZDTy1QNWJKclNsb2R4Y3J6WjVBYVJEd2dlbzdKQkF0LWVaOEE?oc=5",
-      "domain": "bangordailynews.com",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Proposed / Process",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Mobile / manufactured housing",
       "source_tier": "C",
       "discovery_provider": "Google News RSS"
     },
@@ -524,6 +525,23 @@
       "source_tier": "C",
       "discovery_provider": "Google News RSS",
       "carried_forward": true
+    },
+    {
+      "state": "FL",
+      "state_name": "Florida",
+      "locality": "",
+      "published": "2026-11-22T08:00:00Z",
+      "title": "Florida progressive groups plan statewide rent control measure for 2028 ballot",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOcWdpV1VnWjZ6Uld6RmM4Y1FQaWhoY1Y4MUpvcFV2SFVLeEtCd2FOUlAzeDZiN2t5RGplcU9Md2ZabGllcmcyVFFKXzdmSDdpU1lUeEhTRW1ZZ2JFVUJCZmliTWljMWIwQ2N3NF84MVd1enlEdkxtYXJoRXhnbG56MThWa2oxU2hpQndQUDBJam1ENlliMmhHcnBYMV8zanAzdTJ3YWFkQWgxZjY4bnlSeG9ic3Q1RVdyTTlDQmRXYnJTQ2ZFOE5TSS15V0l6cTM4MExXdnFaMEdrN254eS1SYnJvUUJUUGp6VDNzbXZFQmVhS3VFSVBYNlBmUTh3QjBBWG9PSNIBigJBVV95cUxNb2RGMl9lRDI4eXN5QTdMaFlVQm5UWVJzTlAtSWRydWcxY3FOdi1yWVhMQ0lGZjJuQjNNcElrVVZ4VVVmOHBfX1lidjdIa3BMMFRoMXM5SnVCb0tOMDItM1hqWTJnNDI5T2gxVEYwY3Y0aVVVU3kyZi1aLWJYSTJRaVVpTUxjTDZHbDh0QnpxQk5oRjJoelQwTzhIQzR0NkRPUjJ1ODdBdmNkR1hKTjl0NWMzNmFmbnAzMmhldDdOeDJFVWZvcjhET2dYQXZNbkR2Wk9xcllMclY3dl91cEdZdHpGNHZUdjZTbmw1OXpHbmgzdktyUGIzeWpVZ0xzcHpEcnNib0Fhb0NwQQ?oc=5",
+      "domain": "miamitimesonline.com",
+      "source_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Proposed / Process",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
     },
     {
       "state": "US",
@@ -735,23 +753,6 @@
       "carried_forward": true
     },
     {
-      "state": "FL",
-      "state_name": "Florida",
-      "locality": "",
-      "published": "2026-11-12T08:00:00Z",
-      "title": "Florida progressive groups plan statewide rent control measure for 2028 ballot",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNnlacnJfbjhqMVR2SVBVTGM1cWktblJXS2RHOGZZX0NJU1BGM3hlMEF6c3p3MU5qRGZ6UlVicHd4V2wtOGhaYjNmVWdTSkJhZmxTOEhyRTRkUERRZ25Rbm1Rc2lKa0JONlB6TUlVU2lmSWJMNl9MRmdDWGJFV1hNYU5wS01BNjhZdzFodElPa3JOR0pUME9CT2lfQzd6RHVjakdpZVRnOA?oc=5",
-      "domain": "wlrn.org",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Proposed / Process",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS"
-    },
-    {
       "state": "CA",
       "state_name": "California",
       "locality": "Berkeley",
@@ -766,7 +767,8 @@
       "direction_score": -1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "NJ",
@@ -782,23 +784,6 @@
       "direction": "Easing",
       "direction_score": -1,
       "property_scope": "Rental housing / multifamily mentioned",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS"
-    },
-    {
-      "state": "NJ",
-      "state_name": "New Jersey",
-      "locality": "Jersey City",
-      "published": "2026-11-10T08:00:00Z",
-      "title": "Jersey City Council reviews rent control expansion & Newport PILOT at caucus",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUF9OMTdyOER5UFVud1Jlb3BXZXZDa0RPTVppRk42VTRHOXVqalN4dWJtNWdnaTJBTUhHRzZvR2ZLMkFlLVYzb3VpWjhVb0s2TkY1Tng0aEpxTDZfM2RsT1dQOW9mS2ZQM0tLVmQ1RWxsck95M1psUHNuRWNUV212dFhuV3ZIb29vbWpEd0xGdGVTbURvOURjRGNLT1dqenFfeGRxWWxURQ?oc=5",
-      "domain": "hudsoncountyview.com",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Discovery",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
       "discovery_provider": "Google News RSS",
       "carried_forward": true
@@ -894,7 +879,8 @@
         "direction_score": -1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "CA",
@@ -1211,7 +1197,8 @@
         "direction_score": -1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       }
     ],
     "CO": [],
@@ -1222,10 +1209,10 @@
         "state": "FL",
         "state_name": "Florida",
         "locality": "",
-        "published": "2026-11-12T08:00:00Z",
+        "published": "2026-11-22T08:00:00Z",
         "title": "Florida progressive groups plan statewide rent control measure for 2028 ballot",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNnlacnJfbjhqMVR2SVBVTGM1cWktblJXS2RHOGZZX0NJU1BGM3hlMEF6c3p3MU5qRGZ6UlVicHd4V2wtOGhaYjNmVWdTSkJhZmxTOEhyRTRkUERRZ25Rbm1Rc2lKa0JONlB6TUlVU2lmSWJMNl9MRmdDWGJFV1hNYU5wS01BNjhZdzFodElPa3JOR0pUME9CT2lfQzd6RHVjakdpZVRnOA?oc=5",
-        "domain": "wlrn.org",
+        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOcWdpV1VnWjZ6Uld6RmM4Y1FQaWhoY1Y4MUpvcFV2SFVLeEtCd2FOUlAzeDZiN2t5RGplcU9Md2ZabGllcmcyVFFKXzdmSDdpU1lUeEhTRW1ZZ2JFVUJCZmliTWljMWIwQ2N3NF84MVd1enlEdkxtYXJoRXhnbG56MThWa2oxU2hpQndQUDBJam1ENlliMmhHcnBYMV8zanAzdTJ3YWFkQWgxZjY4bnlSeG9ic3Q1RVdyTTlDQmRXYnJTQ2ZFOE5TSS15V0l6cTM4MExXdnFaMEdrN254eS1SYnJvUUJUUGp6VDNzbXZFQmVhS3VFSVBYNlBmUTh3QjBBWG9PSNIBigJBVV95cUxNb2RGMl9lRDI4eXN5QTdMaFlVQm5UWVJzTlAtSWRydWcxY3FOdi1yWVhMQ0lGZjJuQjNNcElrVVZ4VVVmOHBfX1lidjdIa3BMMFRoMXM5SnVCb0tOMDItM1hqWTJnNDI5T2gxVEYwY3Y0aVVVU3kyZi1aLWJYSTJRaVVpTUxjTDZHbDh0QnpxQk5oRjJoelQwTzhIQzR0NkRPUjJ1ODdBdmNkR1hKTjl0NWMzNmFmbnAzMmhldDdOeDJFVWZvcjhET2dYQXZNbkR2Wk9xcllMclY3dl91cEdZdHpGNHZUdjZTbmw1OXpHbmgzdktyUGIzeWpVZ0xzcHpEcnNib0Fhb0NwQQ?oc=5",
+        "domain": "miamitimesonline.com",
         "source_country": "United States",
         "type": "Rent Amount Control",
         "status": "Proposed / Process",
@@ -1269,6 +1256,23 @@
         "state_name": "Maine",
         "locality": "",
         "published": "2026-11-23T08:00:00Z",
+        "title": "Most Lewiston mobile home residents wouldn’t be covered by the city’s proposed rent cap",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR0JCb2RNSGI0OWZiU0tpOXM0Y2RzRExCLTBfTTV1V0ZFLVFMVnN1bWl2M1pTTHVBOEQ5SUZmaFVsZ09WWG4tNHJ3Q0xTSEVZeWxsWU5NTTV2Smc2ZzhlNkYwM1ZRWEdCZnlNZjV1MkFUSlF1OVBHV2NxOGRHTHAzYWpXUmFfTDZJTDhVaU1BTWxPckp3VmItNzZicm5RbGdfcm0wLTkxNDVsMkxLdlB6S2NnbWxmQWI3Y1JIek5xZlo5RXZM?oc=5",
+        "domain": "bangordailynews.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Proposed / Process",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Mobile / manufactured housing",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "ME",
+        "state_name": "Maine",
+        "locality": "",
+        "published": "2026-11-23T08:00:00Z",
         "title": "Maine lot-rent cap proposal excludes widow, 82, who says a $50 hike could put essentials at risk",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVmtIc1FleURyNThUTVI0Wi1iWVl1TEE0NFR3bXpld0dmd3liM0hVWUFnZGRtQ284X2NSRXlfQXYtdG90cm8tWU1QYXlvWHZkVG45b2hzMjFheW5uZklhZjZWV0RtbjVQaG9VN2E2cEM2NzJBUWx4b3kxdFkyUkRsQXV3cG9aMTUx?oc=5",
         "domain": "yahoo.com",
@@ -1278,23 +1282,6 @@
         "direction": "Restrictive",
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "ME",
-        "state_name": "Maine",
-        "locality": "",
-        "published": "2026-11-23T08:00:00Z",
-        "title": "Most Lewiston mobile home residents wouldn’t be covered by the city’s proposed rent cap",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTHJSRE0wZDVHemkxTDhJdF9ldlFjNi1ieV9US3FQTjhqNWg5RWl3YkRmZTNlYnZ2c2lnLXRRRnlzLURkT0pPQ0lfYUx6OFljU0lrUmtWMGNPaGZVaHpsbXRyTnhMNjh6WUp1d1lEcE00TlZsSzhXb200QWoxUjdDTWwxWUVBZF9KT0ZDTy1QNWJKclNsb2R4Y3J6WjVBYVJEd2dlbzdKQkF0LWVaOEE?oc=5",
-        "domain": "bangordailynews.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Proposed / Process",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Mobile / manufactured housing",
         "source_tier": "C",
         "discovery_provider": "Google News RSS"
       }
@@ -1464,23 +1451,6 @@
         "direction": "Easing",
         "direction_score": -1,
         "property_scope": "Rental housing / multifamily mentioned",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "NJ",
-        "state_name": "New Jersey",
-        "locality": "Jersey City",
-        "published": "2026-11-10T08:00:00Z",
-        "title": "Jersey City Council reviews rent control expansion & Newport PILOT at caucus",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUF9OMTdyOER5UFVud1Jlb3BXZXZDa0RPTVppRk42VTRHOXVqalN4dWJtNWdnaTJBTUhHRzZvR2ZLMkFlLVYzb3VpWjhVb0s2TkY1Tng0aEpxTDZfM2RsT1dQOW9mS2ZQM0tLVmQ1RWxsck95M1psUHNuRWNUV212dFhuV3ZIb29vbWpEd0xGdGVTbURvOURjRGNLT1dqenFfeGRxWWxURQ?oc=5",
-        "domain": "hudsoncountyview.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
         "discovery_provider": "Google News RSS",
         "carried_forward": true
@@ -1931,24 +1901,6 @@
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
         "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "NJ",
-        "state_name": "New Jersey",
-        "locality": "Jersey City",
-        "published": "2026-11-10T08:00:00Z",
-        "title": "Jersey City Council reviews rent control expansion & Newport PILOT at caucus",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUF9OMTdyOER5UFVud1Jlb3BXZXZDa0RPTVppRk42VTRHOXVqalN4dWJtNWdnaTJBTUhHRzZvR2ZLMkFlLVYzb3VpWjhVb0s2TkY1Tng0aEpxTDZfM2RsT1dQOW9mS2ZQM0tLVmQ1RWxsck95M1psUHNuRWNUV212dFhuV3ZIb29vbWpEd0xGdGVTbURvOURjRGNLT1dqenFfeGRxWWxURQ?oc=5",
-        "domain": "hudsoncountyview.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
       }
     ],
     "CA|San Francisco": [
@@ -1967,7 +1919,8 @@
         "direction_score": -1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       }
     ],
     "NY|New York": [
@@ -2077,7 +2030,8 @@
         "direction_score": -1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       }
     ],
     "CA|Salinas": [
@@ -2196,7 +2150,7 @@
     ]
   },
   "direction_counts": {
-    "Restrictive": 40,
+    "Restrictive": 39,
     "Easing": 4,
     "Neutral": 2
   },
@@ -2208,17 +2162,12 @@
       "google_news_rss": 4
     },
     "errors": 4,
-    "retained_articles": 46
+    "retained_articles": 45
   },
   "errors": [
     {
       "provider": "GDELT",
-      "query": 3,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "provider": "GDELT",
-      "query": 4,
+      "query": 1,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
@@ -2228,7 +2177,12 @@
     },
     {
       "provider": "GDELT",
-      "query": 1,
+      "query": 4,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "provider": "GDELT",
+      "query": 3,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
