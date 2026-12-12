@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:25:01.873087Z",
+  "generated_at": "2026-12-12T09:46:42.969467Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
@@ -479,23 +479,6 @@
       "state_name": "Maine",
       "locality": "",
       "published": "2026-11-23T08:00:00Z",
-      "title": "Most Lewiston mobile home residents wouldn’t be covered by the city’s proposed rent cap",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR0JCb2RNSGI0OWZiU0tpOXM0Y2RzRExCLTBfTTV1V0ZFLVFMVnN1bWl2M1pTTHVBOEQ5SUZmaFVsZ09WWG4tNHJ3Q0xTSEVZeWxsWU5NTTV2Smc2ZzhlNkYwM1ZRWEdCZnlNZjV1MkFUSlF1OVBHV2NxOGRHTHAzYWpXUmFfTDZJTDhVaU1BTWxPckp3VmItNzZicm5RbGdfcm0wLTkxNDVsMkxLdlB6S2NnbWxmQWI3Y1JIek5xZlo5RXZM?oc=5",
-      "domain": "bangordailynews.com",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Proposed / Process",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Mobile / manufactured housing",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS"
-    },
-    {
-      "state": "ME",
-      "state_name": "Maine",
-      "locality": "",
-      "published": "2026-11-23T08:00:00Z",
       "title": "Maine lot-rent cap proposal excludes widow, 82, who says a $50 hike could put essentials at risk",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVmtIc1FleURyNThUTVI0Wi1iWVl1TEE0NFR3bXpld0dmd3liM0hVWUFnZGRtQ284X2NSRXlfQXYtdG90cm8tWU1QYXlvWHZkVG45b2hzMjFheW5uZklhZjZWV0RtbjVQaG9VN2E2cEM2NzJBUWx4b3kxdFkyUkRsQXV3cG9aMTUx?oc=5",
       "domain": "yahoo.com",
@@ -505,6 +488,23 @@
       "direction": "Restrictive",
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
+    {
+      "state": "ME",
+      "state_name": "Maine",
+      "locality": "",
+      "published": "2026-11-23T08:00:00Z",
+      "title": "Most Lewiston mobile home residents wouldn’t be covered by the city’s proposed rent cap",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR0JCb2RNSGI0OWZiU0tpOXM0Y2RzRExCLTBfTTV1V0ZFLVFMVnN1bWl2M1pTTHVBOEQ5SUZmaFVsZ09WWG4tNHJ3Q0xTSEVZeWxsWU5NTTV2Smc2ZzhlNkYwM1ZRWEdCZnlNZjV1MkFUSlF1OVBHV2NxOGRHTHAzYWpXUmFfTDZJTDhVaU1BTWxPckp3VmItNzZicm5RbGdfcm0wLTkxNDVsMkxLdlB6S2NnbWxmQWI3Y1JIek5xZlo5RXZM?oc=5",
+      "domain": "bangordailynews.com",
+      "source_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Proposed / Process",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Mobile / manufactured housing",
       "source_tier": "C",
       "discovery_provider": "Google News RSS"
     },
@@ -652,6 +652,23 @@
       "state": "NY",
       "state_name": "New York",
       "locality": "",
+      "published": "2026-11-17T08:00:00Z",
+      "title": "Algorithmic rent-pricing ban limits get tested by RealPage’s New York lawsuit",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeXpCRkdwWkczSmpmcXFDWDcyODN1OXJCOVRDSTRBWVZmcWtSelk4M19pR1BvX0pVVlZNWWZfNEpkclRydE5nMnMzOVBmT0s4LW5VbjNZeW5mcmtoS3Y2eE1Wb1V5MndiUklyVnB6NWs2bTRaWS1KLXNiOXgxejM4YVlLVW9WbU5pdnAybkkzTk1LYjBwNGc?oc=5",
+      "domain": "smartcitiesdive.com",
+      "source_country": "United States",
+      "type": "Algorithmic Pricing",
+      "status": "Litigation",
+      "direction": "Neutral",
+      "direction_score": 0,
+      "property_scope": "Landlords / properties using covered pricing software",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
+    {
+      "state": "NY",
+      "state_name": "New York",
+      "locality": "",
       "published": "2026-11-16T08:00:00Z",
       "title": "Realpage’s New York lawsuit tests the limits of algorithmic rent-pricing bans",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWVJ5WG56V3Y0Rk9JWjhtdUhCUG10b3FBdVM3MHdaNHdaYU9pc1RQTlFuZXF4b0xlZ2VrNTliSm10MGQ0RW5tN2dIVEpPOVJtYkVSUHc1R01XU1A5ZHF3a184MW5pWFZrUlYwTW5XejdJZ1lVSHl6OVRiZFJoUDVBZUxHRzVKZmg4c2lqTTl0Zmt3clh1MlE?oc=5",
@@ -671,7 +688,7 @@
       "locality": "Santa Barbara",
       "published": "2026-11-16T08:00:00Z",
       "title": "Local Investor Pays Nearly $12 Million for 40-Unit Santa Barbara Apartment Property Amid Rent Control Uncertainty",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPN1h0bF83TmY5TVptT0JCS0d6d2wxMkdyRWNCemhVeWx2VlA1dWpyWUpvMkg3M0pfZGJvRGluOWpGZWE1dUhvZ2NBaXpyMWFVUEZPV0FtMzZzWlJOWjdLdkRMUWJHYWpyYVV0SUZ2MFZWMnhRV2JsX1ZxdThaZHdPeEdNNzdQWEIyMkZxOXZNbHJRZWF1MU1OX2duMjM4eU1reGZWTW4zdWRPT0R5UmxXTl9VMnp6ejdaUlUwQlFxeG5meklkc0JXd2tQNjZGa3dSaC1wY292ak5QMjhVOWsxYTduWkQ0SkE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTmx3eU5ScDRza0xMZEpvV3lHMmNKNDNUVnExbGI5WFNxaXdjd3RhMkpDbEc1YUQxcHZ0N08wQ0FTQ0ozbUQ4RXo2ZnZQUzQ3Y2NTb0hNdzhZYS1FTEdmNEpKVXQ3c2dudEhXUjlrOGNQQ2JBVHQwZHdYNl9hMnVsWDlsQ19WSUNwQ1JiLTMyOGhNYVZCQ3dyNDhjQkNhcHlVSzRxZ2M5dHZ5b1N3amNRYXVUWWM1QWxBWWdSblQ2YlAzZ3ZjMlRVN2ZxVm9VVHlCdEhGM3JJdnlTdUI4U0M4?oc=5",
       "domain": "independent.com",
       "source_country": "United States",
       "type": "Rent Amount Control",
@@ -748,42 +765,6 @@
       "direction": "Restrictive",
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
-    },
-    {
-      "state": "CA",
-      "state_name": "California",
-      "locality": "Berkeley",
-      "published": "2026-11-11T08:00:00Z",
-      "title": "Berkeley Heights Rent Control Plan Would Cap Increases at 4% or Inflation, Whichever Is Lower",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNYmVpeG1EcXhZeXFybWE5M3djbVhaRkZaRV93WW9YZjlMYXNxVS1OVTBBUHdRaXVmZHp3REJSaVE0NlN2NGh4UDBCNE5VREVOS3QtQ284cjBZUkg0NzdOUncwTlRlcENzaFA3UzhJMjUwZmY0ME1MWmFXT1M0clBkcWpkM3FPbTd6UWtuM1YwWk9vR1NIZzg2R0ZTYUo4WUU0aEktdVBoTV9HVmxSU05WZVNQZVN5aXF6OGRtSE9pbjF5VVJ3SDhCRHNKREwzY0hoNHJJR1JWMV9POHlFZGtnaHdfUGx1VXNLdVZLOXA4WlNrb0tKbUlDYnNsNA?oc=5",
-      "domain": "tapinto.net",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Discovery",
-      "direction": "Easing",
-      "direction_score": -1,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
-    },
-    {
-      "state": "NJ",
-      "state_name": "New Jersey",
-      "locality": "",
-      "published": "2026-11-11T08:00:00Z",
-      "title": "New Jersey Voters Overrule Landlord Opposition and Bring Back $20 Rent Increase Limit",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY1ZnU1VmSlc0YmJ1ZnJuNDdXU2k3QnJ2Z3U4aW5vblBDSk9JUlFEWDktbjZOWlFNNlBHYkN1MXF6Q0pEWkRDUXR2ZUs5U2lISEFCY1lSUVVqZ2NMVEt1QTZ6R1RLMUpTc3N3V1liOURFSjVINXNIM2hXTm1pbndLRFpUTC1oZk5rWjlDQ2JMQm0wZXdXSjhYYllMVGtBMUFVLU1aSw?oc=5",
-      "domain": "yahoo.com",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Proposed / Process",
-      "direction": "Easing",
-      "direction_score": -1,
-      "property_scope": "Rental housing / multifamily mentioned",
       "source_tier": "C",
       "discovery_provider": "Google News RSS",
       "carried_forward": true
@@ -1153,7 +1134,7 @@
         "locality": "Santa Barbara",
         "published": "2026-11-16T08:00:00Z",
         "title": "Local Investor Pays Nearly $12 Million for 40-Unit Santa Barbara Apartment Property Amid Rent Control Uncertainty",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPN1h0bF83TmY5TVptT0JCS0d6d2wxMkdyRWNCemhVeWx2VlA1dWpyWUpvMkg3M0pfZGJvRGluOWpGZWE1dUhvZ2NBaXpyMWFVUEZPV0FtMzZzWlJOWjdLdkRMUWJHYWpyYVV0SUZ2MFZWMnhRV2JsX1ZxdThaZHdPeEdNNzdQWEIyMkZxOXZNbHJRZWF1MU1OX2duMjM4eU1reGZWTW4zdWRPT0R5UmxXTl9VMnp6ejdaUlUwQlFxeG5meklkc0JXd2tQNjZGa3dSaC1wY292ak5QMjhVOWsxYTduWkQ0SkE?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTmx3eU5ScDRza0xMZEpvV3lHMmNKNDNUVnExbGI5WFNxaXdjd3RhMkpDbEc1YUQxcHZ0N08wQ0FTQ0ozbUQ4RXo2ZnZQUzQ3Y2NTb0hNdzhZYS1FTEdmNEpKVXQ3c2dudEhXUjlrOGNQQ2JBVHQwZHdYNl9hMnVsWDlsQ19WSUNwQ1JiLTMyOGhNYVZCQ3dyNDhjQkNhcHlVSzRxZ2M5dHZ5b1N3amNRYXVUWWM1QWxBWWdSblQ2YlAzZ3ZjMlRVN2ZxVm9VVHlCdEhGM3JJdnlTdUI4U0M4?oc=5",
         "domain": "independent.com",
         "source_country": "United States",
         "type": "Rent Amount Control",
@@ -1178,24 +1159,6 @@
         "direction": "Restrictive",
         "direction_score": 1,
         "property_scope": "Registered rental units; ordinance-specific coverage",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Berkeley",
-        "published": "2026-11-11T08:00:00Z",
-        "title": "Berkeley Heights Rent Control Plan Would Cap Increases at 4% or Inflation, Whichever Is Lower",
-        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNYmVpeG1EcXhZeXFybWE5M3djbVhaRkZaRV93WW9YZjlMYXNxVS1OVTBBUHdRaXVmZHp3REJSaVE0NlN2NGh4UDBCNE5VREVOS3QtQ284cjBZUkg0NzdOUncwTlRlcENzaFA3UzhJMjUwZmY0ME1MWmFXT1M0clBkcWpkM3FPbTd6UWtuM1YwWk9vR1NIZzg2R0ZTYUo4WUU0aEktdVBoTV9HVmxSU05WZVNQZVN5aXF6OGRtSE9pbjF5VVJ3SDhCRHNKREwzY0hoNHJJR1JWMV9POHlFZGtnaHdfUGx1VXNLdVZLOXA4WlNrb0tKbUlDYnNsNA?oc=5",
-        "domain": "tapinto.net",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Easing",
-        "direction_score": -1,
-        "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
         "discovery_provider": "Google News RSS",
         "carried_forward": true
@@ -1256,23 +1219,6 @@
         "state_name": "Maine",
         "locality": "",
         "published": "2026-11-23T08:00:00Z",
-        "title": "Most Lewiston mobile home residents wouldn’t be covered by the city’s proposed rent cap",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR0JCb2RNSGI0OWZiU0tpOXM0Y2RzRExCLTBfTTV1V0ZFLVFMVnN1bWl2M1pTTHVBOEQ5SUZmaFVsZ09WWG4tNHJ3Q0xTSEVZeWxsWU5NTTV2Smc2ZzhlNkYwM1ZRWEdCZnlNZjV1MkFUSlF1OVBHV2NxOGRHTHAzYWpXUmFfTDZJTDhVaU1BTWxPckp3VmItNzZicm5RbGdfcm0wLTkxNDVsMkxLdlB6S2NnbWxmQWI3Y1JIek5xZlo5RXZM?oc=5",
-        "domain": "bangordailynews.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Proposed / Process",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Mobile / manufactured housing",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "ME",
-        "state_name": "Maine",
-        "locality": "",
-        "published": "2026-11-23T08:00:00Z",
         "title": "Maine lot-rent cap proposal excludes widow, 82, who says a $50 hike could put essentials at risk",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVmtIc1FleURyNThUTVI0Wi1iWVl1TEE0NFR3bXpld0dmd3liM0hVWUFnZGRtQ284X2NSRXlfQXYtdG90cm8tWU1QYXlvWHZkVG45b2hzMjFheW5uZklhZjZWV0RtbjVQaG9VN2E2cEM2NzJBUWx4b3kxdFkyUkRsQXV3cG9aMTUx?oc=5",
         "domain": "yahoo.com",
@@ -1282,6 +1228,23 @@
         "direction": "Restrictive",
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "ME",
+        "state_name": "Maine",
+        "locality": "",
+        "published": "2026-11-23T08:00:00Z",
+        "title": "Most Lewiston mobile home residents wouldn’t be covered by the city’s proposed rent cap",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR0JCb2RNSGI0OWZiU0tpOXM0Y2RzRExCLTBfTTV1V0ZFLVFMVnN1bWl2M1pTTHVBOEQ5SUZmaFVsZ09WWG4tNHJ3Q0xTSEVZeWxsWU5NTTV2Smc2ZzhlNkYwM1ZRWEdCZnlNZjV1MkFUSlF1OVBHV2NxOGRHTHAzYWpXUmFfTDZJTDhVaU1BTWxPckp3VmItNzZicm5RbGdfcm0wLTkxNDVsMkxLdlB6S2NnbWxmQWI3Y1JIek5xZlo5RXZM?oc=5",
+        "domain": "bangordailynews.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Proposed / Process",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Mobile / manufactured housing",
         "source_tier": "C",
         "discovery_provider": "Google News RSS"
       }
@@ -1436,24 +1399,6 @@
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
         "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "NJ",
-        "state_name": "New Jersey",
-        "locality": "",
-        "published": "2026-11-11T08:00:00Z",
-        "title": "New Jersey Voters Overrule Landlord Opposition and Bring Back $20 Rent Increase Limit",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY1ZnU1VmSlc0YmJ1ZnJuNDdXU2k3QnJ2Z3U4aW5vblBDSk9JUlFEWDktbjZOWlFNNlBHYkN1MXF6Q0pEWkRDUXR2ZUs5U2lISEFCY1lSUVVqZ2NMVEt1QTZ6R1RLMUpTc3N3V1liOURFSjVINXNIM2hXTm1pbndLRFpUTC1oZk5rWjlDQ2JMQm0wZXdXSjhYYllMVGtBMUFVLU1aSw?oc=5",
-        "domain": "yahoo.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Proposed / Process",
-        "direction": "Easing",
-        "direction_score": -1,
-        "property_scope": "Rental housing / multifamily mentioned",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
       }
     ],
     "NM": [],
@@ -1523,6 +1468,23 @@
         "direction": "Restrictive",
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "NY",
+        "state_name": "New York",
+        "locality": "",
+        "published": "2026-11-17T08:00:00Z",
+        "title": "Algorithmic rent-pricing ban limits get tested by RealPage’s New York lawsuit",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeXpCRkdwWkczSmpmcXFDWDcyODN1OXJCOVRDSTRBWVZmcWtSelk4M19pR1BvX0pVVlZNWWZfNEpkclRydE5nMnMzOVBmT0s4LW5VbjNZeW5mcmtoS3Y2eE1Wb1V5MndiUklyVnB6NWs2bTRaWS1KLXNiOXgxejM4YVlLVW9WbU5pdnAybkkzTk1LYjBwNGc?oc=5",
+        "domain": "smartcitiesdive.com",
+        "source_country": "United States",
+        "type": "Algorithmic Pricing",
+        "status": "Litigation",
+        "direction": "Neutral",
+        "direction_score": 0,
+        "property_scope": "Landlords / properties using covered pricing software",
         "source_tier": "C",
         "discovery_provider": "Google News RSS"
       },
@@ -1804,7 +1766,7 @@
         "locality": "Santa Barbara",
         "published": "2026-11-16T08:00:00Z",
         "title": "Local Investor Pays Nearly $12 Million for 40-Unit Santa Barbara Apartment Property Amid Rent Control Uncertainty",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPN1h0bF83TmY5TVptT0JCS0d6d2wxMkdyRWNCemhVeWx2VlA1dWpyWUpvMkg3M0pfZGJvRGluOWpGZWE1dUhvZ2NBaXpyMWFVUEZPV0FtMzZzWlJOWjdLdkRMUWJHYWpyYVV0SUZ2MFZWMnhRV2JsX1ZxdThaZHdPeEdNNzdQWEIyMkZxOXZNbHJRZWF1MU1OX2duMjM4eU1reGZWTW4zdWRPT0R5UmxXTl9VMnp6ejdaUlUwQlFxeG5meklkc0JXd2tQNjZGa3dSaC1wY292ak5QMjhVOWsxYTduWkQ0SkE?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTmx3eU5ScDRza0xMZEpvV3lHMmNKNDNUVnExbGI5WFNxaXdjd3RhMkpDbEc1YUQxcHZ0N08wQ0FTQ0ozbUQ4RXo2ZnZQUzQ3Y2NTb0hNdzhZYS1FTEdmNEpKVXQ3c2dudEhXUjlrOGNQQ2JBVHQwZHdYNl9hMnVsWDlsQ19WSUNwQ1JiLTMyOGhNYVZCQ3dyNDhjQkNhcHlVSzRxZ2M5dHZ5b1N3amNRYXVUWWM1QWxBWWdSblQ2YlAzZ3ZjMlRVN2ZxVm9VVHlCdEhGM3JJdnlTdUI4U0M4?oc=5",
         "domain": "independent.com",
         "source_country": "United States",
         "type": "Rent Amount Control",
@@ -2014,24 +1976,6 @@
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
         "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Berkeley",
-        "published": "2026-11-11T08:00:00Z",
-        "title": "Berkeley Heights Rent Control Plan Would Cap Increases at 4% or Inflation, Whichever Is Lower",
-        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNYmVpeG1EcXhZeXFybWE5M3djbVhaRkZaRV93WW9YZjlMYXNxVS1OVTBBUHdRaXVmZHp3REJSaVE0NlN2NGh4UDBCNE5VREVOS3QtQ284cjBZUkg0NzdOUncwTlRlcENzaFA3UzhJMjUwZmY0ME1MWmFXT1M0clBkcWpkM3FPbTd6UWtuM1YwWk9vR1NIZzg2R0ZTYUo4WUU0aEktdVBoTV9HVmxSU05WZVNQZVN5aXF6OGRtSE9pbjF5VVJ3SDhCRHNKREwzY0hoNHJJR1JWMV9POHlFZGtnaHdfUGx1VXNLdVZLOXA4WlNrb0tKbUlDYnNsNA?oc=5",
-        "domain": "tapinto.net",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Easing",
-        "direction_score": -1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
       }
     ],
     "CA|Salinas": [
@@ -2151,8 +2095,8 @@
   },
   "direction_counts": {
     "Restrictive": 39,
-    "Easing": 4,
-    "Neutral": 2
+    "Easing": 2,
+    "Neutral": 3
   },
   "health": {
     "queries": 8,
@@ -2162,17 +2106,12 @@
       "google_news_rss": 4
     },
     "errors": 4,
-    "retained_articles": 45
+    "retained_articles": 44
   },
   "errors": [
     {
       "provider": "GDELT",
-      "query": 1,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "provider": "GDELT",
-      "query": 2,
+      "query": 3,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
@@ -2182,7 +2121,12 @@
     },
     {
       "provider": "GDELT",
-      "query": 3,
+      "query": 2,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "provider": "GDELT",
+      "query": 1,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
