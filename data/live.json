@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:46:42.969467Z",
+  "generated_at": "2026-12-13T04:41:27.109471Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
@@ -36,7 +36,8 @@
       "direction_score": 1,
       "property_scope": "Registered rental units; ordinance-specific coverage",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "IL",
@@ -441,6 +442,23 @@
       "discovery_provider": "Google News RSS"
     },
     {
+      "state": "ME",
+      "state_name": "Maine",
+      "locality": "",
+      "published": "2026-11-24T08:00:00Z",
+      "title": "Maine lot-rent cap proposal excludes widow, 82, who says a $50 hike could put essentials at risk",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVmtIc1FleURyNThUTVI0Wi1iWVl1TEE0NFR3bXpld0dmd3liM0hVWUFnZGRtQ284X2NSRXlfQXYtdG90cm8tWU1QYXlvWHZkVG45b2hzMjFheW5uZklhZjZWV0RtbjVQaG9VN2E2cEM2NzJBUWx4b3kxdFkyUkRsQXV3cG9aMTUx?oc=5",
+      "domain": "yahoo.com",
+      "source_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Proposed / Process",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
+    {
       "state": "NY",
       "state_name": "New York",
       "locality": "",
@@ -468,23 +486,6 @@
       "source_country": "United States",
       "type": "Rent Amount Control",
       "status": "Discovery",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS"
-    },
-    {
-      "state": "ME",
-      "state_name": "Maine",
-      "locality": "",
-      "published": "2026-11-23T08:00:00Z",
-      "title": "Maine lot-rent cap proposal excludes widow, 82, who says a $50 hike could put essentials at risk",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVmtIc1FleURyNThUTVI0Wi1iWVl1TEE0NFR3bXpld0dmd3liM0hVWUFnZGRtQ284X2NSRXlfQXYtdG90cm8tWU1QYXlvWHZkVG45b2hzMjFheW5uZklhZjZWV0RtbjVQaG9VN2E2cEM2NzJBUWx4b3kxdFkyUkRsQXV3cG9aMTUx?oc=5",
-      "domain": "yahoo.com",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Proposed / Process",
       "direction": "Restrictive",
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
@@ -663,7 +664,8 @@
       "direction_score": 0,
       "property_scope": "Landlords / properties using covered pricing software",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "NY",
@@ -809,7 +811,8 @@
         "direction_score": 1,
         "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "CA",
@@ -1218,7 +1221,7 @@
         "state": "ME",
         "state_name": "Maine",
         "locality": "",
-        "published": "2026-11-23T08:00:00Z",
+        "published": "2026-11-24T08:00:00Z",
         "title": "Maine lot-rent cap proposal excludes widow, 82, who says a $50 hike could put essentials at risk",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVmtIc1FleURyNThUTVI0Wi1iWVl1TEE0NFR3bXpld0dmd3liM0hVWUFnZGRtQ284X2NSRXlfQXYtdG90cm8tWU1QYXlvWHZkVG45b2hzMjFheW5uZklhZjZWV0RtbjVQaG9VN2E2cEM2NzJBUWx4b3kxdFkyUkRsQXV3cG9aMTUx?oc=5",
         "domain": "yahoo.com",
@@ -1486,7 +1489,8 @@
         "direction_score": 0,
         "property_scope": "Landlords / properties using covered pricing software",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "NY",
@@ -1561,7 +1565,8 @@
         "direction_score": 1,
         "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "CA",
@@ -2121,12 +2126,12 @@
     },
     {
       "provider": "GDELT",
-      "query": 2,
+      "query": 1,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "provider": "GDELT",
-      "query": 1,
+      "query": 2,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
