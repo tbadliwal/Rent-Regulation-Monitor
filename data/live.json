@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:41:27.109471Z",
+  "generated_at": "2026-12-13T21:57:34.432761Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
@@ -71,7 +71,8 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "CA",
@@ -122,7 +123,8 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "CA",
@@ -576,8 +578,7 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
+      "discovery_provider": "Google News RSS"
     },
     {
       "state": "US",
@@ -751,23 +752,6 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
-    },
-    {
-      "state": "MD",
-      "state_name": "Maryland",
-      "locality": "Frederick",
-      "published": "2026-11-12T08:18:48Z",
-      "title": "From 'Toothless Bulldog' to Rent Control Enforcer: Frederick Opoku's battle to regulate rents in Ghana",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdVlwcXU2M1ZRc3lSQzBhUjcwZXRkLWZtSEhoN3ZJRmZtRURnaHdoWTltRU1mZ3QzeUwwUnkyMGlwZklzUVhnZmV5eU83ZkZUcEtYeThELTBob2tnVy1ZcTMzZjRpWUxvYU16ODhMcDdLNFp4dHFrYllXU1ZYZF92ZldzMFVXZjh4ZzJMLS1LcHJ3Wk04MmF2NHNta2x2MkgzWjQzbm9BeHdVNElVSkZWRTNVRTZ6Tk5qbUlGRzhoMkhLVUlITU9FWHBBVEhzNDVjWnJJYTJXTFRfdWszeC1hX3FEdnRhSk8tTnJxeDVfMA?oc=5",
-      "domain": "ghanaweb.com",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Enforcement / Administration",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
       "discovery_provider": "Google News RSS",
       "carried_forward": true
     }
@@ -791,7 +775,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       }
     ],
     "AR": [],
@@ -829,7 +814,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "CA",
@@ -1288,24 +1274,6 @@
         "source_tier": "C",
         "discovery_provider": "Google News RSS",
         "carried_forward": true
-      },
-      {
-        "state": "MD",
-        "state_name": "Maryland",
-        "locality": "Frederick",
-        "published": "2026-11-12T08:18:48Z",
-        "title": "From 'Toothless Bulldog' to Rent Control Enforcer: Frederick Opoku's battle to regulate rents in Ghana",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdVlwcXU2M1ZRc3lSQzBhUjcwZXRkLWZtSEhoN3ZJRmZtRURnaHdoWTltRU1mZ3QzeUwwUnkyMGlwZklzUVhnZmV5eU83ZkZUcEtYeThELTBob2tnVy1ZcTMzZjRpWUxvYU16ODhMcDdLNFp4dHFrYllXU1ZYZF92ZldzMFVXZjh4ZzJMLS1LcHJ3Wk04MmF2NHNta2x2MkgzWjQzbm9BeHdVNElVSkZWRTNVRTZ6Tk5qbUlGRzhoMkhLVUlITU9FWHBBVEhzNDVjWnJJYTJXTFRfdWszeC1hX3FEdnRhSk8tTnJxeDVfMA?oc=5",
-        "domain": "ghanaweb.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Enforcement / Administration",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
       }
     ],
     "MA": [],
@@ -1401,7 +1369,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       }
     ],
     "NM": [],
@@ -1675,7 +1644,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "CA",
@@ -1867,7 +1837,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       }
     ],
     "CA|San Francisco": [
@@ -2057,24 +2028,6 @@
         "source_tier": "C",
         "discovery_provider": "Google News RSS",
         "carried_forward": true
-      },
-      {
-        "state": "MD",
-        "state_name": "Maryland",
-        "locality": "Frederick",
-        "published": "2026-11-12T08:18:48Z",
-        "title": "From 'Toothless Bulldog' to Rent Control Enforcer: Frederick Opoku's battle to regulate rents in Ghana",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdVlwcXU2M1ZRc3lSQzBhUjcwZXRkLWZtSEhoN3ZJRmZtRURnaHdoWTltRU1mZ3QzeUwwUnkyMGlwZklzUVhnZmV5eU83ZkZUcEtYeThELTBob2tnVy1ZcTMzZjRpWUxvYU16ODhMcDdLNFp4dHFrYllXU1ZYZF92ZldzMFVXZjh4ZzJMLS1LcHJ3Wk04MmF2NHNta2x2MkgzWjQzbm9BeHdVNElVSkZWRTNVRTZ6Tk5qbUlGRzhoMkhLVUlITU9FWHBBVEhzNDVjWnJJYTJXTFRfdWszeC1hX3FEdnRhSk8tTnJxeDVfMA?oc=5",
-        "domain": "ghanaweb.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Enforcement / Administration",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
       }
     ],
     "CA|Oakland": [
@@ -2099,7 +2052,7 @@
     ]
   },
   "direction_counts": {
-    "Restrictive": 39,
+    "Restrictive": 38,
     "Easing": 2,
     "Neutral": 3
   },
@@ -2111,28 +2064,28 @@
       "google_news_rss": 4
     },
     "errors": 4,
-    "retained_articles": 44
+    "retained_articles": 43
   },
   "errors": [
     {
       "provider": "GDELT",
       "query": 3,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "provider": "GDELT",
       "query": 4,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "provider": "GDELT",
       "query": 1,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "provider": "GDELT",
       "query": 2,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ],
   "method": "Parallel GDELT DOC 2.0 plus U.S.-localized Google News RSS topical discovery; U.S.-jurisdiction filter; state/locality assignment after retrieval; 30-day window; prior snapshot preserved only if all upstream queries fail."
