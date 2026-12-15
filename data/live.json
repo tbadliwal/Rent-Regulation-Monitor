@@ -1,9 +1,43 @@
 {
-  "generated_at": "2026-12-14T14:32:28.438698Z",
+  "generated_at": "2026-12-15T14:10:59.730522Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
   "articles": [
+    {
+      "state": "NY",
+      "state_name": "New York",
+      "locality": "New York",
+      "published": "2026-12-14T18:45:20Z",
+      "title": "New York tenants face rent increases of up to 50% after their townhomes changed ownership, prompting an em",
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOOGRFWmZjUXZYcWtBQTV1Q3pfS01QWGRNdk9HNjVIN0dqQXhTd0VTbFpXMU8zel9UM3ZrZ01adFo5Q1BhWlQ3TmRsdk9LMWpqd0RQNU1fWFNnV00xcTlwRlVaOTV2dWcxc0c1dVQ2ajN3WXZTcHpCV1BDcklKT3U3Y2ExcTRTOG91YXQ3NFBvWnB0SWlpMHRRWFlsUUh6Mm16a0pBd0tkYVdMZy1yel9kU2l2bFA4Z1FJenY0ZW1kU3I1UnA0azY4UTJmOVhfSndoNzZXeHFXWFdsd1o5NGVqLV92dEFOM3BrYWZYUVRDM3NfbmR4T2FlUkFrd0xEUVlObXg2MUt4TkFZUHNBT2N1Nm12RTA4ZEs1MmhzXzdJbzE2TURNR0RDZWh6ZTlZWHFyMXI1ZURXOFpid2x20gHCAkFVX3lxTE1lMl80d0xzblIybG5NMGpPNFRHSnVBeHJDd3FYYXFMTktINWpTNy1XU1Vwcm0zODM1cnB3bGxvd19lQjJpZ3B0bVNGOHVXbFlGTUR1NlJBMHR5UnlEWS11WUNRRlBDMmloOGNKM3Z1R1JzcEthWnNsSDhlVmRGX3JLcGRCdUhXMURkdGd3dDFLQXNQZlp1V3MyT0o0SkJtVk5NM1NueURta3FxdDlzbmJlR3Z6WEJFM3VqV0NCcWc1Wjk2VGlCQVhyN3ZxNXI5ckJlX3h3dWNXSE5OUzdWS2YxaFA5RzE0ZUlfcEpBdGxnTkxZSVh1dnFOTDgzd096dGNUWk02T1dlRHdwcXluRTdNQV9EamlwcjFFbkNKSG12bDlNNnktak1BQUlWeWNwalpqNWpuOURqNnI4R0FTUGtVVXc?oc=5",
+      "domain": "m.economictimes.com",
+      "source_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Discovery",
+      "direction": "Neutral",
+      "direction_score": 0,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
+    {
+      "state": "FL",
+      "state_name": "Florida",
+      "locality": "",
+      "published": "2026-12-14T01:19:00Z",
+      "title": "Proposed Florida amendment would override rent control ban",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQjBZSHNMUGFqak5nUUR0d0E3Ymg5U095NzhYZFNRa0didkNZZzRIY2NmbjBtcERhT29ZSVdxNEFUcURnTnFrRnJOQ2FPdWp2X0YtSjZXalNJblQ1YURydnRIX21iODFxTGYzZTllUnN2Vk9YZkdGRmxaaHV1alktaTBmMjZJMmFyVUNkV1JkdVE5Y3RtenJzeW54ODV6SUUzN0wybTFtMA?oc=5",
+      "domain": "baynews9.com",
+      "source_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Proposed / Process",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
     {
       "state": "VA",
       "state_name": "Virginia",
@@ -211,7 +245,8 @@
       "direction_score": 1,
       "property_scope": "Rental housing / multifamily mentioned",
       "source_tier": "A",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "CA",
@@ -580,7 +615,8 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "US",
@@ -1147,6 +1183,23 @@
         "state": "FL",
         "state_name": "Florida",
         "locality": "",
+        "published": "2026-12-14T01:19:00Z",
+        "title": "Proposed Florida amendment would override rent control ban",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQjBZSHNMUGFqak5nUUR0d0E3Ymg5U095NzhYZFNRa0didkNZZzRIY2NmbjBtcERhT29ZSVdxNEFUcURnTnFrRnJOQ2FPdWp2X0YtSjZXalNJblQ1YURydnRIX21iODFxTGYzZTllUnN2Vk9YZkdGRmxaaHV1alktaTBmMjZJMmFyVUNkV1JkdVE5Y3RtenJzeW54ODV6SUUzN0wybTFtMA?oc=5",
+        "domain": "baynews9.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Proposed / Process",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "FL",
+        "state_name": "Florida",
+        "locality": "",
         "published": "2026-11-22T08:00:00Z",
         "title": "Florida progressive groups plan statewide rent control measure for 2028 ballot",
         "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOcWdpV1VnWjZ6Uld6RmM4Y1FQaWhoY1Y4MUpvcFV2SFVLeEtCd2FOUlAzeDZiN2t5RGplcU9Md2ZabGllcmcyVFFKXzdmSDdpU1lUeEhTRW1ZZ2JFVUJCZmliTWljMWIwQ2N3NF84MVd1enlEdkxtYXJoRXhnbG56MThWa2oxU2hpQndQUDBJam1ENlliMmhHcnBYMV8zanAzdTJ3YWFkQWgxZjY4bnlSeG9ic3Q1RVdyTTlDQmRXYnJTQ2ZFOE5TSS15V0l6cTM4MExXdnFaMEdrN254eS1SYnJvUUJUUGp6VDNzbXZFQmVhS3VFSVBYNlBmUTh3QjBBWG9PSNIBigJBVV95cUxNb2RGMl9lRDI4eXN5QTdMaFlVQm5UWVJzTlAtSWRydWcxY3FOdi1yWVhMQ0lGZjJuQjNNcElrVVZ4VVVmOHBfX1lidjdIa3BMMFRoMXM5SnVCb0tOMDItM1hqWTJnNDI5T2gxVEYwY3Y0aVVVU3kyZi1aLWJYSTJRaVVpTUxjTDZHbDh0QnpxQk5oRjJoelQwTzhIQzR0NkRPUjJ1ODdBdmNkR1hKTjl0NWMzNmFmbnAzMmhldDdOeDJFVWZvcjhET2dYQXZNbkR2Wk9xcllMclY3dl91cEdZdHpGNHZUdjZTbmw1OXpHbmgzdktyUGIzeWpVZ0xzcHpEcnNib0Fhb0NwQQ?oc=5",
@@ -1346,6 +1399,23 @@
       {
         "state": "NY",
         "state_name": "New York",
+        "locality": "New York",
+        "published": "2026-12-14T18:45:20Z",
+        "title": "New York tenants face rent increases of up to 50% after their townhomes changed ownership, prompting an em",
+        "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOOGRFWmZjUXZYcWtBQTV1Q3pfS01QWGRNdk9HNjVIN0dqQXhTd0VTbFpXMU8zel9UM3ZrZ01adFo5Q1BhWlQ3TmRsdk9LMWpqd0RQNU1fWFNnV00xcTlwRlVaOTV2dWcxc0c1dVQ2ajN3WXZTcHpCV1BDcklKT3U3Y2ExcTRTOG91YXQ3NFBvWnB0SWlpMHRRWFlsUUh6Mm16a0pBd0tkYVdMZy1yel9kU2l2bFA4Z1FJenY0ZW1kU3I1UnA0azY4UTJmOVhfSndoNzZXeHFXWFdsd1o5NGVqLV92dEFOM3BrYWZYUVRDM3NfbmR4T2FlUkFrd0xEUVlObXg2MUt4TkFZUHNBT2N1Nm12RTA4ZEs1MmhzXzdJbzE2TURNR0RDZWh6ZTlZWHFyMXI1ZURXOFpid2x20gHCAkFVX3lxTE1lMl80d0xzblIybG5NMGpPNFRHSnVBeHJDd3FYYXFMTktINWpTNy1XU1Vwcm0zODM1cnB3bGxvd19lQjJpZ3B0bVNGOHVXbFlGTUR1NlJBMHR5UnlEWS11WUNRRlBDMmloOGNKM3Z1R1JzcEthWnNsSDhlVmRGX3JLcGRCdUhXMURkdGd3dDFLQXNQZlp1V3MyT0o0SkJtVk5NM1NueURta3FxdDlzbmJlR3Z6WEJFM3VqV0NCcWc1Wjk2VGlCQVhyN3ZxNXI5ckJlX3h3dWNXSE5OUzdWS2YxaFA5RzE0ZUlfcEpBdGxnTkxZSVh1dnFOTDgzd096dGNUWk02T1dlRHdwcXluRTdNQV9EamlwcjFFbkNKSG12bDlNNnktak1BQUlWeWNwalpqNWpuOURqNnI4R0FTUGtVVXc?oc=5",
+        "domain": "m.economictimes.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Neutral",
+        "direction_score": 0,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "NY",
+        "state_name": "New York",
         "locality": "",
         "published": "2026-12-08T04:22:54Z",
         "title": "Hilton could get New York's Good Cause Eviction Law after Cedar Hill tenants report up to 50% rent hikes",
@@ -1375,7 +1445,8 @@
         "direction_score": 1,
         "property_scope": "Rental housing / multifamily mentioned",
         "source_tier": "A",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "NY",
@@ -1486,6 +1557,43 @@
     "DC": []
   },
   "locality_feeds": {
+    "NY|New York": [
+      {
+        "state": "NY",
+        "state_name": "New York",
+        "locality": "New York",
+        "published": "2026-12-14T18:45:20Z",
+        "title": "New York tenants face rent increases of up to 50% after their townhomes changed ownership, prompting an em",
+        "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOOGRFWmZjUXZYcWtBQTV1Q3pfS01QWGRNdk9HNjVIN0dqQXhTd0VTbFpXMU8zel9UM3ZrZ01adFo5Q1BhWlQ3TmRsdk9LMWpqd0RQNU1fWFNnV00xcTlwRlVaOTV2dWcxc0c1dVQ2ajN3WXZTcHpCV1BDcklKT3U3Y2ExcTRTOG91YXQ3NFBvWnB0SWlpMHRRWFlsUUh6Mm16a0pBd0tkYVdMZy1yel9kU2l2bFA4Z1FJenY0ZW1kU3I1UnA0azY4UTJmOVhfSndoNzZXeHFXWFdsd1o5NGVqLV92dEFOM3BrYWZYUVRDM3NfbmR4T2FlUkFrd0xEUVlObXg2MUt4TkFZUHNBT2N1Nm12RTA4ZEs1MmhzXzdJbzE2TURNR0RDZWh6ZTlZWHFyMXI1ZURXOFpid2x20gHCAkFVX3lxTE1lMl80d0xzblIybG5NMGpPNFRHSnVBeHJDd3FYYXFMTktINWpTNy1XU1Vwcm0zODM1cnB3bGxvd19lQjJpZ3B0bVNGOHVXbFlGTUR1NlJBMHR5UnlEWS11WUNRRlBDMmloOGNKM3Z1R1JzcEthWnNsSDhlVmRGX3JLcGRCdUhXMURkdGd3dDFLQXNQZlp1V3MyT0o0SkJtVk5NM1NueURta3FxdDlzbmJlR3Z6WEJFM3VqV0NCcWc1Wjk2VGlCQVhyN3ZxNXI5ckJlX3h3dWNXSE5OUzdWS2YxaFA5RzE0ZUlfcEpBdGxnTkxZSVh1dnFOTDgzd096dGNUWk02T1dlRHdwcXluRTdNQV9EamlwcjFFbkNKSG12bDlNNnktak1BQUlWeWNwalpqNWpuOURqNnI4R0FTUGtVVXc?oc=5",
+        "domain": "m.economictimes.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Neutral",
+        "direction_score": 0,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "NY",
+        "state_name": "New York",
+        "locality": "New York",
+        "published": "2026-12-06T19:14:41Z",
+        "title": "Tenants: Know Your Rights - Market Rate Apartments and Good Cause Protections | Events | City of New York",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ2tWN0x3QjFlc0tXN19NNGJiYk5lMGRHb1lOU1VWVy1sM0RYTC1xbjhVOXQ3bXdtbGZrQXV3UzUtYWJyTk10V3NESWhtY2JGbUdnTklrSDF0M0kzeXBPRGJENDVSZ21LVHVPX2I4cmZaQ0w2UjhCb2p2Z0hfZkptSTljM1B0Y0ozQ2oxd1Y3NFlMeVRzVF9oWmRRQWNvdDRVbXI5VDNBdXFSbktuekNiTm9WNjZDZzItZXQ1LQ?oc=5",
+        "domain": "nyc.gov",
+        "source_country": "United States",
+        "type": "Good Cause / Just Cause",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Rental housing / multifamily mentioned",
+        "source_tier": "A",
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
+      }
+    ],
     "CA|Pasadena": [
       {
         "state": "CA",
@@ -1811,25 +1919,6 @@
         "carried_forward": true
       }
     ],
-    "NY|New York": [
-      {
-        "state": "NY",
-        "state_name": "New York",
-        "locality": "New York",
-        "published": "2026-12-06T19:14:41Z",
-        "title": "Tenants: Know Your Rights - Market Rate Apartments and Good Cause Protections | Events | City of New York",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ2tWN0x3QjFlc0tXN19NNGJiYk5lMGRHb1lOU1VWVy1sM0RYTC1xbjhVOXQ3bXdtbGZrQXV3UzUtYWJyTk10V3NESWhtY2JGbUdnTklrSDF0M0kzeXBPRGJENDVSZ21LVHVPX2I4cmZaQ0w2UjhCb2p2Z0hfZkptSTljM1B0Y0ozQ2oxd1Y3NFlMeVRzVF9oWmRRQWNvdDRVbXI5VDNBdXFSbktuekNiTm9WNjZDZzItZXQ1LQ?oc=5",
-        "domain": "nyc.gov",
-        "source_country": "United States",
-        "type": "Good Cause / Just Cause",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Rental housing / multifamily mentioned",
-        "source_tier": "A",
-        "discovery_provider": "Google News RSS"
-      }
-    ],
     "CA|Santa Monica": [
       {
         "state": "CA",
@@ -2004,9 +2093,9 @@
     ]
   },
   "direction_counts": {
-    "Restrictive": 37,
+    "Restrictive": 38,
     "Easing": 2,
-    "Neutral": 3
+    "Neutral": 4
   },
   "health": {
     "queries": 8,
@@ -2016,12 +2105,12 @@
       "google_news_rss": 4
     },
     "errors": 4,
-    "retained_articles": 42
+    "retained_articles": 44
   },
   "errors": [
     {
       "provider": "GDELT",
-      "query": 1,
+      "query": 2,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
@@ -2031,12 +2120,12 @@
     },
     {
       "provider": "GDELT",
-      "query": 4,
+      "query": 1,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "provider": "GDELT",
-      "query": 2,
+      "query": 4,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
