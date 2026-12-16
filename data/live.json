@@ -1,9 +1,77 @@
 {
-  "generated_at": "2026-12-16T08:43:13.129630Z",
+  "generated_at": "2026-12-16T21:15:22.659844Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
   "articles": [
+    {
+      "state": "ME",
+      "state_name": "Maine",
+      "locality": "Portland",
+      "published": "2026-12-16T18:00:00Z",
+      "title": "Portland landlords seek changes to rent control audits: ‘Coercive and misleading’",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQME1scFJYSElBSExvbkIwRkJLUjRnX2ZoWl9QdmFRekRCdHEtUDgybUliaTRwbTRQNzVGSFp2Q0lLTnFxTkQ3bEJvZUJRMlAtNkE4U2FYZGYxZkY5QzhGWEhGWXhqUVVYYnIybTVQQjFid3JYZGlsMmZNM3JZU1JvX2lrZkxmaGs5czhQLURNeWlnWGtTWXhuYUs1Yk5WUks0Q2pCOExrWkMzZE9XTWxHVFMwSW92N1BZLUE?oc=5",
+      "domain": "pressherald.com",
+      "source_country": "United States",
+      "type": "Registry / Enforcement",
+      "status": "Enforcement / Administration",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Rental housing / multifamily mentioned",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
+    {
+      "state": "CA",
+      "state_name": "California",
+      "locality": "Santa Barbara",
+      "published": "2026-12-16T15:28:11Z",
+      "title": "Santa Barbara City Council Moves Ahead With Rent Stabilization Plans Despite Referendum",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM0tKaHY1N2tsZUxJVkcxNVQzYTBJb3NHM0xUNE9ybDRNS1pMd3MwV2hZczBLYlR0SXB1UTcyNDFORzBhbElvZ3JqVV9vZnpTMmZEMEdoRGNSQlhia0ttbC03YTZsUEw1RU83dTFnaVpHMGN3R2IzR1lvbmZaSWp6R3JweUQ0NEZlYUp1R3JYWEJZV3hw?oc=5",
+      "domain": "edhat.com",
+      "source_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Discovery",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
+    {
+      "state": "NY",
+      "state_name": "New York",
+      "locality": "",
+      "published": "2026-12-16T15:01:50Z",
+      "title": "2 New Reports Find That Rent Control Is Destroying New York's Housing Market",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ1o0MmpmcVdYNUxnSXJwbll6enoyTTZuM2tqcVJESXoxWFJieFQ5anUtUGF4R3VIaHFqaEhodW1NaDl1dXVqcUVuT0k0WUhFSzIzblZ1czVkUjZKNXM5V1FZNnpqeWNEaURzNUQyN1BXMUdVY3BBUVlIVi1zZkNTc1NNTG41bVRrTHFldVlsek9RV2dxWWFiaWo5QkNLQm9yd0U0bHRoOVZnUQ?oc=5",
+      "domain": "reason.com",
+      "source_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Discovery",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
+    {
+      "state": "MA",
+      "state_name": "Massachusetts",
+      "locality": "Boston",
+      "published": "2026-12-16T11:05:08Z",
+      "title": "Boston Mayor Wu plans to try again on rent control, contends most residents can't afford market rates",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLUhZaF9lczVYVTFhNDZxanNCMmhCd2IyVGszUjRNcGRjRFl2aUtUdndEYVBQMERvTURDdDFZa1pfc19nbDMtSDFqQlM5cXI3YUdETU9GekFTc3VuMjVnNzJ2TXl6ektSMmZyNjhOczMyVGJpNER6V25zZDYyNWFhUnVPNUdJM1Nxei1DcXNGRG00alBLVVFBZE9jRlN6cWtLeWhpR1FKanlZRVU5aDdXTjhUX2JOLWVFZEhpSnFRSGExOGdQYzIwRWdhUXE4YnFaZ1EwdWhqaw?oc=5",
+      "domain": "bostonherald.com",
+      "source_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Discovery",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
     {
       "state": "NY",
       "state_name": "New York",
@@ -19,7 +87,8 @@
       "direction_score": 0,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "FL",
@@ -617,7 +686,8 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "US",
@@ -805,6 +875,23 @@
     ],
     "AR": [],
     "CA": [
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Santa Barbara",
+        "published": "2026-12-16T15:28:11Z",
+        "title": "Santa Barbara City Council Moves Ahead With Rent Stabilization Plans Despite Referendum",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM0tKaHY1N2tsZUxJVkcxNVQzYTBJb3NHM0xUNE9ybDRNS1pMd3MwV2hZczBLYlR0SXB1UTcyNDFORzBhbElvZ3JqVV9vZnpTMmZEMEdoRGNSQlhia0ttbC03YTZsUEw1RU83dTFnaVpHMGN3R2IzR1lvbmZaSWp6R3JweUQ0NEZlYUp1R3JYWEJZV3hw?oc=5",
+        "domain": "edhat.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
       {
         "state": "CA",
         "state_name": "California",
@@ -1251,6 +1338,23 @@
       {
         "state": "ME",
         "state_name": "Maine",
+        "locality": "Portland",
+        "published": "2026-12-16T18:00:00Z",
+        "title": "Portland landlords seek changes to rent control audits: ‘Coercive and misleading’",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQME1scFJYSElBSExvbkIwRkJLUjRnX2ZoWl9QdmFRekRCdHEtUDgybUliaTRwbTRQNzVGSFp2Q0lLTnFxTkQ3bEJvZUJRMlAtNkE4U2FYZGYxZkY5QzhGWEhGWXhqUVVYYnIybTVQQjFid3JYZGlsMmZNM3JZU1JvX2lrZkxmaGs5czhQLURNeWlnWGtTWXhuYUs1Yk5WUks0Q2pCOExrWkMzZE9XTWxHVFMwSW92N1BZLUE?oc=5",
+        "domain": "pressherald.com",
+        "source_country": "United States",
+        "type": "Registry / Enforcement",
+        "status": "Enforcement / Administration",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Rental housing / multifamily mentioned",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "ME",
+        "state_name": "Maine",
         "locality": "",
         "published": "2026-11-24T08:00:00Z",
         "title": "Maine lot-rent cap proposal excludes widow, 82, who says a $50 hike could put essentials at risk",
@@ -1322,7 +1426,25 @@
         "carried_forward": true
       }
     ],
-    "MA": [],
+    "MA": [
+      {
+        "state": "MA",
+        "state_name": "Massachusetts",
+        "locality": "Boston",
+        "published": "2026-12-16T11:05:08Z",
+        "title": "Boston Mayor Wu plans to try again on rent control, contends most residents can't afford market rates",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLUhZaF9lczVYVTFhNDZxanNCMmhCd2IyVGszUjRNcGRjRFl2aUtUdndEYVBQMERvTURDdDFZa1pfc19nbDMtSDFqQlM5cXI3YUdETU9GekFTc3VuMjVnNzJ2TXl6ektSMmZyNjhOczMyVGJpNER6V25zZDYyNWFhUnVPNUdJM1Nxei1DcXNGRG00alBLVVFBZE9jRlN6cWtLeWhpR1FKanlZRVU5aDdXTjhUX2JOLWVFZEhpSnFRSGExOGdQYzIwRWdhUXE4YnFaZ1EwdWhqaw?oc=5",
+        "domain": "bostonherald.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      }
+    ],
     "MI": [],
     "MN": [],
     "MS": [],
@@ -1407,6 +1529,23 @@
       {
         "state": "NY",
         "state_name": "New York",
+        "locality": "",
+        "published": "2026-12-16T15:01:50Z",
+        "title": "2 New Reports Find That Rent Control Is Destroying New York's Housing Market",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ1o0MmpmcVdYNUxnSXJwbll6enoyTTZuM2tqcVJESXoxWFJieFQ5anUtUGF4R3VIaHFqaEhodW1NaDl1dXVqcUVuT0k0WUhFSzIzblZ1czVkUjZKNXM5V1FZNnpqeWNEaURzNUQyN1BXMUdVY3BBUVlIVi1zZkNTc1NNTG41bVRrTHFldVlsek9RV2dxWWFiaWo5QkNLQm9yd0U0bHRoOVZnUQ?oc=5",
+        "domain": "reason.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "NY",
+        "state_name": "New York",
         "locality": "New York",
         "published": "2026-12-14T18:45:20Z",
         "title": "New York tenants face rent increases of up to 50% after their townhomes changed ownership, prompting an em",
@@ -1419,7 +1558,8 @@
         "direction_score": 0,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "NY",
@@ -1566,6 +1706,187 @@
     "DC": []
   },
   "locality_feeds": {
+    "ME|Portland": [
+      {
+        "state": "ME",
+        "state_name": "Maine",
+        "locality": "Portland",
+        "published": "2026-12-16T18:00:00Z",
+        "title": "Portland landlords seek changes to rent control audits: ‘Coercive and misleading’",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQME1scFJYSElBSExvbkIwRkJLUjRnX2ZoWl9QdmFRekRCdHEtUDgybUliaTRwbTRQNzVGSFp2Q0lLTnFxTkQ3bEJvZUJRMlAtNkE4U2FYZGYxZkY5QzhGWEhGWXhqUVVYYnIybTVQQjFid3JYZGlsMmZNM3JZU1JvX2lrZkxmaGs5czhQLURNeWlnWGtTWXhuYUs1Yk5WUks0Q2pCOExrWkMzZE9XTWxHVFMwSW92N1BZLUE?oc=5",
+        "domain": "pressherald.com",
+        "source_country": "United States",
+        "type": "Registry / Enforcement",
+        "status": "Enforcement / Administration",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Rental housing / multifamily mentioned",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      }
+    ],
+    "CA|Santa Barbara": [
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Santa Barbara",
+        "published": "2026-12-16T15:28:11Z",
+        "title": "Santa Barbara City Council Moves Ahead With Rent Stabilization Plans Despite Referendum",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM0tKaHY1N2tsZUxJVkcxNVQzYTBJb3NHM0xUNE9ybDRNS1pMd3MwV2hZczBLYlR0SXB1UTcyNDFORzBhbElvZ3JqVV9vZnpTMmZEMEdoRGNSQlhia0ttbC03YTZsUEw1RU83dTFnaVpHMGN3R2IzR1lvbmZaSWp6R3JweUQ0NEZlYUp1R3JYWEJZV3hw?oc=5",
+        "domain": "edhat.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Santa Barbara",
+        "published": "2026-12-09T02:36:00Z",
+        "title": "Santa Barbara Council Interviews Nearly 30 Applicants for New Rent Stabilization Board",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONWJaTnA0U0ZLV2NKWjhGZW5ONDNlSGdzVzVxbk5YSGI4SERWNnA2WWtNQjFMdnhXMEk4MnBRTWtrNGIxb2NVSnkwazNTdEIwR3JWcW9NaWNueUVEaFRaS1F4SGdscHJyalpQRG9Remk2N0ZiTHVNRmlaMEhVSG1OZEhUSkx0OFpHNE5JYjJ1SHZJRVhTRnBrX3BHdVprMHhIUnJkdkh3UW5rOTZE?oc=5",
+        "domain": "wisevoter.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
+      },
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Santa Barbara",
+        "published": "2026-12-09T02:26:45Z",
+        "title": "Santa Barbara City Council meets the candidates for its new Rent Stabilization Board",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTzJKcUY0cnJxM3BWeEt0VExXb2MzaUoxTEZVcmE0eUV2ZnJPOG9ZVW4zeTExb0tTelVpcktldnFmcUtVM1RBZDR3bElwbTZpd1pVWkJ3WnkybF9JNDh0di10TDdTcnRrM1BBdnNmSFdjeEJhbF9BMElLQ0prRGRGNGx5TG1mY0VLQnE3MW9hMVM1a0M2aXQ1Uk56MC1kazFCcWN3ZjVYWW91YV96?oc=5",
+        "domain": "newspress.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Santa Barbara",
+        "published": "2026-12-07T01:10:27Z",
+        "title": "Q&A: Rent Stabilization with Santa Barbara City Councilmember Wendy Santamaria",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ1puNkRpb013QXZ6bHlEY1gxZ1dvLWlDRDlEVElUVkxVMG1hSnNtYkw3WnF5Q2Z5NnlKUFdPYjNCd0N3RzVUenRDWERJTE5ZVEtTckVnYTVGRGNkeXA2RzdKYVlvSmNvNDVENDVoSUpYX2xUVG1ONF9zbklVVGRrWTFCVUxFbmZYTkhmM0xWdktMMy0wNk54MFpkVlU4aXd6TDVCM3dpaC0tQlZOSHFV?oc=5",
+        "domain": "independent.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
+      },
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Santa Barbara",
+        "published": "2026-12-05T23:25:22Z",
+        "title": "Santa Barbara Rent Control Ordinance Moves Forward Despite Many Unknown Costs",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcTg4U0FDRnlSal9ST3R6YzhNMkdZLXBKUFBMVUMtdmM4Q2dzMWotV3hmdDEwUFR6TVpmdm9oMFAtcWVDNmN0dGtLbE9GRUJ4V2I4aTVfcDdGM1BKSEFiLXFUTkNSR3Y3bnNBaWtXZ1Y0V0NzbW8ySG1lVWZoUmxsbFUxWDk1THdxWlB2UVhGcnM4WkdpWGJMdkJBVnFyYi1uS29pT0p3THhZWFIzdjItRw?oc=5",
+        "domain": "independent.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Proposed / Process",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
+      },
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Santa Barbara",
+        "published": "2026-12-05T22:21:25Z",
+        "title": "Santa Barbara City Council Split, but Rent Stabilization Ordinance Moves Forward",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ3NpWWMwNlBEWVNuZi1CTjdXNEY1NTc3LVhkYk5tclFuQmVVUmFhSjhITWp4OGw1MzJ2b3hqcHYwXzVtRW5UNlRHOGFDdTdOaElrUzRnekF4dEtwVGNVWXFrb1ZJdzRLb0xkcHRZVE5qb1dpZzhNZE1FY202ZlNBY3luc3lTdHhQV3IyV0t2THgwRDBVMUdFeUlMZ0NkT010UF9maTFFRkFXQm1K?oc=5",
+        "domain": "independent.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Proposed / Process",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
+      },
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Santa Barbara",
+        "published": "2026-11-18T08:00:00Z",
+        "title": "Santa Barbara extends rent freeze until June vote on rent stabilization ordinance",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUm16dU9xWEZOWkxUNHNsNmVDanpfeWd6VWRvYlNwWEpSbDM2ZV80Z2gwSG1XNHRON0VFTXpnTVBzRHM3WnhHSVBIOXFPZU9XSHFFZU9sOFMtb2paSk1oazJqWnMyLUVYeDVQY2NySnhrN21Wb3dmcmo2V3ZWeHoxTmxXYWFIaGpmZXdvcksxaFJkSUNsSkZUb1lnNzhKb1d4c0pvTEo1aUhyVjE1MS1rNWg5UTc0Q0JoNEFj?oc=5",
+        "domain": "newspress.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Proposed / Process",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Santa Barbara",
+        "published": "2026-11-16T08:00:00Z",
+        "title": "Local Investor Pays Nearly $12 Million for 40-Unit Santa Barbara Apartment Property Amid Rent Control Uncertainty",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTmx3eU5ScDRza0xMZEpvV3lHMmNKNDNUVnExbGI5WFNxaXdjd3RhMkpDbEc1YUQxcHZ0N08wQ0FTQ0ozbUQ4RXo2ZnZQUzQ3Y2NTb0hNdzhZYS1FTEdmNEpKVXQ3c2dudEhXUjlrOGNQQ2JBVHQwZHdYNl9hMnVsWDlsQ19WSUNwQ1JiLTMyOGhNYVZCQ3dyNDhjQkNhcHlVSzRxZ2M5dHZ5b1N3amNRYXVUWWM1QWxBWWdSblQ2YlAzZ3ZjMlRVN2ZxVm9VVHlCdEhGM3JJdnlTdUI4U0M4?oc=5",
+        "domain": "independent.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Rental housing / multifamily mentioned",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
+      }
+    ],
+    "MA|Boston": [
+      {
+        "state": "MA",
+        "state_name": "Massachusetts",
+        "locality": "Boston",
+        "published": "2026-12-16T11:05:08Z",
+        "title": "Boston Mayor Wu plans to try again on rent control, contends most residents can't afford market rates",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLUhZaF9lczVYVTFhNDZxanNCMmhCd2IyVGszUjRNcGRjRFl2aUtUdndEYVBQMERvTURDdDFZa1pfc19nbDMtSDFqQlM5cXI3YUdETU9GekFTc3VuMjVnNzJ2TXl6ektSMmZyNjhOczMyVGJpNER6V25zZDYyNWFhUnVPNUdJM1Nxei1DcXNGRG00alBLVVFBZE9jRlN6cWtLeWhpR1FKanlZRVU5aDdXTjhUX2JOLWVFZEhpSnFRSGExOGdQYzIwRWdhUXE4YnFaZ1EwdWhqaw?oc=5",
+        "domain": "bostonherald.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      }
+    ],
     "NY|New York": [
       {
         "state": "NY",
@@ -1582,7 +1903,8 @@
         "direction_score": 0,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "NY",
@@ -1712,132 +2034,6 @@
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
         "discovery_provider": "Google News RSS"
-      }
-    ],
-    "CA|Santa Barbara": [
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Santa Barbara",
-        "published": "2026-12-09T02:36:00Z",
-        "title": "Santa Barbara Council Interviews Nearly 30 Applicants for New Rent Stabilization Board",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONWJaTnA0U0ZLV2NKWjhGZW5ONDNlSGdzVzVxbk5YSGI4SERWNnA2WWtNQjFMdnhXMEk4MnBRTWtrNGIxb2NVSnkwazNTdEIwR3JWcW9NaWNueUVEaFRaS1F4SGdscHJyalpQRG9Remk2N0ZiTHVNRmlaMEhVSG1OZEhUSkx0OFpHNE5JYjJ1SHZJRVhTRnBrX3BHdVprMHhIUnJkdkh3UW5rOTZE?oc=5",
-        "domain": "wisevoter.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Santa Barbara",
-        "published": "2026-12-09T02:26:45Z",
-        "title": "Santa Barbara City Council meets the candidates for its new Rent Stabilization Board",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTzJKcUY0cnJxM3BWeEt0VExXb2MzaUoxTEZVcmE0eUV2ZnJPOG9ZVW4zeTExb0tTelVpcktldnFmcUtVM1RBZDR3bElwbTZpd1pVWkJ3WnkybF9JNDh0di10TDdTcnRrM1BBdnNmSFdjeEJhbF9BMElLQ0prRGRGNGx5TG1mY0VLQnE3MW9hMVM1a0M2aXQ1Uk56MC1kazFCcWN3ZjVYWW91YV96?oc=5",
-        "domain": "newspress.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Santa Barbara",
-        "published": "2026-12-07T01:10:27Z",
-        "title": "Q&A: Rent Stabilization with Santa Barbara City Councilmember Wendy Santamaria",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ1puNkRpb013QXZ6bHlEY1gxZ1dvLWlDRDlEVElUVkxVMG1hSnNtYkw3WnF5Q2Z5NnlKUFdPYjNCd0N3RzVUenRDWERJTE5ZVEtTckVnYTVGRGNkeXA2RzdKYVlvSmNvNDVENDVoSUpYX2xUVG1ONF9zbklVVGRrWTFCVUxFbmZYTkhmM0xWdktMMy0wNk54MFpkVlU4aXd6TDVCM3dpaC0tQlZOSHFV?oc=5",
-        "domain": "independent.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Santa Barbara",
-        "published": "2026-12-05T23:25:22Z",
-        "title": "Santa Barbara Rent Control Ordinance Moves Forward Despite Many Unknown Costs",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcTg4U0FDRnlSal9ST3R6YzhNMkdZLXBKUFBMVUMtdmM4Q2dzMWotV3hmdDEwUFR6TVpmdm9oMFAtcWVDNmN0dGtLbE9GRUJ4V2I4aTVfcDdGM1BKSEFiLXFUTkNSR3Y3bnNBaWtXZ1Y0V0NzbW8ySG1lVWZoUmxsbFUxWDk1THdxWlB2UVhGcnM4WkdpWGJMdkJBVnFyYi1uS29pT0p3THhZWFIzdjItRw?oc=5",
-        "domain": "independent.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Proposed / Process",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Santa Barbara",
-        "published": "2026-12-05T22:21:25Z",
-        "title": "Santa Barbara City Council Split, but Rent Stabilization Ordinance Moves Forward",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ3NpWWMwNlBEWVNuZi1CTjdXNEY1NTc3LVhkYk5tclFuQmVVUmFhSjhITWp4OGw1MzJ2b3hqcHYwXzVtRW5UNlRHOGFDdTdOaElrUzRnekF4dEtwVGNVWXFrb1ZJdzRLb0xkcHRZVE5qb1dpZzhNZE1FY202ZlNBY3luc3lTdHhQV3IyV0t2THgwRDBVMUdFeUlMZ0NkT010UF9maTFFRkFXQm1K?oc=5",
-        "domain": "independent.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Proposed / Process",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Santa Barbara",
-        "published": "2026-11-18T08:00:00Z",
-        "title": "Santa Barbara extends rent freeze until June vote on rent stabilization ordinance",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUm16dU9xWEZOWkxUNHNsNmVDanpfeWd6VWRvYlNwWEpSbDM2ZV80Z2gwSG1XNHRON0VFTXpnTVBzRHM3WnhHSVBIOXFPZU9XSHFFZU9sOFMtb2paSk1oazJqWnMyLUVYeDVQY2NySnhrN21Wb3dmcmo2V3ZWeHoxTmxXYWFIaGpmZXdvcksxaFJkSUNsSkZUb1lnNzhKb1d4c0pvTEo1aUhyVjE1MS1rNWg5UTc0Q0JoNEFj?oc=5",
-        "domain": "newspress.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Proposed / Process",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Santa Barbara",
-        "published": "2026-11-16T08:00:00Z",
-        "title": "Local Investor Pays Nearly $12 Million for 40-Unit Santa Barbara Apartment Property Amid Rent Control Uncertainty",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTmx3eU5ScDRza0xMZEpvV3lHMmNKNDNUVnExbGI5WFNxaXdjd3RhMkpDbEc1YUQxcHZ0N08wQ0FTQ0ozbUQ4RXo2ZnZQUzQ3Y2NTb0hNdzhZYS1FTEdmNEpKVXQ3c2dudEhXUjlrOGNQQ2JBVHQwZHdYNl9hMnVsWDlsQ19WSUNwQ1JiLTMyOGhNYVZCQ3dyNDhjQkNhcHlVSzRxZ2M5dHZ5b1N3amNRYXVUWWM1QWxBWWdSblQ2YlAzZ3ZjMlRVN2ZxVm9VVHlCdEhGM3JJdnlTdUI4U0M4?oc=5",
-        "domain": "independent.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Rental housing / multifamily mentioned",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
       }
     ],
     "NJ|Jersey City": [
@@ -2105,7 +2301,7 @@
     ]
   },
   "direction_counts": {
-    "Restrictive": 38,
+    "Restrictive": 42,
     "Easing": 2,
     "Neutral": 4
   },
@@ -2117,12 +2313,12 @@
       "google_news_rss": 4
     },
     "errors": 4,
-    "retained_articles": 44
+    "retained_articles": 48
   },
   "errors": [
     {
       "provider": "GDELT",
-      "query": 1,
+      "query": 3,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
@@ -2132,7 +2328,7 @@
     },
     {
       "provider": "GDELT",
-      "query": 3,
+      "query": 1,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
