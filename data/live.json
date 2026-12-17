@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:15:22.659844Z",
+  "generated_at": "2026-12-17T06:09:04.703311Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
@@ -10,7 +10,7 @@
       "locality": "Portland",
       "published": "2026-12-16T18:00:00Z",
       "title": "Portland landlords seek changes to rent control audits: ‘Coercive and misleading’",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQME1scFJYSElBSExvbkIwRkJLUjRnX2ZoWl9QdmFRekRCdHEtUDgybUliaTRwbTRQNzVGSFp2Q0lLTnFxTkQ3bEJvZUJRMlAtNkE4U2FYZGYxZkY5QzhGWEhGWXhqUVVYYnIybTVQQjFid3JYZGlsMmZNM3JZU1JvX2lrZkxmaGs5czhQLURNeWlnWGtTWXhuYUs1Yk5WUks0Q2pCOExrWkMzZE9XTWxHVFMwSW92N1BZLUE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MNk9WWTZvV3V1QzJXa25WM3hSODJMeFpqcjNCNXFTX0dDN2lRZzBhVUJRSHJpYmZBQTk1LTN4S2NHZlhHUUlBSkdlLU9ZUmc?oc=5",
       "domain": "pressherald.com",
       "source_country": "United States",
       "type": "Registry / Enforcement",
@@ -279,8 +279,7 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
+      "discovery_provider": "Google News RSS"
     },
     {
       "state": "CA",
@@ -429,24 +428,6 @@
     {
       "state": "CA",
       "state_name": "California",
-      "locality": "Berkeley",
-      "published": "2026-12-03T14:36:11Z",
-      "title": "Berkeley Heights Rent Stabilization Ordinance Expected Early Next Year; Draft to Be Released Before Introduction",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPd1pmRzZnQzdUQXgwSmtqN1JBMTRGSjFpSFBheW5TUTlmOGM5ajZYWDB5WHNiWkZET0E1dmhwN0dpWURIakZrU1BfeWhEa2RHMy1hTlhETGI1ZmM3OHRoOFctRDZtR0c1TG9ncW9XeUQ0cTloaktPUUpIa2NEYmdueVlwazZEdV9SbWRiYWxMdkFDb1huVkhnN21vY1NmRlVkckNQU3kxbmx3VFJPVnFSWkFoSUpZNDI3MGFQMmRfSFMzazY0RDc3b2pseWpLeUZOeFFLb2xOUWRvRjVxYVFnTXNHMEIxOFFLYWplM0ZvRzZFT3FNbWlqb01ITjlIVVJ3cU1MeDVBVjM1dS1mSXlNbkltb2pQdw?oc=5",
-      "domain": "tapinto.net",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Proposed / Process",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
-    },
-    {
-      "state": "CA",
-      "state_name": "California",
       "locality": "Pasadena",
       "published": "2026-12-03T14:23:54Z",
       "title": "Pasadena’s Rent Stabilization Department Ended Its Fiscal Year In the Black for the First Time",
@@ -461,6 +442,23 @@
       "source_tier": "C",
       "discovery_provider": "Google News RSS",
       "carried_forward": true
+    },
+    {
+      "state": "CA",
+      "state_name": "California",
+      "locality": "Berkeley",
+      "published": "2026-12-03T08:00:00Z",
+      "title": "Berkeley Heights Rent Stabilization Ordinance Expected Early Next Year; Draft to Be Released Before Introduction",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPd1pmRzZnQzdUQXgwSmtqN1JBMTRGSjFpSFBheW5TUTlmOGM5ajZYWDB5WHNiWkZET0E1dmhwN0dpWURIakZrU1BfeWhEa2RHMy1hTlhETGI1ZmM3OHRoOFctRDZtR0c1TG9ncW9XeUQ0cTloaktPUUpIa2NEYmdueVlwazZEdV9SbWRiYWxMdkFDb1huVkhnN21vY1NmRlVkckNQU3kxbmx3VFJPVnFSWkFoSUpZNDI3MGFQMmRfSFMzazY0RDc3b2pseWpLeUZOeFFLb2xOUWRvRjVxYVFnTXNHMEIxOFFLYWplM0ZvRzZFT3FNbWlqb01ITjlIVVJ3cU1MeDVBVjM1dS1mSXlNbkltb2pQdw?oc=5",
+      "domain": "tapinto.net",
+      "source_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Proposed / Process",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
     },
     {
       "state": "CA",
@@ -686,8 +684,7 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
+      "discovery_provider": "Google News RSS"
     },
     {
       "state": "US",
@@ -978,8 +975,7 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
+        "discovery_provider": "Google News RSS"
       },
       {
         "state": "CA",
@@ -1110,24 +1106,6 @@
       {
         "state": "CA",
         "state_name": "California",
-        "locality": "Berkeley",
-        "published": "2026-12-03T14:36:11Z",
-        "title": "Berkeley Heights Rent Stabilization Ordinance Expected Early Next Year; Draft to Be Released Before Introduction",
-        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPd1pmRzZnQzdUQXgwSmtqN1JBMTRGSjFpSFBheW5TUTlmOGM5ajZYWDB5WHNiWkZET0E1dmhwN0dpWURIakZrU1BfeWhEa2RHMy1hTlhETGI1ZmM3OHRoOFctRDZtR0c1TG9ncW9XeUQ0cTloaktPUUpIa2NEYmdueVlwazZEdV9SbWRiYWxMdkFDb1huVkhnN21vY1NmRlVkckNQU3kxbmx3VFJPVnFSWkFoSUpZNDI3MGFQMmRfSFMzazY0RDc3b2pseWpLeUZOeFFLb2xOUWRvRjVxYVFnTXNHMEIxOFFLYWplM0ZvRzZFT3FNbWlqb01ITjlIVVJ3cU1MeDVBVjM1dS1mSXlNbkltb2pQdw?oc=5",
-        "domain": "tapinto.net",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Proposed / Process",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
         "locality": "Pasadena",
         "published": "2026-12-03T14:23:54Z",
         "title": "Pasadena’s Rent Stabilization Department Ended Its Fiscal Year In the Black for the First Time",
@@ -1142,6 +1120,23 @@
         "source_tier": "C",
         "discovery_provider": "Google News RSS",
         "carried_forward": true
+      },
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Berkeley",
+        "published": "2026-12-03T08:00:00Z",
+        "title": "Berkeley Heights Rent Stabilization Ordinance Expected Early Next Year; Draft to Be Released Before Introduction",
+        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPd1pmRzZnQzdUQXgwSmtqN1JBMTRGSjFpSFBheW5TUTlmOGM5ajZYWDB5WHNiWkZET0E1dmhwN0dpWURIakZrU1BfeWhEa2RHMy1hTlhETGI1ZmM3OHRoOFctRDZtR0c1TG9ncW9XeUQ0cTloaktPUUpIa2NEYmdueVlwazZEdV9SbWRiYWxMdkFDb1huVkhnN21vY1NmRlVkckNQU3kxbmx3VFJPVnFSWkFoSUpZNDI3MGFQMmRfSFMzazY0RDc3b2pseWpLeUZOeFFLb2xOUWRvRjVxYVFnTXNHMEIxOFFLYWplM0ZvRzZFT3FNbWlqb01ITjlIVVJ3cU1MeDVBVjM1dS1mSXlNbkltb2pQdw?oc=5",
+        "domain": "tapinto.net",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Proposed / Process",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
       },
       {
         "state": "CA",
@@ -1341,7 +1336,7 @@
         "locality": "Portland",
         "published": "2026-12-16T18:00:00Z",
         "title": "Portland landlords seek changes to rent control audits: ‘Coercive and misleading’",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQME1scFJYSElBSExvbkIwRkJLUjRnX2ZoWl9QdmFRekRCdHEtUDgybUliaTRwbTRQNzVGSFp2Q0lLTnFxTkQ3bEJvZUJRMlAtNkE4U2FYZGYxZkY5QzhGWEhGWXhqUVVYYnIybTVQQjFid3JYZGlsMmZNM3JZU1JvX2lrZkxmaGs5czhQLURNeWlnWGtTWXhuYUs1Yk5WUks0Q2pCOExrWkMzZE9XTWxHVFMwSW92N1BZLUE?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MNk9WWTZvV3V1QzJXa25WM3hSODJMeFpqcjNCNXFTX0dDN2lRZzBhVUJRSHJpYmZBQTk1LTN4S2NHZlhHUUlBSkdlLU9ZUmc?oc=5",
         "domain": "pressherald.com",
         "source_country": "United States",
         "type": "Registry / Enforcement",
@@ -1713,7 +1708,7 @@
         "locality": "Portland",
         "published": "2026-12-16T18:00:00Z",
         "title": "Portland landlords seek changes to rent control audits: ‘Coercive and misleading’",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQME1scFJYSElBSExvbkIwRkJLUjRnX2ZoWl9QdmFRekRCdHEtUDgybUliaTRwbTRQNzVGSFp2Q0lLTnFxTkQ3bEJvZUJRMlAtNkE4U2FYZGYxZkY5QzhGWEhGWXhqUVVYYnIybTVQQjFid3JYZGlsMmZNM3JZU1JvX2lrZkxmaGs5czhQLURNeWlnWGtTWXhuYUs1Yk5WUks0Q2pCOExrWkMzZE9XTWxHVFMwSW92N1BZLUE?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MNk9WWTZvV3V1QzJXa25WM3hSODJMeFpqcjNCNXFTX0dDN2lRZzBhVUJRSHJpYmZBQTk1LTN4S2NHZlhHUUlBSkdlLU9ZUmc?oc=5",
         "domain": "pressherald.com",
         "source_country": "United States",
         "type": "Registry / Enforcement",
@@ -1959,8 +1954,7 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
+        "discovery_provider": "Google News RSS"
       },
       {
         "state": "CA",
@@ -2188,7 +2182,7 @@
         "state": "CA",
         "state_name": "California",
         "locality": "Berkeley",
-        "published": "2026-12-03T14:36:11Z",
+        "published": "2026-12-03T08:00:00Z",
         "title": "Berkeley Heights Rent Stabilization Ordinance Expected Early Next Year; Draft to Be Released Before Introduction",
         "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPd1pmRzZnQzdUQXgwSmtqN1JBMTRGSjFpSFBheW5TUTlmOGM5ajZYWDB5WHNiWkZET0E1dmhwN0dpWURIakZrU1BfeWhEa2RHMy1hTlhETGI1ZmM3OHRoOFctRDZtR0c1TG9ncW9XeUQ0cTloaktPUUpIa2NEYmdueVlwazZEdV9SbWRiYWxMdkFDb1huVkhnN21vY1NmRlVkckNQU3kxbmx3VFJPVnFSWkFoSUpZNDI3MGFQMmRfSFMzazY0RDc3b2pseWpLeUZOeFFLb2xOUWRvRjVxYVFnTXNHMEIxOFFLYWplM0ZvRzZFT3FNbWlqb01ITjlIVVJ3cU1MeDVBVjM1dS1mSXlNbkltb2pQdw?oc=5",
         "domain": "tapinto.net",
@@ -2199,8 +2193,7 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
+        "discovery_provider": "Google News RSS"
       }
     ],
     "CA|Salinas": [
@@ -2323,17 +2316,17 @@
     },
     {
       "provider": "GDELT",
-      "query": 2,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "provider": "GDELT",
       "query": 1,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "provider": "GDELT",
       "query": 4,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "provider": "GDELT",
+      "query": 2,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
