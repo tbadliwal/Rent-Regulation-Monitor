@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T13:29:20.047453Z",
+  "generated_at": "2026-12-17T22:16:01.304416Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
@@ -623,7 +623,7 @@
       "locality": "",
       "published": "2026-11-23T08:00:00Z",
       "title": "Most Lewiston mobile home residents wouldn’t be covered by the city’s proposed rent cap",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR0JCb2RNSGI0OWZiU0tpOXM0Y2RzRExCLTBfTTV1V0ZFLVFMVnN1bWl2M1pTTHVBOEQ5SUZmaFVsZ09WWG4tNHJ3Q0xTSEVZeWxsWU5NTTV2Smc2ZzhlNkYwM1ZRWEdCZnlNZjV1MkFUSlF1OVBHV2NxOGRHTHAzYWpXUmFfTDZJTDhVaU1BTWxPckp3VmItNzZicm5RbGdfcm0wLTkxNDVsMkxLdlB6S2NnbWxmQWI3Y1JIek5xZlo5RXZM?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTHJSRE0wZDVHemkxTDhJdF9ldlFjNi1ieV9US3FQTjhqNWg5RWl3YkRmZTNlYnZ2c2lnLXRRRnlzLURkT0pPQ0lfYUx6OFljU0lrUmtWMGNPaGZVaHpsbXRyTnhMNjh6WUp1d1lEcE00TlZsSzhXb200QWoxUjdDTWwxWUVBZF9KT0ZDTy1QNWJKclNsb2R4Y3J6WjVBYVJEd2dlbzdKQkF0LWVaOEE?oc=5",
       "domain": "bangordailynews.com",
       "source_country": "United States",
       "type": "Rent Amount Control",
@@ -701,8 +701,7 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
+      "discovery_provider": "Google News RSS"
     },
     {
       "state": "US",
@@ -1298,7 +1297,7 @@
         "locality": "",
         "published": "2026-11-23T08:00:00Z",
         "title": "Most Lewiston mobile home residents wouldn’t be covered by the city’s proposed rent cap",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR0JCb2RNSGI0OWZiU0tpOXM0Y2RzRExCLTBfTTV1V0ZFLVFMVnN1bWl2M1pTTHVBOEQ5SUZmaFVsZ09WWG4tNHJ3Q0xTSEVZeWxsWU5NTTV2Smc2ZzhlNkYwM1ZRWEdCZnlNZjV1MkFUSlF1OVBHV2NxOGRHTHAzYWpXUmFfTDZJTDhVaU1BTWxPckp3VmItNzZicm5RbGdfcm0wLTkxNDVsMkxLdlB6S2NnbWxmQWI3Y1JIek5xZlo5RXZM?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTHJSRE0wZDVHemkxTDhJdF9ldlFjNi1ieV9US3FQTjhqNWg5RWl3YkRmZTNlYnZ2c2lnLXRRRnlzLURkT0pPQ0lfYUx6OFljU0lrUmtWMGNPaGZVaHpsbXRyTnhMNjh6WUp1d1lEcE00TlZsSzhXb200QWoxUjdDTWwxWUVBZF9KT0ZDTy1QNWJKclNsb2R4Y3J6WjVBYVJEd2dlbzdKQkF0LWVaOEE?oc=5",
         "domain": "bangordailynews.com",
         "source_country": "United States",
         "type": "Rent Amount Control",
@@ -2164,17 +2163,17 @@
   "errors": [
     {
       "provider": "GDELT",
-      "query": 4,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "provider": "GDELT",
       "query": 1,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "provider": "GDELT",
       "query": 2,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "provider": "GDELT",
+      "query": 4,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
