@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T05:38:19.565973Z",
+  "generated_at": "2026-12-18T22:12:29.853378Z",
   "status": "partial",
   "window_days": 30,
-  "message": "All discovery queries failed; previous U.S. snapshot preserved. generated_at remains the timestamp of the last usable snapshot.",
+  "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
   "articles": [
     {
       "state": "CA",
@@ -156,13 +156,14 @@
       "direction_score": 1,
       "property_scope": "Registered rental units; ordinance-specific coverage",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "IL",
       "state_name": "Illinois",
       "locality": "Urbana residents consider",
-      "published": "2026-12-09T19:03:04Z",
+      "published": "2026-12-09T08:00:00Z",
       "title": "Urbana residents consider rent control as Illinois bill proposes lifting ban",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSEZDOHN2TVoybXJKWXVTdXBlZ1dsZTdzdG95ZG5mLWRxOVZiYVNueU9rRkl4cTBFZG9rbnYxYW1pZHZFZG5nSDQ4WnJsRGkxUjVCY3JWaGFsZWVvOHllZFJUN1ZTZmJNOGJ6anAxY29fTElvMWctUjQwSWhpczhIdkhZSFN3akNmVGE0MEYzd2E1eVUzRlVRajB4ZExSdHVGLXVHOTc4SkM1SS04WnNFNF83VVI?oc=5",
       "domain": "cu-citizenaccess.org",
@@ -194,6 +195,23 @@
       "carried_forward": true
     },
     {
+      "state": "AZ",
+      "state_name": "Arizona",
+      "locality": "",
+      "published": "2026-12-08T19:22:00Z",
+      "title": "South Tucson leaders vote to fight Arizona rent control ban",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNM29ULUIwTVZ6bkg5VXJrMXg2cVhRRFNCaUpzdkZ4N2xib2FVNE12aHV2b1NpTFRLdlZCYlB2c1NELTdrbW9EeThZNjh1dkJxb1dhdlJWZlgzWl9Sb2lKNzFFdVA0ZUtDVlVCQlE3a0ozRFByWTg1MGpZYUU4a1VtWWVKQWtpNUFzSDRXVW5rRURfXzNLUFFOMW4xWEI4YU9PMjB3aGxobEVQZ3dhdmcxQmJHYWhtVXZDZFd5alV1QTBrSzl0QXpqTnZlWG9fUGs?oc=5",
+      "domain": "kvoa.com",
+      "source_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Proposed / Process",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
+    {
       "state": "CA",
       "state_name": "California",
       "locality": "San Francisco",
@@ -221,23 +239,6 @@
       "domain": "whec.com",
       "source_country": "United States",
       "type": "Good Cause / Just Cause",
-      "status": "Discovery",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS"
-    },
-    {
-      "state": "NJ",
-      "state_name": "New Jersey",
-      "locality": "Jersey City",
-      "published": "2026-12-08T08:00:00Z",
-      "title": "A rush to rent control in Jersey City ends in a setback for DSA council members",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcFp3Y25ORFFoWjd3QjlLNW9sMzd3ZkpmNlZqTGt4aEpObDJJSEhJQm9nQUVycEF2dEFITExlTlZ5OGd0Q0xKd1FHaENfVE1kUUdHeWE0bmZDZEJqWXZWUVp6Q3QwNzVmdjI5VWN5UWlXaE9obzloNVE2bVk4Q1hVU212cnFwdzE5ZkZDWWZNTzl2LWpzd0xPWEtZdWVVTFVSd241YWI5TGprZw?oc=5",
-      "domain": "gothamist.com",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
       "status": "Discovery",
       "direction": "Restrictive",
       "direction_score": 1,
@@ -406,23 +407,6 @@
       "carried_forward": true
     },
     {
-      "state": "AZ",
-      "state_name": "Arizona",
-      "locality": "",
-      "published": "2026-12-04T08:00:00Z",
-      "title": "South Tucson leaders vote to fight Arizona rent control ban",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMmZkekN0aEcwcUlLQVFPYXd6SlhKV2hEVEpIOGVSM05TZUlYcWY2Z2d0di1iS3h2bVZWdEkwS0RVR0FFZTMyTW9idXRhMW8tLWpIVjVNMVdlSm1VQkVxcDg3Q0lOV3YtcGFqajNTSlVhSG1ZVDhRTUxnNk00Z0pzaHFRZlJwblZ6cjduT055NV9lVk1yY3lFS29LcGZjUUdxNjQ3ZFZMZEJkTDRWQTJPbkd6eXRBOG43Ull0SWtKTzNVOGYwQmFGcGJYS3l1NkVsbklSbTJXcXE?oc=5",
-      "domain": "kvoa.com",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Proposed / Process",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS"
-    },
-    {
       "state": "CA",
       "state_name": "California",
       "locality": "Pasadena",
@@ -473,7 +457,8 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "CA",
@@ -621,7 +606,7 @@
       "locality": "",
       "published": "2026-11-23T08:00:00Z",
       "title": "Most Lewiston mobile home residents wouldn’t be covered by the city’s proposed rent cap",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTHJSRE0wZDVHemkxTDhJdF9ldlFjNi1ieV9US3FQTjhqNWg5RWl3YkRmZTNlYnZ2c2lnLXRRRnlzLURkT0pPQ0lfYUx6OFljU0lrUmtWMGNPaGZVaHpsbXRyTnhMNjh6WUp1d1lEcE00TlZsSzhXb200QWoxUjdDTWwxWUVBZF9KT0ZDTy1QNWJKclNsb2R4Y3J6WjVBYVJEd2dlbzdKQkF0LWVaOEE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR0JCb2RNSGI0OWZiU0tpOXM0Y2RzRExCLTBfTTV1V0ZFLVFMVnN1bWl2M1pTTHVBOEQ5SUZmaFVsZ09WWG4tNHJ3Q0xTSEVZeWxsWU5NTTV2Smc2ZzhlNkYwM1ZRWEdCZnlNZjV1MkFUSlF1OVBHV2NxOGRHTHAzYWpXUmFfTDZJTDhVaU1BTWxPckp3VmItNzZicm5RbGdfcm0wLTkxNDVsMkxLdlB6S2NnbWxmQWI3Y1JIek5xZlo5RXZM?oc=5",
       "domain": "bangordailynews.com",
       "source_country": "United States",
       "type": "Rent Amount Control",
@@ -629,6 +614,23 @@
       "direction": "Restrictive",
       "direction_score": 1,
       "property_scope": "Mobile / manufactured housing",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
+    {
+      "state": "NJ",
+      "state_name": "New Jersey",
+      "locality": "Jersey City",
+      "published": "2026-11-22T17:40:59Z",
+      "title": "A rush to rent control in Jersey City ends in a setback for DSA council members",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcFp3Y25ORFFoWjd3QjlLNW9sMzd3ZkpmNlZqTGt4aEpObDJJSEhJQm9nQUVycEF2dEFITExlTlZ5OGd0Q0xKd1FHaENfVE1kUUdHeWE0bmZDZEJqWXZWUVp6Q3QwNzVmdjI5VWN5UWlXaE9obzloNVE2bVk4Q1hVU212cnFwdzE5ZkZDWWZNTzl2LWpzd0xPWEtZdWVVTFVSd241YWI5TGprZw?oc=5",
+      "domain": "gothamist.com",
+      "source_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Discovery",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
       "discovery_provider": "Google News RSS"
     },
@@ -769,23 +771,6 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
-    },
-    {
-      "state": "NY",
-      "state_name": "New York",
-      "locality": "",
-      "published": "2026-11-17T08:00:00Z",
-      "title": "Algorithmic rent-pricing ban limits get tested by RealPage’s New York lawsuit",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeXpCRkdwWkczSmpmcXFDWDcyODN1OXJCOVRDSTRBWVZmcWtSelk4M19pR1BvX0pVVlZNWWZfNEpkclRydE5nMnMzOVBmT0s4LW5VbjNZeW5mcmtoS3Y2eE1Wb1V5MndiUklyVnB6NWs2bTRaWS1KLXNiOXgxejM4YVlLVW9WbU5pdnAybkkzTk1LYjBwNGc?oc=5",
-      "domain": "smartcitiesdive.com",
-      "source_country": "United States",
-      "type": "Algorithmic Pricing",
-      "status": "Litigation",
-      "direction": "Neutral",
-      "direction_score": 0,
-      "property_scope": "Landlords / properties using covered pricing software",
-      "source_tier": "C",
       "discovery_provider": "Google News RSS",
       "carried_forward": true
     }
@@ -798,9 +783,9 @@
         "state": "AZ",
         "state_name": "Arizona",
         "locality": "",
-        "published": "2026-12-04T08:00:00Z",
+        "published": "2026-12-08T19:22:00Z",
         "title": "South Tucson leaders vote to fight Arizona rent control ban",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMmZkekN0aEcwcUlLQVFPYXd6SlhKV2hEVEpIOGVSM05TZUlYcWY2Z2d0di1iS3h2bVZWdEkwS0RVR0FFZTMyTW9idXRhMW8tLWpIVjVNMVdlSm1VQkVxcDg3Q0lOV3YtcGFqajNTSlVhSG1ZVDhRTUxnNk00Z0pzaHFRZlJwblZ6cjduT055NV9lVk1yY3lFS29LcGZjUUdxNjQ3ZFZMZEJkTDRWQTJPbkd6eXRBOG43Ull0SWtKTzNVOGYwQmFGcGJYS3l1NkVsbklSbTJXcXE?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNM29ULUIwTVZ6bkg5VXJrMXg2cVhRRFNCaUpzdkZ4N2xib2FVNE12aHV2b1NpTFRLdlZCYlB2c1NELTdrbW9EeThZNjh1dkJxb1dhdlJWZlgzWl9Sb2lKNzFFdVA0ZUtDVlVCQlE3a0ozRFByWTg1MGpZYUU4a1VtWWVKQWtpNUFzSDRXVW5rRURfXzNLUFFOMW4xWEI4YU9PMjB3aGxobEVQZ3dhdmcxQmJHYWhtVXZDZFd5alV1QTBrSzl0QXpqTnZlWG9fUGs?oc=5",
         "domain": "kvoa.com",
         "source_country": "United States",
         "type": "Rent Amount Control",
@@ -863,7 +848,8 @@
         "direction_score": 1,
         "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "CA",
@@ -1094,7 +1080,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "CA",
@@ -1182,7 +1169,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       }
     ],
     "CO": [],
@@ -1232,7 +1220,7 @@
         "state": "IL",
         "state_name": "Illinois",
         "locality": "Urbana residents consider",
-        "published": "2026-12-09T19:03:04Z",
+        "published": "2026-12-09T08:00:00Z",
         "title": "Urbana residents consider rent control as Illinois bill proposes lifting ban",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSEZDOHN2TVoybXJKWXVTdXBlZ1dsZTdzdG95ZG5mLWRxOVZiYVNueU9rRkl4cTBFZG9rbnYxYW1pZHZFZG5nSDQ4WnJsRGkxUjVCY3JWaGFsZWVvOHllZFJUN1ZTZmJNOGJ6anAxY29fTElvMWctUjQwSWhpczhIdkhZSFN3akNmVGE0MEYzd2E1eVUzRlVRajB4ZExSdHVGLXVHOTc4SkM1SS04WnNFNF83VVI?oc=5",
         "domain": "cu-citizenaccess.org",
@@ -1293,7 +1281,7 @@
         "locality": "",
         "published": "2026-11-23T08:00:00Z",
         "title": "Most Lewiston mobile home residents wouldn’t be covered by the city’s proposed rent cap",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTHJSRE0wZDVHemkxTDhJdF9ldlFjNi1ieV9US3FQTjhqNWg5RWl3YkRmZTNlYnZ2c2lnLXRRRnlzLURkT0pPQ0lfYUx6OFljU0lrUmtWMGNPaGZVaHpsbXRyTnhMNjh6WUp1d1lEcE00TlZsSzhXb200QWoxUjdDTWwxWUVBZF9KT0ZDTy1QNWJKclNsb2R4Y3J6WjVBYVJEd2dlbzdKQkF0LWVaOEE?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR0JCb2RNSGI0OWZiU0tpOXM0Y2RzRExCLTBfTTV1V0ZFLVFMVnN1bWl2M1pTTHVBOEQ5SUZmaFVsZ09WWG4tNHJ3Q0xTSEVZeWxsWU5NTTV2Smc2ZzhlNkYwM1ZRWEdCZnlNZjV1MkFUSlF1OVBHV2NxOGRHTHAzYWpXUmFfTDZJTDhVaU1BTWxPckp3VmItNzZicm5RbGdfcm0wLTkxNDVsMkxLdlB6S2NnbWxmQWI3Y1JIek5xZlo5RXZM?oc=5",
         "domain": "bangordailynews.com",
         "source_country": "United States",
         "type": "Rent Amount Control",
@@ -1375,10 +1363,10 @@
         "state": "NJ",
         "state_name": "New Jersey",
         "locality": "Jersey City",
-        "published": "2026-12-08T08:00:00Z",
-        "title": "A rush to rent control in Jersey City ends in a setback for DSA council members",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcFp3Y25ORFFoWjd3QjlLNW9sMzd3ZkpmNlZqTGt4aEpObDJJSEhJQm9nQUVycEF2dEFITExlTlZ5OGd0Q0xKd1FHaENfVE1kUUdHeWE0bmZDZEJqWXZWUVp6Q3QwNzVmdjI5VWN5UWlXaE9obzloNVE2bVk4Q1hVU212cnFwdzE5ZkZDWWZNTzl2LWpzd0xPWEtZdWVVTFVSd241YWI5TGprZw?oc=5",
-        "domain": "gothamist.com",
+        "published": "2026-11-23T08:00:00Z",
+        "title": "Jersey City rent control push stalls as LeFrak strikes affordability deal",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOUNQaEpUbnNSZUxHeVdiUnBvQ2d2d3YwZktucDloanpkQk5lRkZnWDM2a0lBSFdpY1VUM3dFTURLR1ZhVlZ2MXFQV2VYV0l6bFE3cUhPY3hkVmRUWFd1YUp4MzRMOEZQYlZFS05OYmZHRTIzTHV2bVV4MTFoaGpiU3dpQnNwY2pQdGFDVjM1SVE1TXNpTUhkaXd1VFFGNDVCbWZZc0ZZa0djZ0Via3FMazZoYw?oc=5",
+        "domain": "therealdeal.com",
         "source_country": "United States",
         "type": "Rent Amount Control",
         "status": "Discovery",
@@ -1392,10 +1380,10 @@
         "state": "NJ",
         "state_name": "New Jersey",
         "locality": "Jersey City",
-        "published": "2026-11-23T08:00:00Z",
-        "title": "Jersey City rent control push stalls as LeFrak strikes affordability deal",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOUNQaEpUbnNSZUxHeVdiUnBvQ2d2d3YwZktucDloanpkQk5lRkZnWDM2a0lBSFdpY1VUM3dFTURLR1ZhVlZ2MXFQV2VYV0l6bFE3cUhPY3hkVmRUWFd1YUp4MzRMOEZQYlZFS05OYmZHRTIzTHV2bVV4MTFoaGpiU3dpQnNwY2pQdGFDVjM1SVE1TXNpTUhkaXd1VFFGNDVCbWZZc0ZZa0djZ0Via3FMazZoYw?oc=5",
-        "domain": "therealdeal.com",
+        "published": "2026-11-22T17:40:59Z",
+        "title": "A rush to rent control in Jersey City ends in a setback for DSA council members",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcFp3Y25ORFFoWjd3QjlLNW9sMzd3ZkpmNlZqTGt4aEpObDJJSEhJQm9nQUVycEF2dEFITExlTlZ5OGd0Q0xKd1FHaENfVE1kUUdHeWE0bmZDZEJqWXZWUVp6Q3QwNzVmdjI5VWN5UWlXaE9obzloNVE2bVk4Q1hVU212cnFwdzE5ZkZDWWZNTzl2LWpzd0xPWEtZdWVVTFVSd241YWI5TGprZw?oc=5",
+        "domain": "gothamist.com",
         "source_country": "United States",
         "type": "Rent Amount Control",
         "status": "Discovery",
@@ -1528,24 +1516,6 @@
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
         "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "NY",
-        "state_name": "New York",
-        "locality": "",
-        "published": "2026-11-17T08:00:00Z",
-        "title": "Algorithmic rent-pricing ban limits get tested by RealPage’s New York lawsuit",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeXpCRkdwWkczSmpmcXFDWDcyODN1OXJCOVRDSTRBWVZmcWtSelk4M19pR1BvX0pVVlZNWWZfNEpkclRydE5nMnMzOVBmT0s4LW5VbjNZeW5mcmtoS3Y2eE1Wb1V5MndiUklyVnB6NWs2bTRaWS1KLXNiOXgxejM4YVlLVW9WbU5pdnAybkkzTk1LYjBwNGc?oc=5",
-        "domain": "smartcitiesdive.com",
-        "source_country": "United States",
-        "type": "Algorithmic Pricing",
-        "status": "Litigation",
-        "direction": "Neutral",
-        "direction_score": 0,
-        "property_scope": "Landlords / properties using covered pricing software",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
       }
     ],
     "NC": [],
@@ -1620,7 +1590,8 @@
         "direction_score": 1,
         "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "CA",
@@ -1835,7 +1806,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       }
     ],
     "MA|Boston": [
@@ -1900,7 +1872,7 @@
         "state": "IL",
         "state_name": "Illinois",
         "locality": "Urbana residents consider",
-        "published": "2026-12-09T19:03:04Z",
+        "published": "2026-12-09T08:00:00Z",
         "title": "Urbana residents consider rent control as Illinois bill proposes lifting ban",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSEZDOHN2TVoybXJKWXVTdXBlZ1dsZTdzdG95ZG5mLWRxOVZiYVNueU9rRkl4cTBFZG9rbnYxYW1pZHZFZG5nSDQ4WnJsRGkxUjVCY3JWaGFsZWVvOHllZFJUN1ZTZmJNOGJ6anAxY29fTElvMWctUjQwSWhpczhIdkhZSFN3akNmVGE0MEYzd2E1eVUzRlVRajB4ZExSdHVGLXVHOTc4SkM1SS04WnNFNF83VVI?oc=5",
         "domain": "cu-citizenaccess.org",
@@ -1932,59 +1904,6 @@
         "source_tier": "C",
         "discovery_provider": "Google News RSS",
         "carried_forward": true
-      }
-    ],
-    "NJ|Jersey City": [
-      {
-        "state": "NJ",
-        "state_name": "New Jersey",
-        "locality": "Jersey City",
-        "published": "2026-12-08T08:00:00Z",
-        "title": "A rush to rent control in Jersey City ends in a setback for DSA council members",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcFp3Y25ORFFoWjd3QjlLNW9sMzd3ZkpmNlZqTGt4aEpObDJJSEhJQm9nQUVycEF2dEFITExlTlZ5OGd0Q0xKd1FHaENfVE1kUUdHeWE0bmZDZEJqWXZWUVp6Q3QwNzVmdjI5VWN5UWlXaE9obzloNVE2bVk4Q1hVU212cnFwdzE5ZkZDWWZNTzl2LWpzd0xPWEtZdWVVTFVSd241YWI5TGprZw?oc=5",
-        "domain": "gothamist.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "NJ",
-        "state_name": "New Jersey",
-        "locality": "Jersey City",
-        "published": "2026-11-23T08:00:00Z",
-        "title": "Jersey City rent control push stalls as LeFrak strikes affordability deal",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOUNQaEpUbnNSZUxHeVdiUnBvQ2d2d3YwZktucDloanpkQk5lRkZnWDM2a0lBSFdpY1VUM3dFTURLR1ZhVlZ2MXFQV2VYV0l6bFE3cUhPY3hkVmRUWFd1YUp4MzRMOEZQYlZFS05OYmZHRTIzTHV2bVV4MTFoaGpiU3dpQnNwY2pQdGFDVjM1SVE1TXNpTUhkaXd1VFFGNDVCbWZZc0ZZa0djZ0Via3FMazZoYw?oc=5",
-        "domain": "therealdeal.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "NJ",
-        "state_name": "New Jersey",
-        "locality": "Jersey City",
-        "published": "2026-11-20T08:00:00Z",
-        "title": "Jersey City Rent Control Rule Proposal a Cautionary Tale for NJ’s Economy",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTXFoUk8xM1BWMERfZlM4WWZJVGNLNmtLNVBUXzBJc1pxbDdITUZ2dDFFcDlQd0ZTMDVYTlZjQi1mSkFFbE53NWVUeUIxN3dMVm1HQzEyVlhCTnNqQ09DNlZzWWNDODNpemxnTjQ5VzJrWHdINUtGM1hGeWJ1ZV9wX0d4c0p5bnVNU2RtS1M1eGV5SkoxU3c?oc=5",
-        "domain": "njbia.org",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Proposed / Process",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS"
       }
     ],
     "CA|Santa Monica": [
@@ -2059,7 +1978,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       }
     ],
     "CA|Salinas": [
@@ -2096,6 +2016,59 @@
         "direction": "Restrictive",
         "direction_score": 1,
         "property_scope": "Rental housing / multifamily mentioned",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      }
+    ],
+    "NJ|Jersey City": [
+      {
+        "state": "NJ",
+        "state_name": "New Jersey",
+        "locality": "Jersey City",
+        "published": "2026-11-23T08:00:00Z",
+        "title": "Jersey City rent control push stalls as LeFrak strikes affordability deal",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOUNQaEpUbnNSZUxHeVdiUnBvQ2d2d3YwZktucDloanpkQk5lRkZnWDM2a0lBSFdpY1VUM3dFTURLR1ZhVlZ2MXFQV2VYV0l6bFE3cUhPY3hkVmRUWFd1YUp4MzRMOEZQYlZFS05OYmZHRTIzTHV2bVV4MTFoaGpiU3dpQnNwY2pQdGFDVjM1SVE1TXNpTUhkaXd1VFFGNDVCbWZZc0ZZa0djZ0Via3FMazZoYw?oc=5",
+        "domain": "therealdeal.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "NJ",
+        "state_name": "New Jersey",
+        "locality": "Jersey City",
+        "published": "2026-11-22T17:40:59Z",
+        "title": "A rush to rent control in Jersey City ends in a setback for DSA council members",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcFp3Y25ORFFoWjd3QjlLNW9sMzd3ZkpmNlZqTGt4aEpObDJJSEhJQm9nQUVycEF2dEFITExlTlZ5OGd0Q0xKd1FHaENfVE1kUUdHeWE0bmZDZEJqWXZWUVp6Q3QwNzVmdjI5VWN5UWlXaE9obzloNVE2bVk4Q1hVU212cnFwdzE5ZkZDWWZNTzl2LWpzd0xPWEtZdWVVTFVSd241YWI5TGprZw?oc=5",
+        "domain": "gothamist.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "NJ",
+        "state_name": "New Jersey",
+        "locality": "Jersey City",
+        "published": "2026-11-20T08:00:00Z",
+        "title": "Jersey City Rent Control Rule Proposal a Cautionary Tale for NJ’s Economy",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTXFoUk8xM1BWMERfZlM4WWZJVGNLNmtLNVBUXzBJc1pxbDdITUZ2dDFFcDlQd0ZTMDVYTlZjQi1mSkFFbE53NWVUeUIxN3dMVm1HQzEyVlhCTnNqQ09DNlZzWWNDODNpemxnTjQ5VzJrWHdINUtGM1hGeWJ1ZV9wX0d4c0p5bnVNU2RtS1M1eGV5SkoxU3c?oc=5",
+        "domain": "njbia.org",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Proposed / Process",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
         "discovery_provider": "Google News RSS"
       }
@@ -2142,7 +2115,7 @@
   "direction_counts": {
     "Restrictive": 40,
     "Easing": 2,
-    "Neutral": 3
+    "Neutral": 2
   },
   "health": {
     "queries": 8,
@@ -2152,17 +2125,17 @@
       "google_news_rss": 4
     },
     "errors": 4,
-    "retained_articles": 45
+    "retained_articles": 44
   },
   "errors": [
     {
       "provider": "GDELT",
-      "query": 3,
+      "query": 4,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "provider": "GDELT",
-      "query": 4,
+      "query": 2,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
@@ -2172,30 +2145,9 @@
     },
     {
       "provider": "GDELT",
-      "query": 2,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "provider": "Google News RSS",
-      "query": 2,
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "provider": "Google News RSS",
       "query": 3,
-      "error": "The read operation timed out"
-    },
-    {
-      "provider": "Google News RSS",
-      "query": 4,
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "provider": "Google News RSS",
-      "query": 1,
-      "error": "The read operation timed out"
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
-  "method": "Parallel GDELT DOC 2.0 plus U.S.-localized Google News RSS topical discovery; U.S.-jurisdiction filter; state/locality assignment after retrieval; 30-day window; prior snapshot preserved only if all upstream queries fail.",
-  "attempted_at": "2026-12-18T13:02:15.086952Z"
+  "method": "Parallel GDELT DOC 2.0 plus U.S.-localized Google News RSS topical discovery; U.S.-jurisdiction filter; state/locality assignment after retrieval; 30-day window; prior snapshot preserved only if all upstream queries fail."
 }
