@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:16:01.304416Z",
+  "generated_at": "2026-12-18T05:38:19.565973Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
@@ -156,8 +156,7 @@
       "direction_score": 1,
       "property_scope": "Registered rental units; ordinance-specific coverage",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
+      "discovery_provider": "Google News RSS"
     },
     {
       "state": "IL",
@@ -197,23 +196,6 @@
     {
       "state": "CA",
       "state_name": "California",
-      "locality": "Santa Barbara",
-      "published": "2026-12-09T02:26:45Z",
-      "title": "Santa Barbara City Council meets the candidates for its new Rent Stabilization Board",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTzJKcUY0cnJxM3BWeEt0VExXb2MzaUoxTEZVcmE0eUV2ZnJPOG9ZVW4zeTExb0tTelVpcktldnFmcUtVM1RBZDR3bElwbTZpd1pVWkJ3WnkybF9JNDh0di10TDdTcnRrM1BBdnNmSFdjeEJhbF9BMElLQ0prRGRGNGx5TG1mY0VLQnE3MW9hMVM1a0M2aXQ1Uk56MC1kazFCcWN3ZjVYWW91YV96?oc=5",
-      "domain": "newspress.com",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Discovery",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS"
-    },
-    {
-      "state": "CA",
-      "state_name": "California",
       "locality": "San Francisco",
       "published": "2026-12-08T12:34:00Z",
       "title": "San Francisco Panel Continues Rent Increase Cap",
@@ -228,6 +210,23 @@
       "source_tier": "C",
       "discovery_provider": "Google News RSS",
       "carried_forward": true
+    },
+    {
+      "state": "NY",
+      "state_name": "New York",
+      "locality": "",
+      "published": "2026-12-08T08:00:00Z",
+      "title": "Hilton could get New York's Good Cause Eviction Law after Cedar Hill tenants report up to 50% rent hikes",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWGpnZUxSejdJeldaQ0l6Z3pMU3oyWEs3NzhsSGt0RjBYUktHZ1prcXlGSlRlVmdQbG1PY21DVnZjVTZzVHVXTHJKY2xKelBUakU3Rko3WDJ5TkMxYmg1UFlKS1lRY2pKV1lQZ0U2MEU4cC1Udzl6WWJWd3BCRVZ5aU5KcjUxbl9TRUZwOW0zM0dxQ2kwcXNaNmx5dzRteEZGWjF5d2dST0xKcVFfNVJQbEdIa01taVZDLXh6SlNRall2V3VxNkxmQWpn?oc=5",
+      "domain": "whec.com",
+      "source_country": "United States",
+      "type": "Good Cause / Just Cause",
+      "status": "Discovery",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
     },
     {
       "state": "NJ",
@@ -247,15 +246,15 @@
       "discovery_provider": "Google News RSS"
     },
     {
-      "state": "NY",
-      "state_name": "New York",
-      "locality": "",
-      "published": "2026-12-08T04:22:54Z",
-      "title": "Hilton could get New York's Good Cause Eviction Law after Cedar Hill tenants report up to 50% rent hikes",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWGpnZUxSejdJeldaQ0l6Z3pMU3oyWEs3NzhsSGt0RjBYUktHZ1prcXlGSlRlVmdQbG1PY21DVnZjVTZzVHVXTHJKY2xKelBUakU3Rko3WDJ5TkMxYmg1UFlKS1lRY2pKV1lQZ0U2MEU4cC1Udzl6WWJWd3BCRVZ5aU5KcjUxbl9TRUZwOW0zM0dxQ2kwcXNaNmx5dzRteEZGWjF5d2dST0xKcVFfNVJQbEdIa01taVZDLXh6SlNRall2V3VxNkxmQWpn?oc=5",
-      "domain": "whec.com",
+      "state": "CA",
+      "state_name": "California",
+      "locality": "Santa Barbara",
+      "published": "2026-12-08T08:00:00Z",
+      "title": "Santa Barbara City Council meets the candidates for its new Rent Stabilization Board",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTzJKcUY0cnJxM3BWeEt0VExXb2MzaUoxTEZVcmE0eUV2ZnJPOG9ZVW4zeTExb0tTelVpcktldnFmcUtVM1RBZDR3bElwbTZpd1pVWkJ3WnkybF9JNDh0di10TDdTcnRrM1BBdnNmSFdjeEJhbF9BMElLQ0prRGRGNGx5TG1mY0VLQnE3MW9hMVM1a0M2aXQ1Uk56MC1kazFCcWN3ZjVYWW91YV96?oc=5",
+      "domain": "newspress.com",
       "source_country": "United States",
-      "type": "Good Cause / Just Cause",
+      "type": "Rent Amount Control",
       "status": "Discovery",
       "direction": "Restrictive",
       "direction_score": 1,
@@ -267,9 +266,9 @@
       "state": "CA",
       "state_name": "California",
       "locality": "Pasadena",
-      "published": "2026-12-07T18:10:11Z",
+      "published": "2026-12-07T08:00:00Z",
       "title": "Pasadena Rent Stabilization Department To Host Holiday Open House, Food Drive",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORVZERmVpYlRXV21KTkktYWJtYVBDWGplaThaaVlrWDFUQ3ZVQnVkRzczdVViR04zQ0hSajRpcjJaczJKR3lvVnhkLXlvS19vMHh0S0RlLVp1bUNJMThrUlZMeG9IdFZiM2wyUjRfdVNwb2RfNUN5VnFfODRZUWdkRTZLdjRWa3piNjM4TDNTb1M3MUNlTnNMaWM5N2tJb24xS0poM0VLNkJvZzFFU193OFZMUS3SAcoBQVVfeXFMUC1yVGxqOXdqZk9MM3pnY3hsS2cyVnpnLVhkR3VOZEliV09xSU1kYlFNLTJSeWRNdU1nTFNjNF9FLVlYdUh6SzhGOF9hN2V0bkhsRWs1Y3lIeWtlUTZ6bWthMFp6ekhNQ3ByVHlIQVBPekpZV2F0aWkyVmlKOHJTR2V2UzEwclBsejdMS1dscTF4dUlEQmpxTVcxQVhkZ0ZCTFBTU0xCLXM0OTVXR3A4UE1VZWIycG9WcjZPOXNJdEh3RjNrRDFQSmE3QQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORVZERmVpYlRXV21KTkktYWJtYVBDWGplaThaaVlrWDFUQ3ZVQnVkRzczdVViR04zQ0hSajRpcjJaczJKR3lvVnhkLXlvS19vMHh0S0RlLVp1bUNJMThrUlZMeG9IdFZiM2wyUjRfdVNwb2RfNUN5VnFfODRZUWdkRTZLdjRWa3piNjM4TDNTb1M3MUNlTnNMaWM5N2tJb24xS0poM0VLNkJvZzFFU193OFZMUS0?oc=5",
       "domain": "patch.com",
       "source_country": "United States",
       "type": "Rent Amount Control",
@@ -278,8 +277,7 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
+      "discovery_provider": "Google News RSS"
     },
     {
       "state": "CA",
@@ -865,8 +863,7 @@
         "direction_score": 1,
         "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
+        "discovery_provider": "Google News RSS"
       },
       {
         "state": "CA",
@@ -889,23 +886,6 @@
       {
         "state": "CA",
         "state_name": "California",
-        "locality": "Santa Barbara",
-        "published": "2026-12-09T02:26:45Z",
-        "title": "Santa Barbara City Council meets the candidates for its new Rent Stabilization Board",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTzJKcUY0cnJxM3BWeEt0VExXb2MzaUoxTEZVcmE0eUV2ZnJPOG9ZVW4zeTExb0tTelVpcktldnFmcUtVM1RBZDR3bElwbTZpd1pVWkJ3WnkybF9JNDh0di10TDdTcnRrM1BBdnNmSFdjeEJhbF9BMElLQ0prRGRGNGx5TG1mY0VLQnE3MW9hMVM1a0M2aXQ1Uk56MC1kazFCcWN3ZjVYWW91YV96?oc=5",
-        "domain": "newspress.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
         "locality": "San Francisco",
         "published": "2026-12-08T12:34:00Z",
         "title": "San Francisco Panel Continues Rent Increase Cap",
@@ -924,10 +904,27 @@
       {
         "state": "CA",
         "state_name": "California",
+        "locality": "Santa Barbara",
+        "published": "2026-12-08T08:00:00Z",
+        "title": "Santa Barbara City Council meets the candidates for its new Rent Stabilization Board",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTzJKcUY0cnJxM3BWeEt0VExXb2MzaUoxTEZVcmE0eUV2ZnJPOG9ZVW4zeTExb0tTelVpcktldnFmcUtVM1RBZDR3bElwbTZpd1pVWkJ3WnkybF9JNDh0di10TDdTcnRrM1BBdnNmSFdjeEJhbF9BMElLQ0prRGRGNGx5TG1mY0VLQnE3MW9hMVM1a0M2aXQ1Uk56MC1kazFCcWN3ZjVYWW91YV96?oc=5",
+        "domain": "newspress.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "CA",
+        "state_name": "California",
         "locality": "Pasadena",
-        "published": "2026-12-07T18:10:11Z",
+        "published": "2026-12-07T08:00:00Z",
         "title": "Pasadena Rent Stabilization Department To Host Holiday Open House, Food Drive",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORVZERmVpYlRXV21KTkktYWJtYVBDWGplaThaaVlrWDFUQ3ZVQnVkRzczdVViR04zQ0hSajRpcjJaczJKR3lvVnhkLXlvS19vMHh0S0RlLVp1bUNJMThrUlZMeG9IdFZiM2wyUjRfdVNwb2RfNUN5VnFfODRZUWdkRTZLdjRWa3piNjM4TDNTb1M3MUNlTnNMaWM5N2tJb24xS0poM0VLNkJvZzFFU193OFZMUS3SAcoBQVVfeXFMUC1yVGxqOXdqZk9MM3pnY3hsS2cyVnpnLVhkR3VOZEliV09xSU1kYlFNLTJSeWRNdU1nTFNjNF9FLVlYdUh6SzhGOF9hN2V0bkhsRWs1Y3lIeWtlUTZ6bWthMFp6ekhNQ3ByVHlIQVBPekpZV2F0aWkyVmlKOHJTR2V2UzEwclBsejdMS1dscTF4dUlEQmpxTVcxQVhkZ0ZCTFBTU0xCLXM0OTVXR3A4UE1VZWIycG9WcjZPOXNJdEh3RjNrRDFQSmE3QQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORVZERmVpYlRXV21KTkktYWJtYVBDWGplaThaaVlrWDFUQ3ZVQnVkRzczdVViR04zQ0hSajRpcjJaczJKR3lvVnhkLXlvS19vMHh0S0RlLVp1bUNJMThrUlZMeG9IdFZiM2wyUjRfdVNwb2RfNUN5VnFfODRZUWdkRTZLdjRWa3piNjM4TDNTb1M3MUNlTnNMaWM5N2tJb24xS0poM0VLNkJvZzFFU193OFZMUS0?oc=5",
         "domain": "patch.com",
         "source_country": "United States",
         "type": "Rent Amount Control",
@@ -936,8 +933,7 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
+        "discovery_provider": "Google News RSS"
       },
       {
         "state": "CA",
@@ -1468,7 +1464,7 @@
         "state": "NY",
         "state_name": "New York",
         "locality": "",
-        "published": "2026-12-08T04:22:54Z",
+        "published": "2026-12-08T08:00:00Z",
         "title": "Hilton could get New York's Good Cause Eviction Law after Cedar Hill tenants report up to 50% rent hikes",
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWGpnZUxSejdJeldaQ0l6Z3pMU3oyWEs3NzhsSGt0RjBYUktHZ1prcXlGSlRlVmdQbG1PY21DVnZjVTZzVHVXTHJKY2xKelBUakU3Rko3WDJ5TkMxYmg1UFlKS1lRY2pKV1lQZ0U2MEU4cC1Udzl6WWJWd3BCRVZ5aU5KcjUxbl9TRUZwOW0zM0dxQ2kwcXNaNmx5dzRteEZGWjF5d2dST0xKcVFfNVJQbEdIa01taVZDLXh6SlNRall2V3VxNkxmQWpn?oc=5",
         "domain": "whec.com",
@@ -1624,16 +1620,15 @@
         "direction_score": 1,
         "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
+        "discovery_provider": "Google News RSS"
       },
       {
         "state": "CA",
         "state_name": "California",
         "locality": "Pasadena",
-        "published": "2026-12-07T18:10:11Z",
+        "published": "2026-12-07T08:00:00Z",
         "title": "Pasadena Rent Stabilization Department To Host Holiday Open House, Food Drive",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORVZERmVpYlRXV21KTkktYWJtYVBDWGplaThaaVlrWDFUQ3ZVQnVkRzczdVViR04zQ0hSajRpcjJaczJKR3lvVnhkLXlvS19vMHh0S0RlLVp1bUNJMThrUlZMeG9IdFZiM2wyUjRfdVNwb2RfNUN5VnFfODRZUWdkRTZLdjRWa3piNjM4TDNTb1M3MUNlTnNMaWM5N2tJb24xS0poM0VLNkJvZzFFU193OFZMUS3SAcoBQVVfeXFMUC1yVGxqOXdqZk9MM3pnY3hsS2cyVnpnLVhkR3VOZEliV09xSU1kYlFNLTJSeWRNdU1nTFNjNF9FLVlYdUh6SzhGOF9hN2V0bkhsRWs1Y3lIeWtlUTZ6bWthMFp6ekhNQ3ByVHlIQVBPekpZV2F0aWkyVmlKOHJTR2V2UzEwclBsejdMS1dscTF4dUlEQmpxTVcxQVhkZ0ZCTFBTU0xCLXM0OTVXR3A4UE1VZWIycG9WcjZPOXNJdEh3RjNrRDFQSmE3QQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORVZERmVpYlRXV21KTkktYWJtYVBDWGplaThaaVlrWDFUQ3ZVQnVkRzczdVViR04zQ0hSajRpcjJaczJKR3lvVnhkLXlvS19vMHh0S0RlLVp1bUNJMThrUlZMeG9IdFZiM2wyUjRfdVNwb2RfNUN5VnFfODRZUWdkRTZLdjRWa3piNjM4TDNTb1M3MUNlTnNMaWM5N2tJb24xS0poM0VLNkJvZzFFU193OFZMUS0?oc=5",
         "domain": "patch.com",
         "source_country": "United States",
         "type": "Rent Amount Control",
@@ -1642,8 +1637,7 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
+        "discovery_provider": "Google News RSS"
       },
       {
         "state": "CA",
@@ -1759,7 +1753,7 @@
         "state": "CA",
         "state_name": "California",
         "locality": "Santa Barbara",
-        "published": "2026-12-09T02:26:45Z",
+        "published": "2026-12-08T08:00:00Z",
         "title": "Santa Barbara City Council meets the candidates for its new Rent Stabilization Board",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTzJKcUY0cnJxM3BWeEt0VExXb2MzaUoxTEZVcmE0eUV2ZnJPOG9ZVW4zeTExb0tTelVpcktldnFmcUtVM1RBZDR3bElwbTZpd1pVWkJ3WnkybF9JNDh0di10TDdTcnRrM1BBdnNmSFdjeEJhbF9BMElLQ0prRGRGNGx5TG1mY0VLQnE3MW9hMVM1a0M2aXQ1Uk56MC1kazFCcWN3ZjVYWW91YV96?oc=5",
         "domain": "newspress.com",
@@ -2168,12 +2162,12 @@
     },
     {
       "provider": "GDELT",
-      "query": 2,
+      "query": 4,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "provider": "GDELT",
-      "query": 4,
+      "query": 2,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
