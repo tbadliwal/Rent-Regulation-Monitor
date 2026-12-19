@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:28:58.432002Z",
+  "generated_at": "2026-12-19T12:33:13.492085Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
@@ -8,9 +8,9 @@
       "state": "NY",
       "state_name": "New York",
       "locality": "",
-      "published": "2026-12-19T00:01:29Z",
+      "published": "2026-12-19T04:11:48Z",
       "title": "Hilton tenants still push for New York Good Cause Eviction Law after public hearing was canceled",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWFYVkczbUtmc2otakg5VUdJQUFyZEFqV0hlclFkTlhsVE5nX2VUTXhmVHRFcHVNX3h4XzZ4SzhCN09XUVlUNFpBR2hCVlBqOEd1SkQ0ejR3eWpVaVVGdTBJbURfVWRmdGVjOWJJbGFGRjdncjh4SnJiWllNdEg2U3FVUVlpTUY2NmpxZUtVbkkzU3Y1VXd3bC1vQlo4aXd6d2Exd1U1bmdhWDB0TjF5bnE4N0NVdnhwdVN0UWJYc0FyME9JRUE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON0ttTXZBY2pNNm1QU29qMXhDWEpnZG9oQzBnbXJzWGlxVjYyVTVtM2o3NDdKOVBISm05MHdVLV9zZGFILXpReFBVV1hJQ0xodU1ib1BWY2JsTXZzQ19GSS03LTA1UmpYS1BNaDNMaDFCWDlNcnpseU1RWk1jNjZUU29Dd01hVEQ5aWY0X1dxRmh1elQwWFZHNEtBbm1jSW95cF9TZVRUTVhub0ZRYnR2NExSd0FBYTZsZnl1UlZWcXpmdw?oc=5",
       "domain": "whec.com",
       "source_country": "United States",
       "type": "Good Cause / Just Cause",
@@ -771,24 +771,6 @@
       "source_tier": "C",
       "discovery_provider": "Google News RSS",
       "carried_forward": true
-    },
-    {
-      "state": "CA",
-      "state_name": "California",
-      "locality": "Santa Barbara",
-      "published": "2026-11-18T08:00:00Z",
-      "title": "Santa Barbara extends rent freeze until June vote on rent stabilization ordinance",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUm16dU9xWEZOWkxUNHNsNmVDanpfeWd6VWRvYlNwWEpSbDM2ZV80Z2gwSG1XNHRON0VFTXpnTVBzRHM3WnhHSVBIOXFPZU9XSHFFZU9sOFMtb2paSk1oazJqWnMyLUVYeDVQY2NySnhrN21Wb3dmcmo2V3ZWeHoxTmxXYWFIaGpmZXdvcksxaFJkSUNsSkZUb1lnNzhKb1d4c0pvTEo1aUhyVjE1MS1rNWg5UTc0Q0JoNEFj?oc=5",
-      "domain": "newspress.com",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Proposed / Process",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
     }
   ],
   "state_feeds": {
@@ -1168,24 +1150,6 @@
         "source_tier": "C",
         "discovery_provider": "Google News RSS",
         "carried_forward": true
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Santa Barbara",
-        "published": "2026-11-18T08:00:00Z",
-        "title": "Santa Barbara extends rent freeze until June vote on rent stabilization ordinance",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUm16dU9xWEZOWkxUNHNsNmVDanpfeWd6VWRvYlNwWEpSbDM2ZV80Z2gwSG1XNHRON0VFTXpnTVBzRHM3WnhHSVBIOXFPZU9XSHFFZU9sOFMtb2paSk1oazJqWnMyLUVYeDVQY2NySnhrN21Wb3dmcmo2V3ZWeHoxTmxXYWFIaGpmZXdvcksxaFJkSUNsSkZUb1lnNzhKb1d4c0pvTEo1aUhyVjE1MS1rNWg5UTc0Q0JoNEFj?oc=5",
-        "domain": "newspress.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Proposed / Process",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
       }
     ],
     "CO": [],
@@ -1432,9 +1396,9 @@
         "state": "NY",
         "state_name": "New York",
         "locality": "",
-        "published": "2026-12-19T00:01:29Z",
+        "published": "2026-12-19T04:11:48Z",
         "title": "Hilton tenants still push for New York Good Cause Eviction Law after public hearing was canceled",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWFYVkczbUtmc2otakg5VUdJQUFyZEFqV0hlclFkTlhsVE5nX2VUTXhmVHRFcHVNX3h4XzZ4SzhCN09XUVlUNFpBR2hCVlBqOEd1SkQ0ejR3eWpVaVVGdTBJbURfVWRmdGVjOWJJbGFGRjdncjh4SnJiWllNdEg2U3FVUVlpTUY2NmpxZUtVbkkzU3Y1VXd3bC1vQlo4aXd6d2Exd1U1bmdhWDB0TjF5bnE4N0NVdnhwdVN0UWJYc0FyME9JRUE?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON0ttTXZBY2pNNm1QU29qMXhDWEpnZG9oQzBnbXJzWGlxVjYyVTVtM2o3NDdKOVBISm05MHdVLV9zZGFILXpReFBVV1hJQ0xodU1ib1BWY2JsTXZzQ19GSS03LTA1UmpYS1BNaDNMaDFCWDlNcnpseU1RWk1jNjZUU29Dd01hVEQ5aWY0X1dxRmh1elQwWFZHNEtBbm1jSW95cF9TZVRUTVhub0ZRYnR2NExSd0FBYTZsZnl1UlZWcXpmdw?oc=5",
         "domain": "whec.com",
         "source_country": "United States",
         "type": "Good Cause / Just Cause",
@@ -1821,24 +1785,6 @@
         "source_tier": "C",
         "discovery_provider": "Google News RSS",
         "carried_forward": true
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Santa Barbara",
-        "published": "2026-11-18T08:00:00Z",
-        "title": "Santa Barbara extends rent freeze until June vote on rent stabilization ordinance",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUm16dU9xWEZOWkxUNHNsNmVDanpfeWd6VWRvYlNwWEpSbDM2ZV80Z2gwSG1XNHRON0VFTXpnTVBzRHM3WnhHSVBIOXFPZU9XSHFFZU9sOFMtb2paSk1oazJqWnMyLUVYeDVQY2NySnhrN21Wb3dmcmo2V3ZWeHoxTmxXYWFIaGpmZXdvcksxaFJkSUNsSkZUb1lnNzhKb1d4c0pvTEo1aUhyVjE1MS1rNWg5UTc0Q0JoNEFj?oc=5",
-        "domain": "newspress.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Proposed / Process",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
       }
     ],
     "MA|Boston": [
@@ -2144,7 +2090,7 @@
     ]
   },
   "direction_counts": {
-    "Restrictive": 41,
+    "Restrictive": 40,
     "Easing": 2,
     "Neutral": 2
   },
@@ -2156,17 +2102,12 @@
       "google_news_rss": 4
     },
     "errors": 4,
-    "retained_articles": 45
+    "retained_articles": 44
   },
   "errors": [
     {
       "provider": "GDELT",
       "query": 2,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "provider": "GDELT",
-      "query": 3,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
@@ -2177,6 +2118,11 @@
     {
       "provider": "GDELT",
       "query": 4,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "provider": "GDELT",
+      "query": 3,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
