@@ -1,9 +1,26 @@
 {
-  "generated_at": "2026-12-18T22:12:29.853378Z",
+  "generated_at": "2026-12-19T05:28:58.432002Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
   "articles": [
+    {
+      "state": "NY",
+      "state_name": "New York",
+      "locality": "",
+      "published": "2026-12-19T00:01:29Z",
+      "title": "Hilton tenants still push for New York Good Cause Eviction Law after public hearing was canceled",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWFYVkczbUtmc2otakg5VUdJQUFyZEFqV0hlclFkTlhsVE5nX2VUTXhmVHRFcHVNX3h4XzZ4SzhCN09XUVlUNFpBR2hCVlBqOEd1SkQ0ejR3eWpVaVVGdTBJbURfVWRmdGVjOWJJbGFGRjdncjh4SnJiWllNdEg2U3FVUVlpTUY2NmpxZUtVbkkzU3Y1VXd3bC1vQlo4aXd6d2Exd1U1bmdhWDB0TjF5bnE4N0NVdnhwdVN0UWJYc0FyME9JRUE?oc=5",
+      "domain": "whec.com",
+      "source_country": "United States",
+      "type": "Good Cause / Just Cause",
+      "status": "Proposed / Process",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
     {
       "state": "CA",
       "state_name": "California",
@@ -125,23 +142,6 @@
       "discovery_provider": "Google News RSS"
     },
     {
-      "state": "VA",
-      "state_name": "Virginia",
-      "locality": "",
-      "published": "2026-12-10T20:15:00Z",
-      "title": "Federal rent cap, unchanged in 20 years, forces Northern Virginia localities to pay up to keep major tenants",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYkdFbHJWbGw5LWpvTi1KdFp2OE1WLUJPOEpPMElQelkwakdTX1ZWT3hlbjZQakR1ckFsQkJRQk9wQ08zYURzVEEwLUJpSnlTekt6MTh1Zmo4RENLMlJFd2VFSXNKMS1pQUs4dDliQ1F5ZFpmYS1mUWtxenJGMlZJYXA2Ri1Wc3o0bldwWFB6VXA4NGRRNEhJY0FOZ0g?oc=5",
-      "domain": "bizjournals.com",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Discovery",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS"
-    },
-    {
       "state": "CA",
       "state_name": "California",
       "locality": "Pasadena",
@@ -156,8 +156,24 @@
       "direction_score": 1,
       "property_scope": "Registered rental units; ordinance-specific coverage",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
+      "discovery_provider": "Google News RSS"
+    },
+    {
+      "state": "VA",
+      "state_name": "Virginia",
+      "locality": "",
+      "published": "2026-12-10T08:00:00Z",
+      "title": "Federal rent cap, unchanged in 20 years, forces Northern Virginia localities to pay up to keep major tenants",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYkdFbHJWbGw5LWpvTi1KdFp2OE1WLUJPOEpPMElQelkwakdTX1ZWT3hlbjZQakR1ckFsQkJRQk9wQ08zYURzVEEwLUJpSnlTekt6MTh1Zmo4RENLMlJFd2VFSXNKMS1pQUs4dDliQ1F5ZFpmYS1mUWtxenJGMlZJYXA2Ri1Wc3o0bldwWFB6VXA4NGRRNEhJY0FOZ0g?oc=5",
+      "domain": "bizjournals.com",
+      "source_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Discovery",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
     },
     {
       "state": "IL",
@@ -848,8 +864,7 @@
         "direction_score": 1,
         "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
+        "discovery_provider": "Google News RSS"
       },
       {
         "state": "CA",
@@ -1417,6 +1432,23 @@
         "state": "NY",
         "state_name": "New York",
         "locality": "",
+        "published": "2026-12-19T00:01:29Z",
+        "title": "Hilton tenants still push for New York Good Cause Eviction Law after public hearing was canceled",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWFYVkczbUtmc2otakg5VUdJQUFyZEFqV0hlclFkTlhsVE5nX2VUTXhmVHRFcHVNX3h4XzZ4SzhCN09XUVlUNFpBR2hCVlBqOEd1SkQ0ejR3eWpVaVVGdTBJbURfVWRmdGVjOWJJbGFGRjdncjh4SnJiWllNdEg2U3FVUVlpTUY2NmpxZUtVbkkzU3Y1VXd3bC1vQlo4aXd6d2Exd1U1bmdhWDB0TjF5bnE4N0NVdnhwdVN0UWJYc0FyME9JRUE?oc=5",
+        "domain": "whec.com",
+        "source_country": "United States",
+        "type": "Good Cause / Just Cause",
+        "status": "Proposed / Process",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "NY",
+        "state_name": "New York",
+        "locality": "",
         "published": "2026-12-16T15:01:50Z",
         "title": "2 New Reports Find That Rent Control Is Destroying New York's Housing Market",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ1o0MmpmcVdYNUxnSXJwbll6enoyTTZuM2tqcVJESXoxWFJieFQ5anUtUGF4R3VIaHFqaEhodW1NaDl1dXVqcUVuT0k0WUhFSzIzblZ1czVkUjZKNXM5V1FZNnpqeWNEaURzNUQyN1BXMUdVY3BBUVlIVi1zZkNTc1NNTG41bVRrTHFldVlsek9RV2dxWWFiaWo5QkNLQm9yd0U0bHRoOVZnUQ?oc=5",
@@ -1536,7 +1568,7 @@
         "state": "VA",
         "state_name": "Virginia",
         "locality": "",
-        "published": "2026-12-10T20:15:00Z",
+        "published": "2026-12-10T08:00:00Z",
         "title": "Federal rent cap, unchanged in 20 years, forces Northern Virginia localities to pay up to keep major tenants",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYkdFbHJWbGw5LWpvTi1KdFp2OE1WLUJPOEpPMElQelkwakdTX1ZWT3hlbjZQakR1ckFsQkJRQk9wQ08zYURzVEEwLUJpSnlTekt6MTh1Zmo4RENLMlJFd2VFSXNKMS1pQUs4dDliQ1F5ZFpmYS1mUWtxenJGMlZJYXA2Ri1Wc3o0bldwWFB6VXA4NGRRNEhJY0FOZ0g?oc=5",
         "domain": "bizjournals.com",
@@ -1590,8 +1622,7 @@
         "direction_score": 1,
         "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
+        "discovery_provider": "Google News RSS"
       },
       {
         "state": "CA",
@@ -2113,7 +2144,7 @@
     ]
   },
   "direction_counts": {
-    "Restrictive": 40,
+    "Restrictive": 41,
     "Easing": 2,
     "Neutral": 2
   },
@@ -2125,17 +2156,17 @@
       "google_news_rss": 4
     },
     "errors": 4,
-    "retained_articles": 44
+    "retained_articles": 45
   },
   "errors": [
     {
       "provider": "GDELT",
-      "query": 4,
+      "query": 2,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "provider": "GDELT",
-      "query": 2,
+      "query": 3,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
@@ -2145,7 +2176,7 @@
     },
     {
       "provider": "GDELT",
-      "query": 3,
+      "query": 4,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
