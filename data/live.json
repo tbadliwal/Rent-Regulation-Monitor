@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:38:56.666209Z",
+  "generated_at": "2026-12-20T21:46:59.478171Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
@@ -173,8 +173,7 @@
       "direction_score": 0,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
+      "discovery_provider": "Google News RSS"
     },
     {
       "state": "FL",
@@ -789,24 +788,6 @@
       "source_tier": "C",
       "discovery_provider": "Google News RSS",
       "carried_forward": true
-    },
-    {
-      "state": "MD",
-      "state_name": "Maryland",
-      "locality": "Frederick",
-      "published": "2026-11-19T12:57:15Z",
-      "title": "Nana Aba Anamoah Names Rent Control Boss Frederick Opoku Her Man of the Year After UG Hostel Clash",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRmJCcnZIdXRKOHdWd1RBQld1NGxHNkN3Qm0zbjhjRXhNSXBEcmVrZ0FVLUVNcU5IaEgyaXZNc0k4bEJLZW0xTDZ3V1B1UHdfY21GWEtYdzJWd2R1SkRnTWVOQVZZc2VzdHFFZW14ODVPU1JoUEEyYlBiU1FKM19ES2VKdzgzQzNuWm9GWGJxU0VFOV9Uak45UXpOUjlfOWZJc0FvVndGX2ktSTlZSnI2a213Qk5RX0VBT0VZajR6aFcyc0lId3I5cVZfVEFnZjA?oc=5",
-      "domain": "yen.com.gh",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Discovery",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
     }
   ],
   "state_feeds": {
@@ -1360,24 +1341,6 @@
         "source_tier": "C",
         "discovery_provider": "Google News RSS",
         "carried_forward": true
-      },
-      {
-        "state": "MD",
-        "state_name": "Maryland",
-        "locality": "Frederick",
-        "published": "2026-11-19T12:57:15Z",
-        "title": "Nana Aba Anamoah Names Rent Control Boss Frederick Opoku Her Man of the Year After UG Hostel Clash",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRmJCcnZIdXRKOHdWd1RBQld1NGxHNkN3Qm0zbjhjRXhNSXBEcmVrZ0FVLUVNcU5IaEgyaXZNc0k4bEJLZW0xTDZ3V1B1UHdfY21GWEtYdzJWd2R1SkRnTWVOQVZZc2VzdHFFZW14ODVPU1JoUEEyYlBiU1FKM19ES2VKdzgzQzNuWm9GWGJxU0VFOV9Uak45UXpOUjlfOWZJc0FvVndGX2ktSTlZSnI2a213Qk5RX0VBT0VZajR6aFcyc0lId3I5cVZfVEFnZjA?oc=5",
-        "domain": "yen.com.gh",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
       }
     ],
     "MA": [
@@ -1513,8 +1476,7 @@
         "direction_score": 0,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
+        "discovery_provider": "Google News RSS"
       },
       {
         "state": "NY",
@@ -1651,24 +1613,6 @@
         "title": "UG must respect Rent Control’s authority – Frederick Opoku",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN09ZQXhFdWFCZVQ2eHBjQXZJT2piaVRsTDFnWkRJUFpBcXJ5X3o0amFGS3JxdW5oUjBRaEhvSDZVX21fam5MVEhkbnpzVGVkcnEtZVR2bVI0SjN1VzhsNk1NZVJMS0hVZnhManE5czNQYVpVV29hSC1tb0dWeWEtQUFhc2dkUXhP?oc=5",
         "domain": "mynewsgh.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
-      },
-      {
-        "state": "MD",
-        "state_name": "Maryland",
-        "locality": "Frederick",
-        "published": "2026-11-19T12:57:15Z",
-        "title": "Nana Aba Anamoah Names Rent Control Boss Frederick Opoku Her Man of the Year After UG Hostel Clash",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRmJCcnZIdXRKOHdWd1RBQld1NGxHNkN3Qm0zbjhjRXhNSXBEcmVrZ0FVLUVNcU5IaEgyaXZNc0k4bEJLZW0xTDZ3V1B1UHdfY21GWEtYdzJWd2R1SkRnTWVOQVZZc2VzdHFFZW14ODVPU1JoUEEyYlBiU1FKM19ES2VKdzgzQzNuWm9GWGJxU0VFOV9Uak45UXpOUjlfOWZJc0FvVndGX2ktSTlZSnI2a213Qk5RX0VBT0VZajR6aFcyc0lId3I5cVZfVEFnZjA?oc=5",
-        "domain": "yen.com.gh",
         "source_country": "United States",
         "type": "Rent Amount Control",
         "status": "Discovery",
@@ -2020,8 +1964,7 @@
         "direction_score": 0,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
+        "discovery_provider": "Google News RSS"
       },
       {
         "state": "NY",
@@ -2197,7 +2140,7 @@
     ]
   },
   "direction_counts": {
-    "Restrictive": 42,
+    "Restrictive": 41,
     "Easing": 2,
     "Neutral": 2
   },
@@ -2209,17 +2152,17 @@
       "google_news_rss": 4
     },
     "errors": 4,
-    "retained_articles": 46
+    "retained_articles": 45
   },
   "errors": [
     {
       "provider": "GDELT",
-      "query": 4,
+      "query": 3,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "provider": "GDELT",
-      "query": 3,
+      "query": 1,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
@@ -2229,7 +2172,7 @@
     },
     {
       "provider": "GDELT",
-      "query": 1,
+      "query": 4,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
