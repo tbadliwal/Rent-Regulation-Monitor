@@ -1,9 +1,43 @@
 {
-  "generated_at": "2026-12-20T05:19:44.550426Z",
+  "generated_at": "2026-12-20T12:38:56.666209Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
   "articles": [
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "locality": "Frederick",
+      "published": "2026-12-20T10:53:00Z",
+      "title": "Happy Birthday, Frederick Opoku: The Man Bringing Rent Control Back Into Ghana's National Conversation – But Will Government Give Him The Power And Resources To Make The Law Bite?",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMEtjY2ZzQXdiQmxBQjlqdTdPWjJIV1pWMVFyLTdMUVpWMzl4MmE3LS0zN1FCanV3aW9FYU9Cd0UyYVJBM0gyejNNRGRYamNvZ1A2NVl2YXE5WnZLRlRSWU10bFhRb3Bqc3VSQjh5UUFSNEwyZlBhS3E3ZVc2V2lJRkRYVmF6eVM2a0FlaWpHZ1BET2lXcEx3SHVn0gGYAUFVX3lxTFBrZ3RkQUxSZldFWGo2elZ5dE9NWV9haV9mSXNGS3VTRUcydC0wUnF2TFBWNHRLNTNPOEh5YkJ6NnIwcDdpOTE4M2lLbXRfSDNoWlljWEVzNWNCWkN1ajE4a3hQSWhvZDJFbFlIUEZod2FPUHkxRkhsZTVQUUdXWWlsUlR6MUVKV1ljNC1fSmtTZ1JGQzdWOVNI?oc=5",
+      "domain": "modernghana.com",
+      "source_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Discovery",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
+    {
+      "state": "CA",
+      "state_name": "California",
+      "locality": "Santa Barbara",
+      "published": "2026-12-20T06:20:51Z",
+      "title": "Santa Barbara City Council sets the stage for rent stabilization",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVFVsUFBwSWRtaFdHenhMM2E4R2lfUDhPNzllbUtfOXlUTXlSWURRb01JZ0JOSTdkMVFCZ2t0X2dNYXVCQnlpWkxHSENTNzNfOHpMTmRpbVg1X2ZkeEtqcV8yN1dlVF9KZlBJcHdCYW8tME13bFRXM1FTMnhBZ0N6QjE1WFBuTDhpeFhnb243YzV5MkxnZUowLXphbnpnYU5RSS02eg?oc=5",
+      "domain": "newspress.com",
+      "source_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Discovery",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
     {
       "state": "NY",
       "state_name": "New York",
@@ -498,7 +532,7 @@
       "state": "CA",
       "state_name": "California",
       "locality": "Salinas",
-      "published": "2026-12-01T23:28:05Z",
+      "published": "2026-12-01T08:00:00Z",
       "title": "Here’s How Salinas Activists Stopped Big Real Estate’s Attempt to Repeal Rent Control",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNDJodlFMbF9EQllVdTlVaENtaFI1cWlVVUNmU0Y4VzFCTWVWdjZOOTlCdDRlRFByaWpSM29jOHpXdE94SHc2TFZlWmdrWTFEWTFRYUloYmptSWpZMzkwTEsyNXdxa3hJZndIeWtwZjhncWJWM0dIMGd2WWdsV3ROMmdEQzF6d25fdlMwVG1iUGtlVWkwQllNT2Y4NGFNdmIwaUI0bnRaVHpWaG9MUlpNU1JIb0V5TFlNLXgw?oc=5",
       "domain": "aidshealth.org",
@@ -753,7 +787,8 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "MD",
@@ -798,6 +833,23 @@
     ],
     "AR": [],
     "CA": [
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Santa Barbara",
+        "published": "2026-12-20T06:20:51Z",
+        "title": "Santa Barbara City Council sets the stage for rent stabilization",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVFVsUFBwSWRtaFdHenhMM2E4R2lfUDhPNzllbUtfOXlUTXlSWURRb01JZ0JOSTdkMVFCZ2t0X2dNYXVCQnlpWkxHSENTNzNfOHpMTmRpbVg1X2ZkeEtqcV8yN1dlVF9KZlBJcHdCYW8tME13bFRXM1FTMnhBZ0N6QjE1WFBuTDhpeFhnb243YzV5MkxnZUowLXphbnpnYU5RSS02eg?oc=5",
+        "domain": "newspress.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
       {
         "state": "CA",
         "state_name": "California",
@@ -1085,7 +1137,7 @@
         "state": "CA",
         "state_name": "California",
         "locality": "Salinas",
-        "published": "2026-12-01T23:28:05Z",
+        "published": "2026-12-01T08:00:00Z",
         "title": "Here’s How Salinas Activists Stopped Big Real Estate’s Attempt to Repeal Rent Control",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNDJodlFMbF9EQllVdTlVaENtaFI1cWlVVUNmU0Y4VzFCTWVWdjZOOTlCdDRlRFByaWpSM29jOHpXdE94SHc2TFZlWmdrWTFEWTFRYUloYmptSWpZMzkwTEsyNXdxa3hJZndIeWtwZjhncWJWM0dIMGd2WWdsV3ROMmdEQzF6d25fdlMwVG1iUGtlVWkwQllNT2Y4NGFNdmIwaUI0bnRaVHpWaG9MUlpNU1JIb0V5TFlNLXgw?oc=5",
         "domain": "aidshealth.org",
@@ -1278,6 +1330,23 @@
         "state": "MD",
         "state_name": "Maryland",
         "locality": "Frederick",
+        "published": "2026-12-20T10:53:00Z",
+        "title": "Happy Birthday, Frederick Opoku: The Man Bringing Rent Control Back Into Ghana's National Conversation – But Will Government Give Him The Power And Resources To Make The Law Bite?",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMEtjY2ZzQXdiQmxBQjlqdTdPWjJIV1pWMVFyLTdMUVpWMzl4MmE3LS0zN1FCanV3aW9FYU9Cd0UyYVJBM0gyejNNRGRYamNvZ1A2NVl2YXE5WnZLRlRSWU10bFhRb3Bqc3VSQjh5UUFSNEwyZlBhS3E3ZVc2V2lJRkRYVmF6eVM2a0FlaWpHZ1BET2lXcEx3SHVn0gGYAUFVX3lxTFBrZ3RkQUxSZldFWGo2elZ5dE9NWV9haV9mSXNGS3VTRUcydC0wUnF2TFBWNHRLNTNPOEh5YkJ6NnIwcDdpOTE4M2lLbXRfSDNoWlljWEVzNWNCWkN1ajE4a3hQSWhvZDJFbFlIUEZod2FPUHkxRkhsZTVQUUdXWWlsUlR6MUVKV1ljNC1fSmtTZ1JGQzdWOVNI?oc=5",
+        "domain": "modernghana.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "MD",
+        "state_name": "Maryland",
+        "locality": "Frederick",
         "published": "2026-11-22T13:17:24Z",
         "title": "UG must respect Rent Control’s authority – Frederick Opoku",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN09ZQXhFdWFCZVQ2eHBjQXZJT2piaVRsTDFnWkRJUFpBcXJ5X3o0amFGS3JxdW5oUjBRaEhvSDZVX21fam5MVEhkbnpzVGVkcnEtZVR2bVI0SjN1VzhsNk1NZVJMS0hVZnhManE5czNQYVpVV29hSC1tb0dWeWEtQUFhc2dkUXhP?oc=5",
@@ -1388,7 +1457,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       }
     ],
     "NM": [],
@@ -1555,6 +1625,186 @@
     "DC": []
   },
   "locality_feeds": {
+    "MD|Frederick": [
+      {
+        "state": "MD",
+        "state_name": "Maryland",
+        "locality": "Frederick",
+        "published": "2026-12-20T10:53:00Z",
+        "title": "Happy Birthday, Frederick Opoku: The Man Bringing Rent Control Back Into Ghana's National Conversation – But Will Government Give Him The Power And Resources To Make The Law Bite?",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMEtjY2ZzQXdiQmxBQjlqdTdPWjJIV1pWMVFyLTdMUVpWMzl4MmE3LS0zN1FCanV3aW9FYU9Cd0UyYVJBM0gyejNNRGRYamNvZ1A2NVl2YXE5WnZLRlRSWU10bFhRb3Bqc3VSQjh5UUFSNEwyZlBhS3E3ZVc2V2lJRkRYVmF6eVM2a0FlaWpHZ1BET2lXcEx3SHVn0gGYAUFVX3lxTFBrZ3RkQUxSZldFWGo2elZ5dE9NWV9haV9mSXNGS3VTRUcydC0wUnF2TFBWNHRLNTNPOEh5YkJ6NnIwcDdpOTE4M2lLbXRfSDNoWlljWEVzNWNCWkN1ajE4a3hQSWhvZDJFbFlIUEZod2FPUHkxRkhsZTVQUUdXWWlsUlR6MUVKV1ljNC1fSmtTZ1JGQzdWOVNI?oc=5",
+        "domain": "modernghana.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "MD",
+        "state_name": "Maryland",
+        "locality": "Frederick",
+        "published": "2026-11-22T13:17:24Z",
+        "title": "UG must respect Rent Control’s authority – Frederick Opoku",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN09ZQXhFdWFCZVQ2eHBjQXZJT2piaVRsTDFnWkRJUFpBcXJ5X3o0amFGS3JxdW5oUjBRaEhvSDZVX21fam5MVEhkbnpzVGVkcnEtZVR2bVI0SjN1VzhsNk1NZVJMS0hVZnhManE5czNQYVpVV29hSC1tb0dWeWEtQUFhc2dkUXhP?oc=5",
+        "domain": "mynewsgh.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
+      },
+      {
+        "state": "MD",
+        "state_name": "Maryland",
+        "locality": "Frederick",
+        "published": "2026-11-19T12:57:15Z",
+        "title": "Nana Aba Anamoah Names Rent Control Boss Frederick Opoku Her Man of the Year After UG Hostel Clash",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRmJCcnZIdXRKOHdWd1RBQld1NGxHNkN3Qm0zbjhjRXhNSXBEcmVrZ0FVLUVNcU5IaEgyaXZNc0k4bEJLZW0xTDZ3V1B1UHdfY21GWEtYdzJWd2R1SkRnTWVOQVZZc2VzdHFFZW14ODVPU1JoUEEyYlBiU1FKM19ES2VKdzgzQzNuWm9GWGJxU0VFOV9Uak45UXpOUjlfOWZJc0FvVndGX2ktSTlZSnI2a213Qk5RX0VBT0VZajR6aFcyc0lId3I5cVZfVEFnZjA?oc=5",
+        "domain": "yen.com.gh",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
+      }
+    ],
+    "CA|Santa Barbara": [
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Santa Barbara",
+        "published": "2026-12-20T06:20:51Z",
+        "title": "Santa Barbara City Council sets the stage for rent stabilization",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVFVsUFBwSWRtaFdHenhMM2E4R2lfUDhPNzllbUtfOXlUTXlSWURRb01JZ0JOSTdkMVFCZ2t0X2dNYXVCQnlpWkxHSENTNzNfOHpMTmRpbVg1X2ZkeEtqcV8yN1dlVF9KZlBJcHdCYW8tME13bFRXM1FTMnhBZ0N6QjE1WFBuTDhpeFhnb243YzV5MkxnZUowLXphbnpnYU5RSS02eg?oc=5",
+        "domain": "newspress.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Santa Barbara",
+        "published": "2026-12-16T15:28:11Z",
+        "title": "Santa Barbara City Council Moves Ahead With Rent Stabilization Plans Despite Referendum",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM0tKaHY1N2tsZUxJVkcxNVQzYTBJb3NHM0xUNE9ybDRNS1pMd3MwV2hZczBLYlR0SXB1UTcyNDFORzBhbElvZ3JqVV9vZnpTMmZEMEdoRGNSQlhia0ttbC03YTZsUEw1RU83dTFnaVpHMGN3R2IzR1lvbmZaSWp6R3JweUQ0NEZlYUp1R3JYWEJZV3hw?oc=5",
+        "domain": "edhat.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Santa Barbara",
+        "published": "2026-12-09T02:36:00Z",
+        "title": "Santa Barbara Council Interviews Nearly 30 Applicants for New Rent Stabilization Board",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONWJaTnA0U0ZLV2NKWjhGZW5ONDNlSGdzVzVxbk5YSGI4SERWNnA2WWtNQjFMdnhXMEk4MnBRTWtrNGIxb2NVSnkwazNTdEIwR3JWcW9NaWNueUVEaFRaS1F4SGdscHJyalpQRG9Remk2N0ZiTHVNRmlaMEhVSG1OZEhUSkx0OFpHNE5JYjJ1SHZJRVhTRnBrX3BHdVprMHhIUnJkdkh3UW5rOTZE?oc=5",
+        "domain": "wisevoter.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
+      },
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Santa Barbara",
+        "published": "2026-12-08T08:00:00Z",
+        "title": "Santa Barbara City Council meets the candidates for its new Rent Stabilization Board",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTzJKcUY0cnJxM3BWeEt0VExXb2MzaUoxTEZVcmE0eUV2ZnJPOG9ZVW4zeTExb0tTelVpcktldnFmcUtVM1RBZDR3bElwbTZpd1pVWkJ3WnkybF9JNDh0di10TDdTcnRrM1BBdnNmSFdjeEJhbF9BMElLQ0prRGRGNGx5TG1mY0VLQnE3MW9hMVM1a0M2aXQ1Uk56MC1kazFCcWN3ZjVYWW91YV96?oc=5",
+        "domain": "newspress.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Santa Barbara",
+        "published": "2026-12-07T01:10:27Z",
+        "title": "Q&A: Rent Stabilization with Santa Barbara City Councilmember Wendy Santamaria",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ1puNkRpb013QXZ6bHlEY1gxZ1dvLWlDRDlEVElUVkxVMG1hSnNtYkw3WnF5Q2Z5NnlKUFdPYjNCd0N3RzVUenRDWERJTE5ZVEtTckVnYTVGRGNkeXA2RzdKYVlvSmNvNDVENDVoSUpYX2xUVG1ONF9zbklVVGRrWTFCVUxFbmZYTkhmM0xWdktMMy0wNk54MFpkVlU4aXd6TDVCM3dpaC0tQlZOSHFV?oc=5",
+        "domain": "independent.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
+      },
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Santa Barbara",
+        "published": "2026-12-05T23:25:22Z",
+        "title": "Santa Barbara Rent Control Ordinance Moves Forward Despite Many Unknown Costs",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcTg4U0FDRnlSal9ST3R6YzhNMkdZLXBKUFBMVUMtdmM4Q2dzMWotV3hmdDEwUFR6TVpmdm9oMFAtcWVDNmN0dGtLbE9GRUJ4V2I4aTVfcDdGM1BKSEFiLXFUTkNSR3Y3bnNBaWtXZ1Y0V0NzbW8ySG1lVWZoUmxsbFUxWDk1THdxWlB2UVhGcnM4WkdpWGJMdkJBVnFyYi1uS29pT0p3THhZWFIzdjItRw?oc=5",
+        "domain": "independent.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Proposed / Process",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
+      },
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Santa Barbara",
+        "published": "2026-12-05T22:21:25Z",
+        "title": "Santa Barbara City Council Split, but Rent Stabilization Ordinance Moves Forward",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ3NpWWMwNlBEWVNuZi1CTjdXNEY1NTc3LVhkYk5tclFuQmVVUmFhSjhITWp4OGw1MzJ2b3hqcHYwXzVtRW5UNlRHOGFDdTdOaElrUzRnekF4dEtwVGNVWXFrb1ZJdzRLb0xkcHRZVE5qb1dpZzhNZE1FY202ZlNBY3luc3lTdHhQV3IyV0t2THgwRDBVMUdFeUlMZ0NkT010UF9maTFFRkFXQm1K?oc=5",
+        "domain": "independent.com",
+        "source_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Proposed / Process",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
+      }
+    ],
     "NJ|Jersey City": [
       {
         "state": "NJ",
@@ -1605,7 +1855,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       }
     ],
     "CA|Pasadena": [
@@ -1732,114 +1983,6 @@
         "property_scope": "Rental housing / multifamily mentioned",
         "source_tier": "C",
         "discovery_provider": "Google News RSS"
-      }
-    ],
-    "CA|Santa Barbara": [
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Santa Barbara",
-        "published": "2026-12-16T15:28:11Z",
-        "title": "Santa Barbara City Council Moves Ahead With Rent Stabilization Plans Despite Referendum",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM0tKaHY1N2tsZUxJVkcxNVQzYTBJb3NHM0xUNE9ybDRNS1pMd3MwV2hZczBLYlR0SXB1UTcyNDFORzBhbElvZ3JqVV9vZnpTMmZEMEdoRGNSQlhia0ttbC03YTZsUEw1RU83dTFnaVpHMGN3R2IzR1lvbmZaSWp6R3JweUQ0NEZlYUp1R3JYWEJZV3hw?oc=5",
-        "domain": "edhat.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Santa Barbara",
-        "published": "2026-12-09T02:36:00Z",
-        "title": "Santa Barbara Council Interviews Nearly 30 Applicants for New Rent Stabilization Board",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONWJaTnA0U0ZLV2NKWjhGZW5ONDNlSGdzVzVxbk5YSGI4SERWNnA2WWtNQjFMdnhXMEk4MnBRTWtrNGIxb2NVSnkwazNTdEIwR3JWcW9NaWNueUVEaFRaS1F4SGdscHJyalpQRG9Remk2N0ZiTHVNRmlaMEhVSG1OZEhUSkx0OFpHNE5JYjJ1SHZJRVhTRnBrX3BHdVprMHhIUnJkdkh3UW5rOTZE?oc=5",
-        "domain": "wisevoter.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Santa Barbara",
-        "published": "2026-12-08T08:00:00Z",
-        "title": "Santa Barbara City Council meets the candidates for its new Rent Stabilization Board",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTzJKcUY0cnJxM3BWeEt0VExXb2MzaUoxTEZVcmE0eUV2ZnJPOG9ZVW4zeTExb0tTelVpcktldnFmcUtVM1RBZDR3bElwbTZpd1pVWkJ3WnkybF9JNDh0di10TDdTcnRrM1BBdnNmSFdjeEJhbF9BMElLQ0prRGRGNGx5TG1mY0VLQnE3MW9hMVM1a0M2aXQ1Uk56MC1kazFCcWN3ZjVYWW91YV96?oc=5",
-        "domain": "newspress.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Santa Barbara",
-        "published": "2026-12-07T01:10:27Z",
-        "title": "Q&A: Rent Stabilization with Santa Barbara City Councilmember Wendy Santamaria",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ1puNkRpb013QXZ6bHlEY1gxZ1dvLWlDRDlEVElUVkxVMG1hSnNtYkw3WnF5Q2Z5NnlKUFdPYjNCd0N3RzVUenRDWERJTE5ZVEtTckVnYTVGRGNkeXA2RzdKYVlvSmNvNDVENDVoSUpYX2xUVG1ONF9zbklVVGRrWTFCVUxFbmZYTkhmM0xWdktMMy0wNk54MFpkVlU4aXd6TDVCM3dpaC0tQlZOSHFV?oc=5",
-        "domain": "independent.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Santa Barbara",
-        "published": "2026-12-05T23:25:22Z",
-        "title": "Santa Barbara Rent Control Ordinance Moves Forward Despite Many Unknown Costs",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcTg4U0FDRnlSal9ST3R6YzhNMkdZLXBKUFBMVUMtdmM4Q2dzMWotV3hmdDEwUFR6TVpmdm9oMFAtcWVDNmN0dGtLbE9GRUJ4V2I4aTVfcDdGM1BKSEFiLXFUTkNSR3Y3bnNBaWtXZ1Y0V0NzbW8ySG1lVWZoUmxsbFUxWDk1THdxWlB2UVhGcnM4WkdpWGJMdkJBVnFyYi1uS29pT0p3THhZWFIzdjItRw?oc=5",
-        "domain": "independent.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Proposed / Process",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Santa Barbara",
-        "published": "2026-12-05T22:21:25Z",
-        "title": "Santa Barbara City Council Split, but Rent Stabilization Ordinance Moves Forward",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ3NpWWMwNlBEWVNuZi1CTjdXNEY1NTc3LVhkYk5tclFuQmVVUmFhSjhITWp4OGw1MzJ2b3hqcHYwXzVtRW5UNlRHOGFDdTdOaElrUzRnekF4dEtwVGNVWXFrb1ZJdzRLb0xkcHRZVE5qb1dpZzhNZE1FY202ZlNBY3luc3lTdHhQV3IyV0t2THgwRDBVMUdFeUlMZ0NkT010UF9maTFFRkFXQm1K?oc=5",
-        "domain": "independent.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Proposed / Process",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
       }
     ],
     "MA|Boston": [
@@ -2019,7 +2162,7 @@
         "state": "CA",
         "state_name": "California",
         "locality": "Salinas",
-        "published": "2026-12-01T23:28:05Z",
+        "published": "2026-12-01T08:00:00Z",
         "title": "Here’s How Salinas Activists Stopped Big Real Estate’s Attempt to Repeal Rent Control",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNDJodlFMbF9EQllVdTlVaENtaFI1cWlVVUNmU0Y4VzFCTWVWdjZOOTlCdDRlRFByaWpSM29jOHpXdE94SHc2TFZlWmdrWTFEWTFRYUloYmptSWpZMzkwTEsyNXdxa3hJZndIeWtwZjhncWJWM0dIMGd2WWdsV3ROMmdEQzF6d25fdlMwVG1iUGtlVWkwQllNT2Y4NGFNdmIwaUI0bnRaVHpWaG9MUlpNU1JIb0V5TFlNLXgw?oc=5",
         "domain": "aidshealth.org",
@@ -2051,48 +2194,10 @@
         "source_tier": "C",
         "discovery_provider": "Google News RSS"
       }
-    ],
-    "MD|Frederick": [
-      {
-        "state": "MD",
-        "state_name": "Maryland",
-        "locality": "Frederick",
-        "published": "2026-11-22T13:17:24Z",
-        "title": "UG must respect Rent Control’s authority – Frederick Opoku",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN09ZQXhFdWFCZVQ2eHBjQXZJT2piaVRsTDFnWkRJUFpBcXJ5X3o0amFGS3JxdW5oUjBRaEhvSDZVX21fam5MVEhkbnpzVGVkcnEtZVR2bVI0SjN1VzhsNk1NZVJMS0hVZnhManE5czNQYVpVV29hSC1tb0dWeWEtQUFhc2dkUXhP?oc=5",
-        "domain": "mynewsgh.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
-      },
-      {
-        "state": "MD",
-        "state_name": "Maryland",
-        "locality": "Frederick",
-        "published": "2026-11-19T12:57:15Z",
-        "title": "Nana Aba Anamoah Names Rent Control Boss Frederick Opoku Her Man of the Year After UG Hostel Clash",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRmJCcnZIdXRKOHdWd1RBQld1NGxHNkN3Qm0zbjhjRXhNSXBEcmVrZ0FVLUVNcU5IaEgyaXZNc0k4bEJLZW0xTDZ3V1B1UHdfY21GWEtYdzJWd2R1SkRnTWVOQVZZc2VzdHFFZW14ODVPU1JoUEEyYlBiU1FKM19ES2VKdzgzQzNuWm9GWGJxU0VFOV9Uak45UXpOUjlfOWZJc0FvVndGX2ktSTlZSnI2a213Qk5RX0VBT0VZajR6aFcyc0lId3I5cVZfVEFnZjA?oc=5",
-        "domain": "yen.com.gh",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
-      }
     ]
   },
   "direction_counts": {
-    "Restrictive": 40,
+    "Restrictive": 42,
     "Easing": 2,
     "Neutral": 2
   },
@@ -2104,12 +2209,17 @@
       "google_news_rss": 4
     },
     "errors": 4,
-    "retained_articles": 44
+    "retained_articles": 46
   },
   "errors": [
     {
       "provider": "GDELT",
       "query": 4,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "provider": "GDELT",
+      "query": 3,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
@@ -2120,11 +2230,6 @@
     {
       "provider": "GDELT",
       "query": 1,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "provider": "GDELT",
-      "query": 3,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
