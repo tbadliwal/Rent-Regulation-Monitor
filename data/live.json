@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:46:59.478171Z",
+  "generated_at": "2026-12-21T05:55:17.840741Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
@@ -122,7 +122,8 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "NY",
@@ -130,8 +131,8 @@
       "locality": "",
       "published": "2026-12-16T15:01:50Z",
       "title": "2 New Reports Find That Rent Control Is Destroying New York's Housing Market",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ1o0MmpmcVdYNUxnSXJwbll6enoyTTZuM2tqcVJESXoxWFJieFQ5anUtUGF4R3VIaHFqaEhodW1NaDl1dXVqcUVuT0k0WUhFSzIzblZ1czVkUjZKNXM5V1FZNnpqeWNEaURzNUQyN1BXMUdVY3BBUVlIVi1zZkNTc1NNTG41bVRrTHFldVlsek9RV2dxWWFiaWo5QkNLQm9yd0U0bHRoOVZnUQ?oc=5",
-      "domain": "reason.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTE5sNGJ2Tkt2T2JCbFN0TkFwMFJKY0JDQnV6Znh5ZkNvQ0dEeTA1azVndjFxYzd0aXFTaEdfeExFUTY1M1U2YlNHZlVIeEZhOTIyQzl6Rk9nd1V6Zjd2X01mZ0p4YWRxeGxReXVJQm02MUNEeVZkSldQbjZQNmNBb182UUd2NHZfRmJkUnItajFEb2JoRm1zUl9wVQ?oc=5",
+      "domain": "finance.yahoo.com",
       "source_country": "United States",
       "type": "Rent Amount Control",
       "status": "Discovery",
@@ -173,7 +174,8 @@
       "direction_score": 0,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "FL",
@@ -863,7 +865,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "CA",
@@ -1450,8 +1453,8 @@
         "locality": "",
         "published": "2026-12-16T15:01:50Z",
         "title": "2 New Reports Find That Rent Control Is Destroying New York's Housing Market",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ1o0MmpmcVdYNUxnSXJwbll6enoyTTZuM2tqcVJESXoxWFJieFQ5anUtUGF4R3VIaHFqaEhodW1NaDl1dXVqcUVuT0k0WUhFSzIzblZ1czVkUjZKNXM5V1FZNnpqeWNEaURzNUQyN1BXMUdVY3BBUVlIVi1zZkNTc1NNTG41bVRrTHFldVlsek9RV2dxWWFiaWo5QkNLQm9yd0U0bHRoOVZnUQ?oc=5",
-        "domain": "reason.com",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTE5sNGJ2Tkt2T2JCbFN0TkFwMFJKY0JDQnV6Znh5ZkNvQ0dEeTA1azVndjFxYzd0aXFTaEdfeExFUTY1M1U2YlNHZlVIeEZhOTIyQzl6Rk9nd1V6Zjd2X01mZ0p4YWRxeGxReXVJQm02MUNEeVZkSldQbjZQNmNBb182UUd2NHZfRmJkUnItajFEb2JoRm1zUl9wVQ?oc=5",
+        "domain": "finance.yahoo.com",
         "source_country": "United States",
         "type": "Rent Amount Control",
         "status": "Discovery",
@@ -1476,7 +1479,8 @@
         "direction_score": 0,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "NY",
@@ -1657,7 +1661,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "CA",
@@ -1964,7 +1969,8 @@
         "direction_score": 0,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "NY",
@@ -2157,22 +2163,22 @@
   "errors": [
     {
       "provider": "GDELT",
-      "query": 3,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "provider": "GDELT",
-      "query": 1,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "provider": "GDELT",
       "query": 2,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "provider": "GDELT",
       "query": 4,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "provider": "GDELT",
+      "query": 3,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "provider": "GDELT",
+      "query": 1,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
