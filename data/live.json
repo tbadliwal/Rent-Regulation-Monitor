@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:49:47.798966Z",
+  "generated_at": "2026-12-22T14:22:37.567110Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
@@ -751,41 +751,6 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
-    },
-    {
-      "state": "US",
-      "state_name": "United States",
-      "locality": "",
-      "published": "2026-11-21T08:00:00Z",
-      "title": "Rent Control to deploy 2,000-member taskforce to enforce rent laws nationwide",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON1ItaU52Q2Q5SFgtZVJUS2VoY2FwUEc2ejBUY0N6alVDZFNXUmpsNnpWdjVQT3VlNVJ3RmVJNGxwNjF2UERvcHhPQmFCaUF4TVp3eGFudXdfTzMwMHFocEtrUm8waUZtMF9QX1ZhdXI4WEdMUmRETmtkYWhHVFJYYmdmWEFJankxZEZmb1ZzMDhMTXduaEZJaNIBlwFBVV95cUxNemZQOV81aEJjM3VPWW9vMGRmVkxvSFZXY0xYYlpYRi1jSTdoVDc1cTR6cVhvcnRBSGNSaldJWTRqLXNTTEFucUp0MklDTEo1eGRkRG1NWGRVbUFXYnBndmZIUXV2ZEo2cjFNLXM1UGtsSk13Y1ptaXAtbktCdHlMZkdEZDV1cDk5Ty0zcmxUaEtfUHZjRy1V?oc=5",
-      "domain": "modernghana.com",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Enforcement / Administration",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
-    },
-    {
-      "state": "US",
-      "state_name": "United States",
-      "locality": "",
-      "published": "2026-11-21T08:00:00Z",
-      "title": "Rent Control to deploy 2,000 task force officers nationwide in 2027",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTmtibnNwMlVmT0E1ejJVYlBLcV9yME9GQ1E2TU9fSGJWZkFlcEpkQmhwMVMxUDcwdFdGS3NGQVY0TmhLWVBmRUVyRnFMQWhEYzdQNlFOYjVUQ3FlcnltTVU3QWswdWdNUXpzQ3dYdi0yUE1icHE1QVY0bjJvMWk3c2g3X1hONnFqZ1k4RUZSZ3hVczVabE50Ujln?oc=5",
-      "domain": "adomonline.com",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Discovery",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
       "discovery_provider": "Google News RSS",
       "carried_forward": true
     }
@@ -1256,7 +1221,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       }
     ],
     "GA": [],
@@ -2172,7 +2138,7 @@
     ]
   },
   "direction_counts": {
-    "Restrictive": 41,
+    "Restrictive": 39,
     "Easing": 2,
     "Neutral": 2
   },
@@ -2184,7 +2150,7 @@
       "google_news_rss": 4
     },
     "errors": 4,
-    "retained_articles": 45
+    "retained_articles": 43
   },
   "errors": [
     {
@@ -2199,12 +2165,12 @@
     },
     {
       "provider": "GDELT",
-      "query": 3,
+      "query": 4,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "provider": "GDELT",
-      "query": 4,
+      "query": 3,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
