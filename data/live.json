@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:19:55.546854Z",
+  "generated_at": "2026-12-23T06:17:17.342187Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
@@ -19,13 +19,14 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "NY",
       "state_name": "New York",
       "locality": "",
-      "published": "2026-12-22T19:58:31Z",
+      "published": "2026-12-22T19:59:14Z",
       "title": "Opinion: A More Predictable Rent Stabilization System Can Help Preserve New York's Housing",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSXFFS2U4UF9KNU9Lbnd6UVgtLW0ybElwY0UxbUZJMjV4Z1RscEVRNmxmRkZJbTJTVExDeUw3aGJMTUVNQmt3WEp6c09JUmMybGZIWjdQdk5Cc09qME1mR3NUMjNPd2lSM1hSUjhRSVQ3Y1RUYklWa1MxcEE0U0xPa0FqTXNRZUZza0hTb1FoRi0xeHN4a1ZTV09obWFXUGw3endwek5nNUNhM1libnJPVzNR?oc=5",
       "domain": "citylimits.org",
@@ -53,7 +54,8 @@
       "direction_score": 1,
       "property_scope": "Registered rental units; ordinance-specific coverage",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "CA",
@@ -828,7 +830,8 @@
         "direction_score": 1,
         "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "CA",
@@ -1446,7 +1449,7 @@
         "state": "NY",
         "state_name": "New York",
         "locality": "",
-        "published": "2026-12-22T19:58:31Z",
+        "published": "2026-12-22T19:59:14Z",
         "title": "Opinion: A More Predictable Rent Stabilization System Can Help Preserve New York's Housing",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSXFFS2U4UF9KNU9Lbnd6UVgtLW0ybElwY0UxbUZJMjV4Z1RscEVRNmxmRkZJbTJTVExDeUw3aGJMTUVNQmt3WEp6c09JUmMybGZIWjdQdk5Cc09qME1mR3NUMjNPd2lSM1hSUjhRSVQ3Y1RUYklWa1MxcEE0U0xPa0FqTXNRZUZza0hTb1FoRi0xeHN4a1ZTV09obWFXUGw3endwek5nNUNhM1libnJPVzNR?oc=5",
         "domain": "citylimits.org",
@@ -1604,7 +1607,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       }
     ],
     "SD": [],
@@ -1654,7 +1658,8 @@
         "direction_score": 1,
         "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "CA",
@@ -2224,12 +2229,7 @@
   "errors": [
     {
       "provider": "GDELT",
-      "query": 4,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "provider": "GDELT",
-      "query": 2,
+      "query": 1,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
@@ -2239,7 +2239,12 @@
     },
     {
       "provider": "GDELT",
-      "query": 1,
+      "query": 2,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "provider": "GDELT",
+      "query": 4,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
