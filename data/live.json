@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:24:49.161434Z",
+  "generated_at": "2026-12-24T18:58:13.584642Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
@@ -26,7 +26,7 @@
       "state": "NY",
       "state_name": "New York",
       "locality": "",
-      "published": "2026-12-22T19:59:14Z",
+      "published": "2026-12-22T19:59:01Z",
       "title": "Opinion: A More Predictable Rent Stabilization System Can Help Preserve New York's Housing",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSXFFS2U4UF9KNU9Lbnd6UVgtLW0ybElwY0UxbUZJMjV4Z1RscEVRNmxmRkZJbTJTVExDeUw3aGJMTUVNQmt3WEp6c09JUmMybGZIWjdQdk5Cc09qME1mR3NUMjNPd2lSM1hSUjhRSVQ3Y1RUYklWa1MxcEE0U0xPa0FqTXNRZUZza0hTb1FoRi0xeHN4a1ZTV09obWFXUGw3endwek5nNUNhM1libnJPVzNR?oc=5",
       "domain": "citylimits.org",
@@ -683,7 +683,8 @@
       "direction_score": 1,
       "property_scope": "Rental housing / multifamily mentioned",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "ME",
@@ -699,60 +700,6 @@
       "direction": "Restrictive",
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
-    },
-    {
-      "state": "NY",
-      "state_name": "New York",
-      "locality": "",
-      "published": "2026-11-23T08:00:00Z",
-      "title": "Mamdani’s Rent Control Fairy Tale Is Bad News for New York — But He Keeps Telling It",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcW80UkVaU0Z0T0RsZ05WQjYtaXZ0aUNDTTY0YjZyb1hSNXRBZXZ2R1djODFteGc4dzBFZFBsVjI2alhzX2pQTjVBQnltN1dLS3YwRXoxLXBCc1ZBU1poaC1SVEhGNG5qX0hvdXZlVXg5djBTRFFoQmJodWpEMXh4SHVlZU9KeWpMRzJVbW94QXNTVDVHUnpUWDFlbE5FV1dhTVM1cQ?oc=5",
-      "domain": "cato.org",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Discovery",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
-    },
-    {
-      "state": "NJ",
-      "state_name": "New Jersey",
-      "locality": "Jersey City",
-      "published": "2026-11-23T08:00:00Z",
-      "title": "Jersey City rent control push stalls as LeFrak strikes affordability deal",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOUNQaEpUbnNSZUxHeVdiUnBvQ2d2d3YwZktucDloanpkQk5lRkZnWDM2a0lBSFdpY1VUM3dFTURLR1ZhVlZ2MXFQV2VYV0l6bFE3cUhPY3hkVmRUWFd1YUp4MzRMOEZQYlZFS05OYmZHRTIzTHV2bVV4MTFoaGpiU3dpQnNwY2pQdGFDVjM1SVE1TXNpTUhkaXd1VFFGNDVCbWZZc0ZZa0djZ0Via3FMazZoYw?oc=5",
-      "domain": "therealdeal.com",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Discovery",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
-    },
-    {
-      "state": "ME",
-      "state_name": "Maine",
-      "locality": "",
-      "published": "2026-11-23T08:00:00Z",
-      "title": "Most Lewiston mobile home residents wouldn’t be covered by the city’s proposed rent cap",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTHJSRE0wZDVHemkxTDhJdF9ldlFjNi1ieV9US3FQTjhqNWg5RWl3YkRmZTNlYnZ2c2lnLXRRRnlzLURkT0pPQ0lfYUx6OFljU0lrUmtWMGNPaGZVaHpsbXRyTnhMNjh6WUp1d1lEcE00TlZsSzhXb200QWoxUjdDTWwxWUVBZF9KT0ZDTy1QNWJKclNsb2R4Y3J6WjVBYVJEd2dlbzdKQkF0LWVaOEE?oc=5",
-      "domain": "bangordailynews.com",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Proposed / Process",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Mobile / manufactured housing",
       "source_tier": "C",
       "discovery_provider": "Google News RSS",
       "carried_forward": true
@@ -1273,24 +1220,6 @@
         "source_tier": "C",
         "discovery_provider": "Google News RSS",
         "carried_forward": true
-      },
-      {
-        "state": "ME",
-        "state_name": "Maine",
-        "locality": "",
-        "published": "2026-11-23T08:00:00Z",
-        "title": "Most Lewiston mobile home residents wouldn’t be covered by the city’s proposed rent cap",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTHJSRE0wZDVHemkxTDhJdF9ldlFjNi1ieV9US3FQTjhqNWg5RWl3YkRmZTNlYnZ2c2lnLXRRRnlzLURkT0pPQ0lfYUx6OFljU0lrUmtWMGNPaGZVaHpsbXRyTnhMNjh6WUp1d1lEcE00TlZsSzhXb200QWoxUjdDTWwxWUVBZF9KT0ZDTy1QNWJKclNsb2R4Y3J6WjVBYVJEd2dlbzdKQkF0LWVaOEE?oc=5",
-        "domain": "bangordailynews.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Proposed / Process",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Mobile / manufactured housing",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
       }
     ],
     "MD": [
@@ -1356,24 +1285,6 @@
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
         "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "NJ",
-        "state_name": "New Jersey",
-        "locality": "Jersey City",
-        "published": "2026-11-23T08:00:00Z",
-        "title": "Jersey City rent control push stalls as LeFrak strikes affordability deal",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOUNQaEpUbnNSZUxHeVdiUnBvQ2d2d3YwZktucDloanpkQk5lRkZnWDM2a0lBSFdpY1VUM3dFTURLR1ZhVlZ2MXFQV2VYV0l6bFE3cUhPY3hkVmRUWFd1YUp4MzRMOEZQYlZFS05OYmZHRTIzTHV2bVV4MTFoaGpiU3dpQnNwY2pQdGFDVjM1SVE1TXNpTUhkaXd1VFFGNDVCbWZZc0ZZa0djZ0Via3FMazZoYw?oc=5",
-        "domain": "therealdeal.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
       }
     ],
     "NM": [],
@@ -1382,7 +1293,7 @@
         "state": "NY",
         "state_name": "New York",
         "locality": "",
-        "published": "2026-12-22T19:59:14Z",
+        "published": "2026-12-22T19:59:01Z",
         "title": "Opinion: A More Predictable Rent Stabilization System Can Help Preserve New York's Housing",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSXFFS2U4UF9KNU9Lbnd6UVgtLW0ybElwY0UxbUZJMjV4Z1RscEVRNmxmRkZJbTJTVExDeUw3aGJMTUVNQmt3WEp6c09JUmMybGZIWjdQdk5Cc09qME1mR3NUMjNPd2lSM1hSUjhRSVQ3Y1RUYklWa1MxcEE0U0xPa0FqTXNRZUZza0hTb1FoRi0xeHN4a1ZTV09obWFXUGw3endwek5nNUNhM1libnJPVzNR?oc=5",
         "domain": "citylimits.org",
@@ -1496,23 +1407,6 @@
         "direction": "Restrictive",
         "direction_score": 1,
         "property_scope": "Rental housing / multifamily mentioned",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "NY",
-        "state_name": "New York",
-        "locality": "",
-        "published": "2026-11-23T08:00:00Z",
-        "title": "Mamdani’s Rent Control Fairy Tale Is Bad News for New York — But He Keeps Telling It",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcW80UkVaU0Z0T0RsZ05WQjYtaXZ0aUNDTTY0YjZyb1hSNXRBZXZ2R1djODFteGc4dzBFZFBsVjI2alhzX2pQTjVBQnltN1dLS3YwRXoxLXBCc1ZBU1poaC1SVEhGNG5qX0hvdXZlVXg5djBTRFFoQmJodWpEMXh4SHVlZU9KeWpMRzJVbW94QXNTVDVHUnpUWDFlbE5FV1dhTVM1cQ?oc=5",
-        "domain": "cato.org",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
         "discovery_provider": "Google News RSS",
         "carried_forward": true
@@ -1879,24 +1773,6 @@
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
         "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "NJ",
-        "state_name": "New Jersey",
-        "locality": "Jersey City",
-        "published": "2026-11-23T08:00:00Z",
-        "title": "Jersey City rent control push stalls as LeFrak strikes affordability deal",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOUNQaEpUbnNSZUxHeVdiUnBvQ2d2d3YwZktucDloanpkQk5lRkZnWDM2a0lBSFdpY1VUM3dFTURLR1ZhVlZ2MXFQV2VYV0l6bFE3cUhPY3hkVmRUWFd1YUp4MzRMOEZQYlZFS05OYmZHRTIzTHV2bVV4MTFoaGpiU3dpQnNwY2pQdGFDVjM1SVE1TXNpTUhkaXd1VFFGNDVCbWZZc0ZZa0djZ0Via3FMazZoYw?oc=5",
-        "domain": "therealdeal.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
       }
     ],
     "ME|Portland": [
@@ -2124,12 +2000,13 @@
         "direction_score": 1,
         "property_scope": "Rental housing / multifamily mentioned",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       }
     ]
   },
   "direction_counts": {
-    "Restrictive": 39,
+    "Restrictive": 36,
     "Easing": 2,
     "Neutral": 2
   },
@@ -2141,28 +2018,28 @@
       "google_news_rss": 4
     },
     "errors": 4,
-    "retained_articles": 43
+    "retained_articles": 40
   },
   "errors": [
     {
       "provider": "GDELT",
-      "query": 3,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "provider": "GDELT",
-      "query": 2,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "query": 1,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "provider": "GDELT",
       "query": 4,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "provider": "GDELT",
-      "query": 1,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "query": 3,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "provider": "GDELT",
+      "query": 2,
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ],
   "method": "Parallel GDELT DOC 2.0 plus U.S.-localized Google News RSS topical discovery; U.S.-jurisdiction filter; state/locality assignment after retrieval; 30-day window; prior snapshot preserved only if all upstream queries fail."
