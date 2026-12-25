@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:29:43.485024Z",
+  "generated_at": "2026-12-25T18:51:07.443015Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
@@ -216,7 +216,7 @@
       "state": "MA",
       "state_name": "Massachusetts",
       "locality": "Boston",
-      "published": "2026-12-16T11:05:08Z",
+      "published": "2026-12-16T08:00:00Z",
       "title": "Boston Mayor Wu plans to try again on rent control, contends most residents can't afford market rates",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLUhZaF9lczVYVTFhNDZxanNCMmhCd2IyVGszUjRNcGRjRFl2aUtUdndEYVBQMERvTURDdDFZa1pfc19nbDMtSDFqQlM5cXI3YUdETU9GekFTc3VuMjVnNzJ2TXl6ektSMmZyNjhOczMyVGJpNER6V25zZDYyNWFhUnVPNUdJM1Nxei1DcXNGRG00alBLVVFBZE9jRlN6cWtLeWhpR1FKanlZRVU5aDdXTjhUX2JOLWVFZEhpSnFRSGExOGdQYzIwRWdhUXE4YnFaZ1EwdWhqaw?oc=5",
       "domain": "bostonherald.com",
@@ -665,42 +665,6 @@
       "direction": "Restrictive",
       "direction_score": 1,
       "property_scope": "Registered rental units; ordinance-specific coverage",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
-    },
-    {
-      "state": "NY",
-      "state_name": "New York",
-      "locality": "New York City",
-      "published": "2026-11-24T08:00:00Z",
-      "title": "How Rent Control Leaves Vacant Tens of Thousands of New York City Apartments",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVUlDbTV5QjVBSXdJODRkd1pCbVFjU2p1dllTTkhkQUd3cnBWN294VkFVdVNHOU1MRElFLUxCZ2xUOGdRdm9rdXVNWklFT3lqbmRSbmtPTnZ1UnM3blMzbGU5LXBxbl84M0RDM2pyU0x4VW1kV1JSRzNuU0wtWHhidDlXUDJRVzRqSDgxRng1OE9jNGNNenlQMkhBRktQRThBbVg3SHFYMHVFQ2lO?oc=5",
-      "domain": "aei.org",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Discovery",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Rental housing / multifamily mentioned",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
-    },
-    {
-      "state": "ME",
-      "state_name": "Maine",
-      "locality": "",
-      "published": "2026-11-24T08:00:00Z",
-      "title": "Maine lot-rent cap proposal excludes widow, 82, who says a $50 hike could put essentials at risk",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVmtIc1FleURyNThUTVI0Wi1iWVl1TEE0NFR3bXpld0dmd3liM0hVWUFnZGRtQ284X2NSRXlfQXYtdG90cm8tWU1QYXlvWHZkVG45b2hzMjFheW5uZklhZjZWV0RtbjVQaG9VN2E2cEM2NzJBUWx4b3kxdFkyUkRsQXV3cG9aMTUx?oc=5",
-      "domain": "yahoo.com",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Proposed / Process",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
       "discovery_provider": "Google News RSS",
       "carried_forward": true
@@ -1204,24 +1168,6 @@
         "property_scope": "Rental housing / multifamily mentioned",
         "source_tier": "C",
         "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "ME",
-        "state_name": "Maine",
-        "locality": "",
-        "published": "2026-11-24T08:00:00Z",
-        "title": "Maine lot-rent cap proposal excludes widow, 82, who says a $50 hike could put essentials at risk",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVmtIc1FleURyNThUTVI0Wi1iWVl1TEE0NFR3bXpld0dmd3liM0hVWUFnZGRtQ284X2NSRXlfQXYtdG90cm8tWU1QYXlvWHZkVG45b2hzMjFheW5uZklhZjZWV0RtbjVQaG9VN2E2cEM2NzJBUWx4b3kxdFkyUkRsQXV3cG9aMTUx?oc=5",
-        "domain": "yahoo.com",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Proposed / Process",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Property scope must be verified in source",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
       }
     ],
     "MD": [
@@ -1248,7 +1194,7 @@
         "state": "MA",
         "state_name": "Massachusetts",
         "locality": "Boston",
-        "published": "2026-12-16T11:05:08Z",
+        "published": "2026-12-16T08:00:00Z",
         "title": "Boston Mayor Wu plans to try again on rent control, contends most residents can't afford market rates",
         "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLUhZaF9lczVYVTFhNDZxanNCMmhCd2IyVGszUjRNcGRjRFl2aUtUdndEYVBQMERvTURDdDFZa1pfc19nbDMtSDFqQlM5cXI3YUdETU9GekFTc3VuMjVnNzJ2TXl6ektSMmZyNjhOczMyVGJpNER6V25zZDYyNWFhUnVPNUdJM1Nxei1DcXNGRG00alBLVVFBZE9jRlN6cWtLeWhpR1FKanlZRVU5aDdXTjhUX2JOLWVFZEhpSnFRSGExOGdQYzIwRWdhUXE4YnFaZ1EwdWhqaw?oc=5",
         "domain": "bostonherald.com",
@@ -1392,24 +1338,6 @@
         "direction_score": 1,
         "property_scope": "Rental housing / multifamily mentioned",
         "source_tier": "A",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
-      },
-      {
-        "state": "NY",
-        "state_name": "New York",
-        "locality": "New York City",
-        "published": "2026-11-24T08:00:00Z",
-        "title": "How Rent Control Leaves Vacant Tens of Thousands of New York City Apartments",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVUlDbTV5QjVBSXdJODRkd1pCbVFjU2p1dllTTkhkQUd3cnBWN294VkFVdVNHOU1MRElFLUxCZ2xUOGdRdm9rdXVNWklFT3lqbmRSbmtPTnZ1UnM3blMzbGU5LXBxbl84M0RDM2pyU0x4VW1kV1JSRzNuU0wtWHhidDlXUDJRVzRqSDgxRng1OE9jNGNNenlQMkhBRktQRThBbVg3SHFYMHVFQ2lO?oc=5",
-        "domain": "aei.org",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Rental housing / multifamily mentioned",
-        "source_tier": "C",
         "discovery_provider": "Google News RSS",
         "carried_forward": true
       }
@@ -1802,7 +1730,7 @@
         "state": "MA",
         "state_name": "Massachusetts",
         "locality": "Boston",
-        "published": "2026-12-16T11:05:08Z",
+        "published": "2026-12-16T08:00:00Z",
         "title": "Boston Mayor Wu plans to try again on rent control, contends most residents can't afford market rates",
         "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLUhZaF9lczVYVTFhNDZxanNCMmhCd2IyVGszUjRNcGRjRFl2aUtUdndEYVBQMERvTURDdDFZa1pfc19nbDMtSDFqQlM5cXI3YUdETU9GekFTc3VuMjVnNzJ2TXl6ektSMmZyNjhOczMyVGJpNER6V25zZDYyNWFhUnVPNUdJM1Nxei1DcXNGRG00alBLVVFBZE9jRlN6cWtLeWhpR1FKanlZRVU5aDdXTjhUX2JOLWVFZEhpSnFRSGExOGdQYzIwRWdhUXE4YnFaZ1EwdWhqaw?oc=5",
         "domain": "bostonherald.com",
@@ -1986,30 +1914,10 @@
         "source_tier": "C",
         "discovery_provider": "Google News RSS"
       }
-    ],
-    "NY|New York City": [
-      {
-        "state": "NY",
-        "state_name": "New York",
-        "locality": "New York City",
-        "published": "2026-11-24T08:00:00Z",
-        "title": "How Rent Control Leaves Vacant Tens of Thousands of New York City Apartments",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVUlDbTV5QjVBSXdJODRkd1pCbVFjU2p1dllTTkhkQUd3cnBWN294VkFVdVNHOU1MRElFLUxCZ2xUOGdRdm9rdXVNWklFT3lqbmRSbmtPTnZ1UnM3blMzbGU5LXBxbl84M0RDM2pyU0x4VW1kV1JSRzNuU0wtWHhidDlXUDJRVzRqSDgxRng1OE9jNGNNenlQMkhBRktQRThBbVg3SHFYMHVFQ2lO?oc=5",
-        "domain": "aei.org",
-        "source_country": "United States",
-        "type": "Rent Amount Control",
-        "status": "Discovery",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Rental housing / multifamily mentioned",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
-      }
     ]
   },
   "direction_counts": {
-    "Restrictive": 36,
+    "Restrictive": 34,
     "Easing": 2,
     "Neutral": 2
   },
@@ -2021,12 +1929,12 @@
       "google_news_rss": 4
     },
     "errors": 4,
-    "retained_articles": 40
+    "retained_articles": 38
   },
   "errors": [
     {
       "provider": "GDELT",
-      "query": 4,
+      "query": 1,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
@@ -2036,12 +1944,12 @@
     },
     {
       "provider": "GDELT",
-      "query": 3,
+      "query": 4,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "provider": "GDELT",
-      "query": 1,
+      "query": 3,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
