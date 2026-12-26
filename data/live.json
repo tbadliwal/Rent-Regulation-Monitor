@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:15:59.165070Z",
+  "generated_at": "2026-12-26T13:28:21.572601Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
@@ -234,7 +234,7 @@
       "state": "MA",
       "state_name": "Massachusetts",
       "locality": "Boston",
-      "published": "2026-12-16T08:00:00Z",
+      "published": "2026-12-16T11:05:08Z",
       "title": "Boston Mayor Wu plans to try again on rent control, contends most residents can't afford market rates",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLUhZaF9lczVYVTFhNDZxanNCMmhCd2IyVGszUjRNcGRjRFl2aUtUdndEYVBQMERvTURDdDFZa1pfc19nbDMtSDFqQlM5cXI3YUdETU9GekFTc3VuMjVnNzJ2TXl6ektSMmZyNjhOczMyVGJpNER6V25zZDYyNWFhUnVPNUdJM1Nxei1DcXNGRG00alBLVVFBZE9jRlN6cWtLeWhpR1FKanlZRVU5aDdXTjhUX2JOLWVFZEhpSnFRSGExOGdQYzIwRWdhUXE4YnFaZ1EwdWhqaw?oc=5",
       "domain": "bostonherald.com",
@@ -650,24 +650,6 @@
       "property_scope": "Registered rental units; ordinance-specific coverage",
       "source_tier": "C",
       "discovery_provider": "Google News RSS"
-    },
-    {
-      "state": "CA",
-      "state_name": "California",
-      "locality": "Santa Monica",
-      "published": "2026-11-25T07:27:20Z",
-      "title": "Santa Monica Pushes Rent Registry Tenant Protections Back to 2028",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc19QSE9CdnZGckFfbWVKSW4wN3BiMmRpb3pjMjVOSEp2eERxY0hiQ0p6ckZxZEtyOExsdnJqTjRxZ3FrUEdiMk4zcjlXS3JwZjFlLVM3eGZvU296OUYyS1RCVzNZX1BGTlR4OHVfUE1sc1JsQUNyMmhpRzFUSjV3bWFEeGhHa1pYeF9SV1JtYWZLN0JGVXhQUjI4Zw?oc=5",
-      "domain": "hoodline.com",
-      "source_country": "United States",
-      "type": "Registry / Enforcement",
-      "status": "Enforcement / Administration",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Registered rental units; ordinance-specific coverage",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
     }
   ],
   "state_feeds": {
@@ -1065,24 +1047,6 @@
         "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
         "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Santa Monica",
-        "published": "2026-11-25T07:27:20Z",
-        "title": "Santa Monica Pushes Rent Registry Tenant Protections Back to 2028",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc19QSE9CdnZGckFfbWVKSW4wN3BiMmRpb3pjMjVOSEp2eERxY0hiQ0p6ckZxZEtyOExsdnJqTjRxZ3FrUEdiMk4zcjlXS3JwZjFlLVM3eGZvU296OUYyS1RCVzNZX1BGTlR4OHVfUE1sc1JsQUNyMmhpRzFUSjV3bWFEeGhHa1pYeF9SV1JtYWZLN0JGVXhQUjI4Zw?oc=5",
-        "domain": "hoodline.com",
-        "source_country": "United States",
-        "type": "Registry / Enforcement",
-        "status": "Enforcement / Administration",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Registered rental units; ordinance-specific coverage",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
       }
     ],
     "CO": [],
@@ -1177,7 +1141,7 @@
         "state": "MA",
         "state_name": "Massachusetts",
         "locality": "Boston",
-        "published": "2026-12-16T08:00:00Z",
+        "published": "2026-12-16T11:05:08Z",
         "title": "Boston Mayor Wu plans to try again on rent control, contends most residents can't afford market rates",
         "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLUhZaF9lczVYVTFhNDZxanNCMmhCd2IyVGszUjRNcGRjRFl2aUtUdndEYVBQMERvTURDdDFZa1pfc19nbDMtSDFqQlM5cXI3YUdETU9GekFTc3VuMjVnNzJ2TXl6ektSMmZyNjhOczMyVGJpNER6V25zZDYyNWFhUnVPNUdJM1Nxei1DcXNGRG00alBLVVFBZE9jRlN6cWtLeWhpR1FKanlZRVU5aDdXTjhUX2JOLWVFZEhpSnFRSGExOGdQYzIwRWdhUXE4YnFaZ1EwdWhqaw?oc=5",
         "domain": "bostonherald.com",
@@ -1714,7 +1678,7 @@
         "state": "MA",
         "state_name": "Massachusetts",
         "locality": "Boston",
-        "published": "2026-12-16T08:00:00Z",
+        "published": "2026-12-16T11:05:08Z",
         "title": "Boston Mayor Wu plans to try again on rent control, contends most residents can't afford market rates",
         "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLUhZaF9lczVYVTFhNDZxanNCMmhCd2IyVGszUjRNcGRjRFl2aUtUdndEYVBQMERvTURDdDFZa1pfc19nbDMtSDFqQlM5cXI3YUdETU9GekFTc3VuMjVnNzJ2TXl6ektSMmZyNjhOczMyVGJpNER6V25zZDYyNWFhUnVPNUdJM1Nxei1DcXNGRG00alBLVVFBZE9jRlN6cWtLeWhpR1FKanlZRVU5aDdXTjhUX2JOLWVFZEhpSnFRSGExOGdQYzIwRWdhUXE4YnFaZ1EwdWhqaw?oc=5",
         "domain": "bostonherald.com",
@@ -1822,24 +1786,6 @@
         "source_tier": "C",
         "discovery_provider": "Google News RSS",
         "carried_forward": true
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Santa Monica",
-        "published": "2026-11-25T07:27:20Z",
-        "title": "Santa Monica Pushes Rent Registry Tenant Protections Back to 2028",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc19QSE9CdnZGckFfbWVKSW4wN3BiMmRpb3pjMjVOSEp2eERxY0hiQ0p6ckZxZEtyOExsdnJqTjRxZ3FrUEdiMk4zcjlXS3JwZjFlLVM3eGZvU296OUYyS1RCVzNZX1BGTlR4OHVfUE1sc1JsQUNyMmhpRzFUSjV3bWFEeGhHa1pYeF9SV1JtYWZLN0JGVXhQUjI4Zw?oc=5",
-        "domain": "hoodline.com",
-        "source_country": "United States",
-        "type": "Registry / Enforcement",
-        "status": "Enforcement / Administration",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Registered rental units; ordinance-specific coverage",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
       }
     ],
     "CA|Berkeley": [
@@ -1883,7 +1829,7 @@
     ]
   },
   "direction_counts": {
-    "Restrictive": 34,
+    "Restrictive": 33,
     "Easing": 2,
     "Neutral": 2
   },
@@ -1895,7 +1841,7 @@
       "google_news_rss": 4
     },
     "errors": 4,
-    "retained_articles": 38
+    "retained_articles": 37
   },
   "errors": [
     {
