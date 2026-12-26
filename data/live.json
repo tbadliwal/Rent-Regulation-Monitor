@@ -1,9 +1,26 @@
 {
-  "generated_at": "2026-12-25T18:51:07.443015Z",
+  "generated_at": "2026-12-26T06:15:59.165070Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
   "articles": [
+    {
+      "state": "US",
+      "state_name": "United States",
+      "locality": "",
+      "published": "2026-12-26T05:48:47Z",
+      "title": "'Rent Control Task Force to begin nationwide inspections in 2027' - Ag. Rent Commissioner",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbVE3X0Q4b0cxa0NVYVl3VmNRZXd4a1ZsWjNndEZWQy1JY094TjE4V0FrVVRQaFFWNFJPd2piQzIyb3dPaUdHMEpneGVkRzR6azRUNVJUY1Fxam5nVllWZ2FTSzZPYnQ1X0lDSmVLX180MU8xWUpVWXo5QUxMV2hoZnA5dFhlaDMtUEQxQU4zdUQ4cjFBSC11SG1STFdzd0RUV2RjMnBVRGVvNVcwV0lMOVBZbFNlOTFoZUpqU3llOUhzSEExQ0FWUVVnemxWOExMRGxsOXY3SHA0cW8?oc=5",
+      "domain": "ghanaweb.com",
+      "source_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Enforcement / Administration",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
     {
       "state": "SC",
       "state_name": "South Carolina",
@@ -72,7 +89,8 @@
       "direction_score": 1,
       "property_scope": "Registered rental units; ordinance-specific coverage",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "MD",
@@ -127,23 +145,6 @@
       "carried_forward": true
     },
     {
-      "state": "NJ",
-      "state_name": "New Jersey",
-      "locality": "Jersey City",
-      "published": "2026-12-17T20:46:00Z",
-      "title": "A rush to rent control in Jersey City ends in a setback for DSA council members",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcFp3Y25ORFFoWjd3QjlLNW9sMzd3ZkpmNlZqTGt4aEpObDJJSEhJQm9nQUVycEF2dEFITExlTlZ5OGd0Q0xKd1FHaENfVE1kUUdHeWE0bmZDZEJqWXZWUVp6Q3QwNzVmdjI5VWN5UWlXaE9obzloNVE2bVk4Q1hVU212cnFwdzE5ZkZDWWZNTzl2LWpzd0xPWEtZdWVVTFVSd241YWI5TGprZw?oc=5",
-      "domain": "gothamist.com",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Discovery",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS"
-    },
-    {
       "state": "CA",
       "state_name": "California",
       "locality": "Pasadena",
@@ -157,6 +158,23 @@
       "direction": "Restrictive",
       "direction_score": 1,
       "property_scope": "Registered rental units; ordinance-specific coverage",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
+    {
+      "state": "NJ",
+      "state_name": "New Jersey",
+      "locality": "Jersey City",
+      "published": "2026-12-17T08:00:00Z",
+      "title": "A rush to rent control in Jersey City ends in a setback for DSA council members",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcFp3Y25ORFFoWjd3QjlLNW9sMzd3ZkpmNlZqTGt4aEpObDJJSEhJQm9nQUVycEF2dEFITExlTlZ5OGd0Q0xKd1FHaENfVE1kUUdHeWE0bmZDZEJqWXZWUVp6Q3QwNzVmdjI5VWN5UWlXaE9obzloNVE2bVk4Q1hVU212cnFwdzE5ZkZDWWZNTzl2LWpzd0xPWEtZdWVVTFVSd241YWI5TGprZw?oc=5",
+      "domain": "gothamist.com",
+      "source_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Discovery",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
       "discovery_provider": "Google News RSS"
     },
@@ -250,7 +268,7 @@
       "state": "FL",
       "state_name": "Florida",
       "locality": "",
-      "published": "2026-12-14T01:19:00Z",
+      "published": "2026-12-14T08:00:00Z",
       "title": "Proposed Florida amendment would override rent control ban",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQjBZSHNMUGFqak5nUUR0d0E3Ymg5U095NzhYZFNRa0didkNZZzRIY2NmbjBtcERhT29ZSVdxNEFUcURnTnFrRnJOQ2FPdWp2X0YtSjZXalNJblQ1YURydnRIX21iODFxTGYzZTllUnN2Vk9YZkdGRmxaaHV1alktaTBmMjZJMmFyVUNkV1JkdVE5Y3RtenJzeW54ODV6SUUzN0wybTFtMA?oc=5",
       "domain": "baynews9.com",
@@ -650,24 +668,6 @@
       "source_tier": "C",
       "discovery_provider": "Google News RSS",
       "carried_forward": true
-    },
-    {
-      "state": "CA",
-      "state_name": "California",
-      "locality": "Santa Monica",
-      "published": "2026-11-24T21:43:11Z",
-      "title": "Santa Monica Rent Registry Tenant Defense Delayed to 2028",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc19QSE9CdnZGckFfbWVKSW4wN3BiMmRpb3pjMjVOSEp2eERxY0hiQ0p6ckZxZEtyOExsdnJqTjRxZ3FrUEdiMk4zcjlXS3JwZjFlLVM3eGZvU296OUYyS1RCVzNZX1BGTlR4OHVfUE1sc1JsQUNyMmhpRzFUSjV3bWFEeGhHa1pYeF9SV1JtYWZLN0JGVXhQUjI4Zw?oc=5",
-      "domain": "hoodline.com",
-      "source_country": "United States",
-      "type": "Registry / Enforcement",
-      "status": "Enforcement / Administration",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Registered rental units; ordinance-specific coverage",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
     }
   ],
   "state_feeds": {
@@ -727,7 +727,8 @@
         "direction_score": 1,
         "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "CA",
@@ -1082,24 +1083,6 @@
         "source_tier": "C",
         "discovery_provider": "Google News RSS",
         "carried_forward": true
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Santa Monica",
-        "published": "2026-11-24T21:43:11Z",
-        "title": "Santa Monica Rent Registry Tenant Defense Delayed to 2028",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc19QSE9CdnZGckFfbWVKSW4wN3BiMmRpb3pjMjVOSEp2eERxY0hiQ0p6ckZxZEtyOExsdnJqTjRxZ3FrUEdiMk4zcjlXS3JwZjFlLVM3eGZvU296OUYyS1RCVzNZX1BGTlR4OHVfUE1sc1JsQUNyMmhpRzFUSjV3bWFEeGhHa1pYeF9SV1JtYWZLN0JGVXhQUjI4Zw?oc=5",
-        "domain": "hoodline.com",
-        "source_country": "United States",
-        "type": "Registry / Enforcement",
-        "status": "Enforcement / Administration",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Registered rental units; ordinance-specific coverage",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
       }
     ],
     "CO": [],
@@ -1110,7 +1093,7 @@
         "state": "FL",
         "state_name": "Florida",
         "locality": "",
-        "published": "2026-12-14T01:19:00Z",
+        "published": "2026-12-14T08:00:00Z",
         "title": "Proposed Florida amendment would override rent control ban",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQjBZSHNMUGFqak5nUUR0d0E3Ymg5U095NzhYZFNRa0didkNZZzRIY2NmbjBtcERhT29ZSVdxNEFUcURnTnFrRnJOQ2FPdWp2X0YtSjZXalNJblQ1YURydnRIX21iODFxTGYzZTllUnN2Vk9YZkdGRmxaaHV1alktaTBmMjZJMmFyVUNkV1JkdVE5Y3RtenJzeW54ODV6SUUzN0wybTFtMA?oc=5",
         "domain": "baynews9.com",
@@ -1221,7 +1204,7 @@
         "state": "NJ",
         "state_name": "New Jersey",
         "locality": "Jersey City",
-        "published": "2026-12-17T20:46:00Z",
+        "published": "2026-12-17T08:00:00Z",
         "title": "A rush to rent control in Jersey City ends in a setback for DSA council members",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcFp3Y25ORFFoWjd3QjlLNW9sMzd3ZkpmNlZqTGt4aEpObDJJSEhJQm9nQUVycEF2dEFITExlTlZ5OGd0Q0xKd1FHaENfVE1kUUdHeWE0bmZDZEJqWXZWUVp6Q3QwNzVmdjI5VWN5UWlXaE9obzloNVE2bVk4Q1hVU212cnFwdzE5ZkZDWWZNTzl2LWpzd0xPWEtZdWVVTFVSd241YWI5TGprZw?oc=5",
         "domain": "gothamist.com",
@@ -1434,7 +1417,8 @@
         "direction_score": 1,
         "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "CA",
@@ -1692,7 +1676,7 @@
         "state": "NJ",
         "state_name": "New Jersey",
         "locality": "Jersey City",
-        "published": "2026-12-17T20:46:00Z",
+        "published": "2026-12-17T08:00:00Z",
         "title": "A rush to rent control in Jersey City ends in a setback for DSA council members",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcFp3Y25ORFFoWjd3QjlLNW9sMzd3ZkpmNlZqTGt4aEpObDJJSEhJQm9nQUVycEF2dEFITExlTlZ5OGd0Q0xKd1FHaENfVE1kUUdHeWE0bmZDZEJqWXZWUVp6Q3QwNzVmdjI5VWN5UWlXaE9obzloNVE2bVk4Q1hVU212cnFwdzE5ZkZDWWZNTzl2LWpzd0xPWEtZdWVVTFVSd241YWI5TGprZw?oc=5",
         "domain": "gothamist.com",
@@ -1856,24 +1840,6 @@
         "source_tier": "C",
         "discovery_provider": "Google News RSS",
         "carried_forward": true
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Santa Monica",
-        "published": "2026-11-24T21:43:11Z",
-        "title": "Santa Monica Rent Registry Tenant Defense Delayed to 2028",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc19QSE9CdnZGckFfbWVKSW4wN3BiMmRpb3pjMjVOSEp2eERxY0hiQ0p6ckZxZEtyOExsdnJqTjRxZ3FrUEdiMk4zcjlXS3JwZjFlLVM3eGZvU296OUYyS1RCVzNZX1BGTlR4OHVfUE1sc1JsQUNyMmhpRzFUSjV3bWFEeGhHa1pYeF9SV1JtYWZLN0JGVXhQUjI4Zw?oc=5",
-        "domain": "hoodline.com",
-        "source_country": "United States",
-        "type": "Registry / Enforcement",
-        "status": "Enforcement / Administration",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Registered rental units; ordinance-specific coverage",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
       }
     ],
     "CA|Berkeley": [
@@ -1939,17 +1905,17 @@
     },
     {
       "provider": "GDELT",
-      "query": 2,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "provider": "GDELT",
       "query": 4,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "provider": "GDELT",
       "query": 3,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "provider": "GDELT",
+      "query": 2,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
