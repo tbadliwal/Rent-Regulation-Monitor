@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:39:49.667405Z",
+  "generated_at": "2026-12-27T22:29:08.255672Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
@@ -250,7 +250,7 @@
       "state": "NY",
       "state_name": "New York",
       "locality": "",
-      "published": "2026-12-16T15:01:50Z",
+      "published": "2026-12-16T08:00:00Z",
       "title": "2 New Reports Find That Rent Control Is Destroying New York's Housing Market",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTE5sNGJ2Tkt2T2JCbFN0TkFwMFJKY0JDQnV6Znh5ZkNvQ0dEeTA1azVndjFxYzd0aXFTaEdfeExFUTY1M1U2YlNHZlVIeEZhOTIyQzl6Rk9nd1V6Zjd2X01mZ0p4YWRxeGxReXVJQm02MUNEeVZkSldQbjZQNmNBb182UUd2NHZfRmJkUnItajFEb2JoRm1zUl9wVQ?oc=5",
       "domain": "finance.yahoo.com",
@@ -1289,7 +1289,7 @@
         "state": "NY",
         "state_name": "New York",
         "locality": "",
-        "published": "2026-12-16T15:01:50Z",
+        "published": "2026-12-16T08:00:00Z",
         "title": "2 New Reports Find That Rent Control Is Destroying New York's Housing Market",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTE5sNGJ2Tkt2T2JCbFN0TkFwMFJKY0JDQnV6Znh5ZkNvQ0dEeTA1azVndjFxYzd0aXFTaEdfeExFUTY1M1U2YlNHZlVIeEZhOTIyQzl6Rk9nd1V6Zjd2X01mZ0p4YWRxeGxReXVJQm02MUNEeVZkSldQbjZQNmNBb182UUd2NHZfRmJkUnItajFEb2JoRm1zUl9wVQ?oc=5",
         "domain": "finance.yahoo.com",
@@ -1938,12 +1938,12 @@
     },
     {
       "provider": "GDELT",
-      "query": 2,
+      "query": 4,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "provider": "GDELT",
-      "query": 4,
+      "query": 2,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
