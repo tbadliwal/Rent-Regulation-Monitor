@@ -1,9 +1,26 @@
 {
-  "generated_at": "2026-12-27T06:02:19.810400Z",
+  "generated_at": "2026-12-27T13:39:49.667405Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
   "articles": [
+    {
+      "state": "US",
+      "state_name": "United States",
+      "locality": "",
+      "published": "2026-12-27T09:10:01Z",
+      "title": "'Rent Control Task Force to begin nationwide inspections in 2027' - Ag. Rent Commissioner",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdlpQYmJ4bUxSQW5JeTZHZFVkdTFRbEJGUU5PYVJjZFNqUXNYMkJ4eHp2aHRHWlU1bWhkZ3pJRDN4amxSNDEwTXphczZhemZvTkQyVXQ0QkUxTkJYMFM1dndIaFdGS3NhTlcwQlpZYW41V1NzbDM4a2tsZ2p1UWRiSXR4dnc3bFlIVzE2TmJYX0ZxVHVNMjR6ZlJPcmNsd3BrMVRwNVpTUjNHRVVVLXJVZ0lrd0N2NXZCTERBSzAxUl9zTWs0UUQxTjJvenlRdDhCaXhGYWpYenJKY3BZMEJ3NkF0TEhIUi1z?oc=5",
+      "domain": "ghanaweb.com",
+      "source_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Enforcement / Administration",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
     {
       "state": "CA",
       "state_name": "California",
@@ -35,23 +52,6 @@
       "direction": "Restrictive",
       "direction_score": 1,
       "property_scope": "Rental housing / multifamily mentioned",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS"
-    },
-    {
-      "state": "US",
-      "state_name": "United States",
-      "locality": "",
-      "published": "2026-12-26T05:48:47Z",
-      "title": "'Rent Control Task Force to begin nationwide inspections in 2027' - Ag. Rent Commissioner",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbVE3X0Q4b0cxa0NVYVl3VmNRZXd4a1ZsWjNndEZWQy1JY094TjE4V0FrVVRQaFFWNFJPd2piQzIyb3dPaUdHMEpneGVkRzR6azRUNVJUY1Fxam5nVllWZ2FTSzZPYnQ1X0lDSmVLX180MU8xWUpVWXo5QUxMV2hoZnA5dFhlaDMtUEQxQU4zdUQ4cjFBSC11SG1STFdzd0RUV2RjMnBVRGVvNVcwV0lMOVBZbFNlOTFoZUpqU3llOUhzSEExQ0FWUVVnemxWOExMRGxsOXY3SHA0cW8?oc=5",
-      "domain": "ghanaweb.com",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Enforcement / Administration",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
       "discovery_provider": "Google News RSS"
     },
@@ -267,7 +267,7 @@
       "state": "MA",
       "state_name": "Massachusetts",
       "locality": "Boston",
-      "published": "2026-12-16T11:05:08Z",
+      "published": "2026-12-16T08:00:00Z",
       "title": "Boston Mayor Wu plans to try again on rent control, contends most residents can't afford market rates",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLUhZaF9lczVYVTFhNDZxanNCMmhCd2IyVGszUjRNcGRjRFl2aUtUdndEYVBQMERvTURDdDFZa1pfc19nbDMtSDFqQlM5cXI3YUdETU9GekFTc3VuMjVnNzJ2TXl6ektSMmZyNjhOczMyVGJpNER6V25zZDYyNWFhUnVPNUdJM1Nxei1DcXNGRG00alBLVVFBZE9jRlN6cWtLeWhpR1FKanlZRVU5aDdXTjhUX2JOLWVFZEhpSnFRSGExOGdQYzIwRWdhUXE4YnFaZ1EwdWhqaw?oc=5",
       "domain": "bostonherald.com",
@@ -1190,7 +1190,7 @@
         "state": "MA",
         "state_name": "Massachusetts",
         "locality": "Boston",
-        "published": "2026-12-16T11:05:08Z",
+        "published": "2026-12-16T08:00:00Z",
         "title": "Boston Mayor Wu plans to try again on rent control, contends most residents can't afford market rates",
         "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLUhZaF9lczVYVTFhNDZxanNCMmhCd2IyVGszUjRNcGRjRFl2aUtUdndEYVBQMERvTURDdDFZa1pfc19nbDMtSDFqQlM5cXI3YUdETU9GekFTc3VuMjVnNzJ2TXl6ektSMmZyNjhOczMyVGJpNER6V25zZDYyNWFhUnVPNUdJM1Nxei1DcXNGRG00alBLVVFBZE9jRlN6cWtLeWhpR1FKanlZRVU5aDdXTjhUX2JOLWVFZEhpSnFRSGExOGdQYzIwRWdhUXE4YnFaZ1EwdWhqaw?oc=5",
         "domain": "bostonherald.com",
@@ -1760,7 +1760,7 @@
         "state": "MA",
         "state_name": "Massachusetts",
         "locality": "Boston",
-        "published": "2026-12-16T11:05:08Z",
+        "published": "2026-12-16T08:00:00Z",
         "title": "Boston Mayor Wu plans to try again on rent control, contends most residents can't afford market rates",
         "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLUhZaF9lczVYVTFhNDZxanNCMmhCd2IyVGszUjRNcGRjRFl2aUtUdndEYVBQMERvTURDdDFZa1pfc19nbDMtSDFqQlM5cXI3YUdETU9GekFTc3VuMjVnNzJ2TXl6ektSMmZyNjhOczMyVGJpNER6V25zZDYyNWFhUnVPNUdJM1Nxei1DcXNGRG00alBLVVFBZE9jRlN6cWtLeWhpR1FKanlZRVU5aDdXTjhUX2JOLWVFZEhpSnFRSGExOGdQYzIwRWdhUXE4YnFaZ1EwdWhqaw?oc=5",
         "domain": "bostonherald.com",
@@ -1928,22 +1928,22 @@
   "errors": [
     {
       "provider": "GDELT",
-      "query": 1,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "provider": "GDELT",
-      "query": 4,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "provider": "GDELT",
       "query": 3,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "provider": "GDELT",
+      "query": 1,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "provider": "GDELT",
       "query": 2,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "provider": "GDELT",
+      "query": 4,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
