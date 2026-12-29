@@ -1,9 +1,26 @@
 {
-  "generated_at": "2026-12-29T07:25:47.537244Z",
+  "generated_at": "2026-12-29T20:10:59.289628Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
   "articles": [
+    {
+      "state": "NY",
+      "state_name": "New York",
+      "locality": "",
+      "published": "2026-12-29T19:40:47Z",
+      "title": "New York AG Sues Landlord Over Lease Nonrenewal Fees and Rent Deregulation: What Property Owners Should Do Now",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQN2hYUzFOeU1oczcwdzlPXzBROTNuMzluRG1Ic3RMV3BueGZNcDlLWVljdjNhZkY5Y1czQzFfaHJQUjFrYnlNWmVsVnF1WFk5SUNLdXI2bHpTMHBKX3BvVnhDS0UtU1BnbGVyc1FVQzg2eS0yU3pla0YxYTk0WVJTQXNQUk54MEFvZ29ySV9GQzVOU3NKQjNzMGI5QU5Jdm9vOVJoMjF0N0VuUHZZQ0JuZkNfdG44MzB6WTdJandkRG5YN0JRNi1sdlY3VmJMbXNLZHY2cHZxLW1aQUNGcm9Cc2VRZ2R0ejJpS1E?oc=5",
+      "domain": "regulatoryoversight.com",
+      "source_country": "United States",
+      "type": "Vacancy / Decontrol",
+      "status": "Discovery",
+      "direction": "Easing",
+      "direction_score": -1,
+      "property_scope": "Rental housing / multifamily mentioned",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
     {
       "state": "US",
       "state_name": "United States",
@@ -313,8 +330,7 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
+      "discovery_provider": "Google News RSS"
     },
     {
       "state": "CA",
@@ -1119,8 +1135,7 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
+        "discovery_provider": "Google News RSS"
       }
     ],
     "GA": [],
@@ -1237,6 +1252,23 @@
     ],
     "NM": [],
     "NY": [
+      {
+        "state": "NY",
+        "state_name": "New York",
+        "locality": "",
+        "published": "2026-12-29T19:40:47Z",
+        "title": "New York AG Sues Landlord Over Lease Nonrenewal Fees and Rent Deregulation: What Property Owners Should Do Now",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQN2hYUzFOeU1oczcwdzlPXzBROTNuMzluRG1Ic3RMV3BueGZNcDlLWVljdjNhZkY5Y1czQzFfaHJQUjFrYnlNWmVsVnF1WFk5SUNLdXI2bHpTMHBKX3BvVnhDS0UtU1BnbGVyc1FVQzg2eS0yU3pla0YxYTk0WVJTQXNQUk54MEFvZ29ySV9GQzVOU3NKQjNzMGI5QU5Jdm9vOVJoMjF0N0VuUHZZQ0JuZkNfdG44MzB6WTdJandkRG5YN0JRNi1sdlY3VmJMbXNLZHY2cHZxLW1aQUNGcm9Cc2VRZ2R0ejJpS1E?oc=5",
+        "domain": "regulatoryoversight.com",
+        "source_country": "United States",
+        "type": "Vacancy / Decontrol",
+        "status": "Discovery",
+        "direction": "Easing",
+        "direction_score": -1,
+        "property_scope": "Rental housing / multifamily mentioned",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      },
       {
         "state": "NY",
         "state_name": "New York",
@@ -1917,7 +1949,7 @@
   },
   "direction_counts": {
     "Restrictive": 35,
-    "Easing": 2,
+    "Easing": 3,
     "Neutral": 2
   },
   "health": {
@@ -1928,9 +1960,14 @@
       "google_news_rss": 4
     },
     "errors": 4,
-    "retained_articles": 39
+    "retained_articles": 40
   },
   "errors": [
+    {
+      "provider": "GDELT",
+      "query": 3,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
     {
       "provider": "GDELT",
       "query": 1,
@@ -1939,11 +1976,6 @@
     {
       "provider": "GDELT",
       "query": 4,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "provider": "GDELT",
-      "query": 3,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
