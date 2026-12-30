@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:10:59.289628Z",
+  "generated_at": "2026-12-30T06:51:54.586957Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
@@ -8,7 +8,7 @@
       "state": "NY",
       "state_name": "New York",
       "locality": "",
-      "published": "2026-12-29T19:40:47Z",
+      "published": "2026-12-29T22:48:20Z",
       "title": "New York AG Sues Landlord Over Lease Nonrenewal Fees and Rent Deregulation: What Property Owners Should Do Now",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQN2hYUzFOeU1oczcwdzlPXzBROTNuMzluRG1Ic3RMV3BueGZNcDlLWVljdjNhZkY5Y1czQzFfaHJQUjFrYnlNWmVsVnF1WFk5SUNLdXI2bHpTMHBKX3BvVnhDS0UtU1BnbGVyc1FVQzg2eS0yU3pla0YxYTk0WVJTQXNQUk54MEFvZ29ySV9GQzVOU3NKQjNzMGI5QU5Jdm9vOVJoMjF0N0VuUHZZQ0JuZkNfdG44MzB6WTdJandkRG5YN0JRNi1sdlY3VmJMbXNLZHY2cHZxLW1aQUNGcm9Cc2VRZ2R0ejJpS1E?oc=5",
       "domain": "regulatoryoversight.com",
@@ -140,7 +140,8 @@
       "direction_score": 1,
       "property_scope": "Registered rental units; ordinance-specific coverage",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "MD",
@@ -777,7 +778,8 @@
         "direction_score": 1,
         "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "CA",
@@ -1256,7 +1258,7 @@
         "state": "NY",
         "state_name": "New York",
         "locality": "",
-        "published": "2026-12-29T19:40:47Z",
+        "published": "2026-12-29T22:48:20Z",
         "title": "New York AG Sues Landlord Over Lease Nonrenewal Fees and Rent Deregulation: What Property Owners Should Do Now",
         "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQN2hYUzFOeU1oczcwdzlPXzBROTNuMzluRG1Ic3RMV3BueGZNcDlLWVljdjNhZkY5Y1czQzFfaHJQUjFrYnlNWmVsVnF1WFk5SUNLdXI2bHpTMHBKX3BvVnhDS0UtU1BnbGVyc1FVQzg2eS0yU3pla0YxYTk0WVJTQXNQUk54MEFvZ29ySV9GQzVOU3NKQjNzMGI5QU5Jdm9vOVJoMjF0N0VuUHZZQ0JuZkNfdG44MzB6WTdJandkRG5YN0JRNi1sdlY3VmJMbXNLZHY2cHZxLW1aQUNGcm9Cc2VRZ2R0ejJpS1E?oc=5",
         "domain": "regulatoryoversight.com",
@@ -1626,7 +1628,8 @@
         "direction_score": 1,
         "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "CA",
@@ -1970,17 +1973,17 @@
     },
     {
       "provider": "GDELT",
-      "query": 1,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "provider": "GDELT",
       "query": 4,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "provider": "GDELT",
       "query": 2,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "provider": "GDELT",
+      "query": 1,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
