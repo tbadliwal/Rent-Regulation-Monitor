@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:51:54.586957Z",
+  "generated_at": "2026-12-30T19:44:20.445914Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
@@ -140,8 +140,7 @@
       "direction_score": 1,
       "property_scope": "Registered rental units; ordinance-specific coverage",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
+      "discovery_provider": "Google News RSS"
     },
     {
       "state": "MD",
@@ -296,6 +295,23 @@
       "direction": "Restrictive",
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
+    {
+      "state": "ME",
+      "state_name": "Maine",
+      "locality": "Portland",
+      "published": "2026-12-16T08:00:00Z",
+      "title": "Portland landlords seek changes to rent control audits, calling letters ‘coercive and misleading’",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MNk9WWTZvV3V1QzJXa25WM3hSODJMeFpqcjNCNXFTX0dDN2lRZzBhVUJRSHJpYmZBQTk1LTN4S2NHZlhHUUlBSkdlLU9ZUmc?oc=5",
+      "domain": "pressherald.com",
+      "source_country": "United States",
+      "type": "Registry / Enforcement",
+      "status": "Enforcement / Administration",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Rental housing / multifamily mentioned",
       "source_tier": "C",
       "discovery_provider": "Google News RSS"
     },
@@ -701,7 +717,8 @@
       "direction_score": 1,
       "property_scope": "Registered rental units; ordinance-specific coverage",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     }
   ],
   "state_feeds": {
@@ -778,8 +795,7 @@
         "direction_score": 1,
         "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
+        "discovery_provider": "Google News RSS"
       },
       {
         "state": "CA",
@@ -1115,7 +1131,8 @@
         "direction_score": 1,
         "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       }
     ],
     "CO": [],
@@ -1185,6 +1202,23 @@
         "source_tier": "C",
         "discovery_provider": "Google News RSS",
         "carried_forward": true
+      },
+      {
+        "state": "ME",
+        "state_name": "Maine",
+        "locality": "Portland",
+        "published": "2026-12-16T08:00:00Z",
+        "title": "Portland landlords seek changes to rent control audits, calling letters ‘coercive and misleading’",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MNk9WWTZvV3V1QzJXa25WM3hSODJMeFpqcjNCNXFTX0dDN2lRZzBhVUJRSHJpYmZBQTk1LTN4S2NHZlhHUUlBSkdlLU9ZUmc?oc=5",
+        "domain": "pressherald.com",
+        "source_country": "United States",
+        "type": "Registry / Enforcement",
+        "status": "Enforcement / Administration",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Rental housing / multifamily mentioned",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
       }
     ],
     "MD": [
@@ -1628,8 +1662,7 @@
         "direction_score": 1,
         "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
+        "discovery_provider": "Google News RSS"
       },
       {
         "state": "CA",
@@ -1734,7 +1767,8 @@
         "direction_score": 1,
         "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       }
     ],
     "MD|Frederick": [
@@ -1793,6 +1827,23 @@
         "source_tier": "C",
         "discovery_provider": "Google News RSS",
         "carried_forward": true
+      },
+      {
+        "state": "ME",
+        "state_name": "Maine",
+        "locality": "Portland",
+        "published": "2026-12-16T08:00:00Z",
+        "title": "Portland landlords seek changes to rent control audits, calling letters ‘coercive and misleading’",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MNk9WWTZvV3V1QzJXa25WM3hSODJMeFpqcjNCNXFTX0dDN2lRZzBhVUJRSHJpYmZBQTk1LTN4S2NHZlhHUUlBSkdlLU9ZUmc?oc=5",
+        "domain": "pressherald.com",
+        "source_country": "United States",
+        "type": "Registry / Enforcement",
+        "status": "Enforcement / Administration",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Rental housing / multifamily mentioned",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
       }
     ],
     "MA|Boston": [
@@ -1951,7 +2002,7 @@
     ]
   },
   "direction_counts": {
-    "Restrictive": 35,
+    "Restrictive": 36,
     "Easing": 3,
     "Neutral": 2
   },
@@ -1963,17 +2014,12 @@
       "google_news_rss": 4
     },
     "errors": 4,
-    "retained_articles": 40
+    "retained_articles": 41
   },
   "errors": [
     {
       "provider": "GDELT",
       "query": 3,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "provider": "GDELT",
-      "query": 4,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
@@ -1984,6 +2030,11 @@
     {
       "provider": "GDELT",
       "query": 1,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "provider": "GDELT",
+      "query": 4,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
