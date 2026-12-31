@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T06:52:40.736150Z",
+  "generated_at": "2026-12-31T19:59:31.899139Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
@@ -73,6 +73,23 @@
       "discovery_provider": "Google News RSS"
     },
     {
+      "state": "NY",
+      "state_name": "New York",
+      "locality": "",
+      "published": "2026-12-23T08:00:00Z",
+      "title": "Opinion: A More Predictable Rent Stabilization System Can Help Preserve New York's Housing",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSXFFS2U4UF9KNU9Lbnd6UVgtLW0ybElwY0UxbUZJMjV4Z1RscEVRNmxmRkZJbTJTVExDeUw3aGJMTUVNQmt3WEp6c09JUmMybGZIWjdQdk5Cc09qME1mR3NUMjNPd2lSM1hSUjhRSVQ3Y1RUYklWa1MxcEE0U0xPa0FqTXNRZUZza0hTb1FoRi0xeHN4a1ZTV09obWFXUGw3endwek5nNUNhM1libnJPVzNR?oc=5",
+      "domain": "citylimits.org",
+      "source_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Discovery",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
+    {
       "state": "SC",
       "state_name": "South Carolina",
       "locality": "",
@@ -89,23 +106,6 @@
       "source_tier": "C",
       "discovery_provider": "Google News RSS",
       "carried_forward": true
-    },
-    {
-      "state": "NY",
-      "state_name": "New York",
-      "locality": "",
-      "published": "2026-12-22T19:59:01Z",
-      "title": "Opinion: A More Predictable Rent Stabilization System Can Help Preserve New York's Housing",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSXFFS2U4UF9KNU9Lbnd6UVgtLW0ybElwY0UxbUZJMjV4Z1RscEVRNmxmRkZJbTJTVExDeUw3aGJMTUVNQmt3WEp6c09JUmMybGZIWjdQdk5Cc09qME1mR3NUMjNPd2lSM1hSUjhRSVQ3Y1RUYklWa1MxcEE0U0xPa0FqTXNRZUZza0hTb1FoRi0xeHN4a1ZTV09obWFXUGw3endwek5nNUNhM1libnJPVzNR?oc=5",
-      "domain": "citylimits.org",
-      "source_country": "United States",
-      "type": "Rent Amount Control",
-      "status": "Discovery",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Property scope must be verified in source",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS"
     },
     {
       "state": "CA",
@@ -212,23 +212,6 @@
       "discovery_provider": "Google News RSS"
     },
     {
-      "state": "NY",
-      "state_name": "New York",
-      "locality": "",
-      "published": "2026-12-17T08:00:00Z",
-      "title": "NYC rent board finds landlord earnings rose as it considers Mamdani's rent freeze",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUVFrVkpoTFJIdWxteDlDMG9LV0VpM1VnVXFnR3RITDdvcFJTZE0wRHVsd0hzTTN4M200UV8zdHhNV2tmZkdET2t3Q2R3VzRqOFB3a2RzRHcwajZGZEQ1R1d4UWpMcDhhd1pHMUZGMmF2Z09lVm43LS1pSW9aS2ZPOVFIZDd3M3JpVTFkeXVNUWswckViUXYwb2tDNWwwUEkyYzVXQ19PbnNRbmc?oc=5",
-      "domain": "gothamist.com",
-      "source_country": "United States",
-      "type": "Tenant / Rental Policy",
-      "status": "Proposed / Process",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Rental housing / multifamily mentioned",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS"
-    },
-    {
       "state": "NJ",
       "state_name": "New Jersey",
       "locality": "Jersey City",
@@ -242,6 +225,23 @@
       "direction": "Restrictive",
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
+    {
+      "state": "NY",
+      "state_name": "New York",
+      "locality": "",
+      "published": "2026-12-17T08:00:00Z",
+      "title": "NYC rent board finds landlord earnings rose as it considers Mamdani's rent freeze",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUVFrVkpoTFJIdWxteDlDMG9LV0VpM1VnVXFnR3RITDdvcFJTZE0wRHVsd0hzTTN4M200UV8zdHhNV2tmZkdET2t3Q2R3VzRqOFB3a2RzRHcwajZGZEQ1R1d4UWpMcDhhd1pHMUZGMmF2Z09lVm43LS1pSW9aS2ZPOVFIZDd3M3JpVTFkeXVNUWswckViUXYwb2tDNWwwUEkyYzVXQ19PbnNRbmc?oc=5",
+      "domain": "gothamist.com",
+      "source_country": "United States",
+      "type": "Tenant / Rental Policy",
+      "status": "Proposed / Process",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Rental housing / multifamily mentioned",
       "source_tier": "C",
       "discovery_provider": "Google News RSS",
       "carried_forward": true
@@ -718,23 +718,6 @@
       "direction_score": -1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
-    },
-    {
-      "state": "CA",
-      "state_name": "California",
-      "locality": "Pasadena",
-      "published": "2026-11-30T08:00:00Z",
-      "title": "Deadline Intel: Pasadena Rental Registry Software Proposals and the County’s First Property Tax Installment Both Come Due Dec. 10",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRzRyRmRMaWFKcmc4eE1JZVlVU0p3RDJjWXkzWjQycXVGSV9idTdkeDlwNFc1c3hILTRWMGJlYUtwNjRtVnhNaU91c1JqYWJZQllOSl9pU0N6NjVmRnRpZkl2SXpDWUVQZVFsaTgxclVzUGczY1BncnVqVVB6bnVES0k1aFVlZmtPT25wMl9uRm0xNzlUTFZmc2dieWFjZ2QyRVJ6VEVEYnU1bjNBLUNCM2NZRWxRREZ3OHJjLURlN19lU3NzTzF6SDRiUHhBQWc2Z19uT0VtQmRsV0RPVl9RUUxNb2tjZXZKWlBFQ2RnQ0wzRzJRUzlr?oc=5",
-      "domain": "pasadenanow.com",
-      "source_country": "United States",
-      "type": "Registry / Enforcement",
-      "status": "Proposed / Process",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Registered rental units; ordinance-specific coverage",
-      "source_tier": "C",
       "discovery_provider": "Google News RSS",
       "carried_forward": true
     }
@@ -1132,23 +1115,6 @@
         "direction_score": -1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Pasadena",
-        "published": "2026-11-30T08:00:00Z",
-        "title": "Deadline Intel: Pasadena Rental Registry Software Proposals and the County’s First Property Tax Installment Both Come Due Dec. 10",
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRzRyRmRMaWFKcmc4eE1JZVlVU0p3RDJjWXkzWjQycXVGSV9idTdkeDlwNFc1c3hILTRWMGJlYUtwNjRtVnhNaU91c1JqYWJZQllOSl9pU0N6NjVmRnRpZkl2SXpDWUVQZVFsaTgxclVzUGczY1BncnVqVVB6bnVES0k1aFVlZmtPT25wMl9uRm0xNzlUTFZmc2dieWFjZ2QyRVJ6VEVEYnU1bjNBLUNCM2NZRWxRREZ3OHJjLURlN19lU3NzTzF6SDRiUHhBQWc2Z19uT0VtQmRsV0RPVl9RUUxNb2tjZXZKWlBFQ2RnQ0wzRzJRUzlr?oc=5",
-        "domain": "pasadenanow.com",
-        "source_country": "United States",
-        "type": "Registry / Enforcement",
-        "status": "Proposed / Process",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Registered rental units; ordinance-specific coverage",
-        "source_tier": "C",
         "discovery_provider": "Google News RSS",
         "carried_forward": true
       }
@@ -1301,8 +1267,7 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
+        "discovery_provider": "Google News RSS"
       }
     ],
     "NM": [],
@@ -1345,7 +1310,7 @@
         "state": "NY",
         "state_name": "New York",
         "locality": "",
-        "published": "2026-12-22T19:59:01Z",
+        "published": "2026-12-23T08:00:00Z",
         "title": "Opinion: A More Predictable Rent Stabilization System Can Help Preserve New York's Housing",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSXFFS2U4UF9KNU9Lbnd6UVgtLW0ybElwY0UxbUZJMjV4Z1RscEVRNmxmRkZJbTJTVExDeUw3aGJMTUVNQmt3WEp6c09JUmMybGZIWjdQdk5Cc09qME1mR3NUMjNPd2lSM1hSUjhRSVQ3Y1RUYklWa1MxcEE0U0xPa0FqTXNRZUZza0hTb1FoRi0xeHN4a1ZTV09obWFXUGw3endwek5nNUNhM1libnJPVzNR?oc=5",
         "domain": "citylimits.org",
@@ -1391,7 +1356,8 @@
         "direction_score": 1,
         "property_scope": "Rental housing / multifamily mentioned",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "NY",
@@ -1787,24 +1753,6 @@
         "source_tier": "C",
         "discovery_provider": "Google News RSS",
         "carried_forward": true
-      },
-      {
-        "state": "CA",
-        "state_name": "California",
-        "locality": "Pasadena",
-        "published": "2026-11-30T08:00:00Z",
-        "title": "Deadline Intel: Pasadena Rental Registry Software Proposals and the County’s First Property Tax Installment Both Come Due Dec. 10",
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRzRyRmRMaWFKcmc4eE1JZVlVU0p3RDJjWXkzWjQycXVGSV9idTdkeDlwNFc1c3hILTRWMGJlYUtwNjRtVnhNaU91c1JqYWJZQllOSl9pU0N6NjVmRnRpZkl2SXpDWUVQZVFsaTgxclVzUGczY1BncnVqVVB6bnVES0k1aFVlZmtPT25wMl9uRm0xNzlUTFZmc2dieWFjZ2QyRVJ6VEVEYnU1bjNBLUNCM2NZRWxRREZ3OHJjLURlN19lU3NzTzF6SDRiUHhBQWc2Z19uT0VtQmRsV0RPVl9RUUxNb2tjZXZKWlBFQ2RnQ0wzRzJRUzlr?oc=5",
-        "domain": "pasadenanow.com",
-        "source_country": "United States",
-        "type": "Registry / Enforcement",
-        "status": "Proposed / Process",
-        "direction": "Restrictive",
-        "direction_score": 1,
-        "property_scope": "Registered rental units; ordinance-specific coverage",
-        "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
       }
     ],
     "MD|Frederick": [
@@ -1842,8 +1790,7 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
+        "discovery_provider": "Google News RSS"
       }
     ],
     "ME|Portland": [
@@ -2034,12 +1981,13 @@
         "direction_score": -1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       }
     ]
   },
   "direction_counts": {
-    "Restrictive": 37,
+    "Restrictive": 36,
     "Easing": 3,
     "Neutral": 2
   },
@@ -2051,17 +1999,12 @@
       "google_news_rss": 4
     },
     "errors": 4,
-    "retained_articles": 42
+    "retained_articles": 41
   },
   "errors": [
     {
       "provider": "GDELT",
-      "query": 3,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "provider": "GDELT",
-      "query": 4,
+      "query": 2,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
@@ -2071,7 +2014,12 @@
     },
     {
       "provider": "GDELT",
-      "query": 2,
+      "query": 3,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "provider": "GDELT",
+      "query": 4,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
