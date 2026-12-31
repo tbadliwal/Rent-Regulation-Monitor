@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:46:44.803129Z",
+  "generated_at": "2026-12-31T21:01:09.462803Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
@@ -19,7 +19,8 @@
       "direction_score": -1,
       "property_scope": "Rental housing / multifamily mentioned",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "US",
@@ -212,23 +213,6 @@
       "discovery_provider": "Google News RSS"
     },
     {
-      "state": "NY",
-      "state_name": "New York",
-      "locality": "",
-      "published": "2026-12-17T08:00:00Z",
-      "title": "NYC rent board finds landlord earnings rose as it considers Mamdani's rent freeze",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUVFrVkpoTFJIdWxteDlDMG9LV0VpM1VnVXFnR3RITDdvcFJTZE0wRHVsd0hzTTN4M200UV8zdHhNV2tmZkdET2t3Q2R3VzRqOFB3a2RzRHcwajZGZEQ1R1d4UWpMcDhhd1pHMUZGMmF2Z09lVm43LS1pSW9aS2ZPOVFIZDd3M3JpVTFkeXVNUWswckViUXYwb2tDNWwwUEkyYzVXQ19PbnNRbmc?oc=5",
-      "domain": "gothamist.com",
-      "source_country": "United States",
-      "type": "Tenant / Rental Policy",
-      "status": "Proposed / Process",
-      "direction": "Restrictive",
-      "direction_score": 1,
-      "property_scope": "Rental housing / multifamily mentioned",
-      "source_tier": "C",
-      "discovery_provider": "Google News RSS"
-    },
-    {
       "state": "NJ",
       "state_name": "New Jersey",
       "locality": "Jersey City",
@@ -242,6 +226,23 @@
       "direction": "Restrictive",
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
+    {
+      "state": "NY",
+      "state_name": "New York",
+      "locality": "",
+      "published": "2026-12-17T08:00:00Z",
+      "title": "NYC rent board finds landlord earnings rose as it considers Mamdani's rent freeze",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUVFrVkpoTFJIdWxteDlDMG9LV0VpM1VnVXFnR3RITDdvcFJTZE0wRHVsd0hzTTN4M200UV8zdHhNV2tmZkdET2t3Q2R3VzRqOFB3a2RzRHcwajZGZEQ1R1d4UWpMcDhhd1pHMUZGMmF2Z09lVm43LS1pSW9aS2ZPOVFIZDd3M3JpVTFkeXVNUWswckViUXYwb2tDNWwwUEkyYzVXQ19PbnNRbmc?oc=5",
+      "domain": "gothamist.com",
+      "source_country": "United States",
+      "type": "Tenant / Rental Policy",
+      "status": "Proposed / Process",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Rental housing / multifamily mentioned",
       "source_tier": "C",
       "discovery_provider": "Google News RSS"
     },
@@ -282,13 +283,13 @@
       "carried_forward": true
     },
     {
-      "state": "MA",
-      "state_name": "Massachusetts",
-      "locality": "Boston",
+      "state": "NY",
+      "state_name": "New York",
+      "locality": "",
       "published": "2026-12-16T08:00:00Z",
-      "title": "Boston Mayor Wu plans to try again on rent control, contends most residents can't afford market rates",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLUhZaF9lczVYVTFhNDZxanNCMmhCd2IyVGszUjRNcGRjRFl2aUtUdndEYVBQMERvTURDdDFZa1pfc19nbDMtSDFqQlM5cXI3YUdETU9GekFTc3VuMjVnNzJ2TXl6ektSMmZyNjhOczMyVGJpNER6V25zZDYyNWFhUnVPNUdJM1Nxei1DcXNGRG00alBLVVFBZE9jRlN6cWtLeWhpR1FKanlZRVU5aDdXTjhUX2JOLWVFZEhpSnFRSGExOGdQYzIwRWdhUXE4YnFaZ1EwdWhqaw?oc=5",
-      "domain": "bostonherald.com",
+      "title": "2 New Reports Find That Rent Control Is Destroying New York's Housing Market",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTE5sNGJ2Tkt2T2JCbFN0TkFwMFJKY0JDQnV6Znh5ZkNvQ0dEeTA1azVndjFxYzd0aXFTaEdfeExFUTY1M1U2YlNHZlVIeEZhOTIyQzl6Rk9nd1V6Zjd2X01mZ0p4YWRxeGxReXVJQm02MUNEeVZkSldQbjZQNmNBb182UUd2NHZfRmJkUnItajFEb2JoRm1zUl9wVQ?oc=5",
+      "domain": "finance.yahoo.com",
       "source_country": "United States",
       "type": "Rent Amount Control",
       "status": "Discovery",
@@ -299,13 +300,13 @@
       "discovery_provider": "Google News RSS"
     },
     {
-      "state": "NY",
-      "state_name": "New York",
-      "locality": "",
+      "state": "MA",
+      "state_name": "Massachusetts",
+      "locality": "Boston",
       "published": "2026-12-16T08:00:00Z",
-      "title": "2 New Reports Find That Rent Control Is Destroying New York's Housing Market",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTE5sNGJ2Tkt2T2JCbFN0TkFwMFJKY0JDQnV6Znh5ZkNvQ0dEeTA1azVndjFxYzd0aXFTaEdfeExFUTY1M1U2YlNHZlVIeEZhOTIyQzl6Rk9nd1V6Zjd2X01mZ0p4YWRxeGxReXVJQm02MUNEeVZkSldQbjZQNmNBb182UUd2NHZfRmJkUnItajFEb2JoRm1zUl9wVQ?oc=5",
-      "domain": "finance.yahoo.com",
+      "title": "Boston Mayor Wu plans to try again on rent control, contends most residents can't afford market rates",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLUhZaF9lczVYVTFhNDZxanNCMmhCd2IyVGszUjRNcGRjRFl2aUtUdndEYVBQMERvTURDdDFZa1pfc19nbDMtSDFqQlM5cXI3YUdETU9GekFTc3VuMjVnNzJ2TXl6ektSMmZyNjhOczMyVGJpNER6V25zZDYyNWFhUnVPNUdJM1Nxei1DcXNGRG00alBLVVFBZE9jRlN6cWtLeWhpR1FKanlZRVU5aDdXTjhUX2JOLWVFZEhpSnFRSGExOGdQYzIwRWdhUXE4YnFaZ1EwdWhqaw?oc=5",
+      "domain": "bostonherald.com",
       "source_country": "United States",
       "type": "Rent Amount Control",
       "status": "Discovery",
@@ -1286,7 +1287,8 @@
         "direction_score": -1,
         "property_scope": "Rental housing / multifamily mentioned",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "NY",
@@ -1991,20 +1993,15 @@
   },
   "health": {
     "queries": 8,
-    "successful_queries": 4,
+    "successful_queries": 3,
     "provider_success": {
       "gdelt": 0,
-      "google_news_rss": 4
+      "google_news_rss": 3
     },
-    "errors": 4,
+    "errors": 5,
     "retained_articles": 41
   },
   "errors": [
-    {
-      "provider": "GDELT",
-      "query": 4,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
     {
       "provider": "GDELT",
       "query": 1,
@@ -2019,6 +2016,16 @@
       "provider": "GDELT",
       "query": 3,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "provider": "GDELT",
+      "query": 4,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "provider": "Google News RSS",
+      "query": 4,
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ],
   "method": "Parallel GDELT DOC 2.0 plus U.S.-localized Google News RSS topical discovery; U.S.-jurisdiction filter; state/locality assignment after retrieval; 30-day window; prior snapshot preserved only if all upstream queries fail."
