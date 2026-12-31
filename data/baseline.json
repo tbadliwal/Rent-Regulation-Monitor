@@ -1201,7 +1201,7 @@
       "name": "Oregon",
       "risk": "High",
       "statewide_cap": "Yes",
-      "cap_standard": "2026: 9.5% for most covered tenancies; separate 6% rule for certain larger manufactured dwelling/marina facilities.",
+      "cap_standard": "2026: 9.5%; 2027: 10% for covered ORS 90.323 tenancies and covered manufactured-dwelling/marina facilities with 30 or fewer spaces. Separate 6% cap for covered facilities with more than 30 spaces.",
       "posture": "Local rent amount controls barred / preempted by state law",
       "qualifier": "Cities/counties are preempted, while a separate statewide rent cap applies.",
       "summary": "Oregon has an active jurisdiction-wide rent-increase framework. Local rent amount controls barred / preempted by state law. Local and tenancy-specific rules still require separate review.",
@@ -1224,9 +1224,9 @@
         "A green state can still generate local landlord-tenant developments; the live feed is intentionally independent of the baseline color.",
         "Preemption changes, ballot measures, good-cause rules, rent registries and enforcement actions can matter even without a rent cap."
       ],
-      "formula": "2026 lesser of 10% or 7% + CPI = 9.5% for most covered tenancies",
+      "formula": "For ORS 90.324(1)(b) tenancies: lesser of 10% or 7% + CPI; 2026 = 9.5%, 2027 = 10%.",
       "vacancy": "Statewide law governs annual increases; local governments cannot add rent amount controls.",
-      "new_construction": "Coverage/exemption analysis depends on statutory property age/type rules.",
+      "new_construction": "ORS 90.323(5)(a): dwelling units whose first certificate of occupancy was issued less than 15 years before the rent-increase notice are exempt from the percentage cap; other tenancy requirements still apply.",
       "primary_sources": [
         [
           "Oregon DAS — Rent Stabilization",
@@ -1235,6 +1235,14 @@
         [
           "ORS 91.225 — local preemption",
           "https://www.oregonlegislature.gov/bills_laws/ors/ors091.html"
+        ],
+        [
+          "Oregon DAS — 2027 annual maximum rent increases",
+          "https://apps.oregon.gov/oregon-newsroom/OR/DAS/Posts/Post/das-publishes-annual-maximum-rent-increase-2027"
+        ],
+        [
+          "ORS 90.323 / 90.324 — cap and exemptions",
+          "https://www.oregonlegislature.gov/bills_laws/ORS/ors090.html"
         ]
       ]
     },
