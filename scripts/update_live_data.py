@@ -181,7 +181,7 @@ def parse_google_news_rss(xml_text: str):
             "title": title,
             "url": link,
             "domain": domain,
-            "sourcecountry": "United States",
+            "sourcecountry": "",  # RSS locale is not publisher origin
             "seendate": seen,
         })
     return out
@@ -294,6 +294,9 @@ def build_location_indexes(base):
 
 def detect_jurisdiction(title: str, domain: str, base, locality_to_states):
     t=" "+re.sub(r"\s+"," ",(title or "").lower())+" "
+    # Berkeley Heights, NJ, is not Berkeley, CA.
+    if re.search(r"\bberkeley heights\b", t):
+        return "NJ", "Berkeley Heights"
     # Strongest: a curated locality name.
     locality_hits=[]
     for loc, states in locality_to_states.items():
@@ -372,14 +375,49 @@ def guess_locality(title: str, existing: str):
             return name
     return ""
 
+# Explicit U.S. evidence is stronger than generic nationwide headlines.
+US_SCOPE = re.compile(r"\b(?:united states|u\.s\.?|(?-i:US)|american|congress|department of housing and urban development|hud|fannie mae|freddie mac|white house)\b", re.I)
+US_NATIONAL_PUBLISHERS = {"apnews.com", "nytimes.com", "npr.org", "politico.com", "propublica.org", "governing.com", "washingtonpost.com"}
+FOREIGN_CONTEXT = re.compile(r"\b(?:ghana|accra|ghanaian|rent commissioner|frederick opoku)\b", re.I)
+FOREIGN_CONTEXT_DOMAINS = {"ghanaweb.com", "modernghana.com"}
+
+def explicit_state(title):
+    t = title.lower()
+    for abbr, name in STATE_NAMES.items():
+        aliases = ("washington state", "wash. state") if abbr=="WA" else (name.lower(),) + STATE_ALIASES.get(abbr, ())
+        if any(re.search(r"(?<![a-z])" + re.escape(alias) + r"(?![a-z])", t) for alias in aliases):
+            return True
+        if re.search(r"(?:,|\(|\[|—|-|/)\s*" + re.escape(abbr) + r"(?:\b|\)|\])", title):
+            return True
+    return False
+
+def eligible_us_jurisdiction(title, domain, state, locality, source_country):
+    explicit = explicit_state(title) or bool(US_SCOPE.search(title))
+    foreign = domain in FOREIGN_CONTEXT_DOMAINS or bool(FOREIGN_CONTEXT.search(title))
+    if foreign and not explicit:
+        return False
+    if state == "US":
+        if explicit:
+            return True
+        return domain in US_NATIONAL_PUBLISHERS or domain.endswith(".gov")
+    if explicit:
+        return True
+    if DOMAIN_HINTS.get(domain) == state:
+        return True
+    if locality and re.search(r"\b(?:city|county|borough|town|township|council|mayor|ordinance|voters|landlords|tenants|rent control|rent stabilization|rental registry)\b", title, re.I):
+        if re.search(r"\b" + re.escape(locality) + r"\s+(?:city|county|borough|town|township|council|mayor|ordinance|voters|landlords|tenants|rent)", title, re.I):
+            return True
+        if source_country.lower() in ("united states","us","usa","united states of america") and not foreign:
+            return True
+    return False
+
 def normalize_article(a: dict, base, locality_to_states):
     title=(a.get("title") or "").strip()
     domain=(a.get("domain") or "").strip().lower()
     source_country=(a.get("sourcecountry") or "").strip()
     if not relevant(title): return None
-    if source_country and source_country.lower() not in ("united states","us","usa","united states of america"): return None
     state,locality=detect_jurisdiction(title,domain,base,locality_to_states)
-    if not state: return None
+    if not state or not eligible_us_jurisdiction(title,domain,state,locality,source_country): return None
     locality=guess_locality(title,locality)
     typ,status=classify_type_status(title)
     direction,score=policy_direction(title)
@@ -392,7 +430,8 @@ def normalize_article(a: dict, base, locality_to_states):
         "title": title,
         "url": a.get("url") or "",
         "domain": domain,
-        "source_country": source_country or "United States",
+        "source_country": source_country,
+        "jurisdiction_country": "United States",
         "type": typ,
         "status": status,
         "direction": direction,
@@ -455,17 +494,6 @@ def main():
                 errors.append({"provider":provider,"query":query_no,"error":str(exc)[:260]})
                 print(f"WARN: {provider} query {query_no} failed: {str(exc)[:140]}", flush=True)
 
-    # If every upstream query failed, preserve the previous successful snapshot rather than wiping it.
-    if successes==0:
-        out=dict(old) if isinstance(old,dict) else {}
-        out["attempted_at"]=datetime.now(timezone.utc).isoformat().replace("+00:00","Z")
-        out["status"]="partial"
-        out["message"]="All discovery queries failed; previous U.S. snapshot preserved. generated_at remains the timestamp of the last usable snapshot."
-        out["errors"]=errors
-        LIVE.write_text(json.dumps(out,indent=2,ensure_ascii=False)+"\n")
-        print("All queries failed; preserved prior snapshot")
-        return
-
     # Deduplicate nationally, favoring newer/higher-tier instances.
     # Title-first de-dupe prevents the same syndicated story from appearing twice under tracking URLs.
     dedup={}
@@ -489,9 +517,17 @@ def main():
         except Exception:
             return False
 
-    for x in (old.get("articles", []) if isinstance(old, dict) else []):
-        if not recent_enough(x):
+    for previous in (old.get("articles", []) if isinstance(old, dict) else []):
+        if not recent_enough(previous):
             continue
+        provider=previous.get("discovery_provider", "")
+        origin="" if provider=="Google News RSS" else previous.get("source_country", "")
+        x=normalize_article({"title":previous.get("title"),"domain":previous.get("domain"),
+                             "url":previous.get("url"),"sourcecountry":origin,
+                             "seendate":previous.get("published")},base,locality_to_states)
+        if not x or not x.get("url"):
+            continue
+        x["discovery_provider"]=provider
         title_key=re.sub(r"\W+"," ",x.get("title","").lower()).strip()
         canonical=(x.get("url") or "").split("?")[0].rstrip("/")
         key=(x.get("state","")+"|"+title_key) if title_key else canonical
@@ -530,6 +566,10 @@ def main():
       "errors":errors,
       "method":"Parallel GDELT DOC 2.0 plus U.S.-localized Google News RSS topical discovery; U.S.-jurisdiction filter; state/locality assignment after retrieval; 30-day window; prior snapshot preserved only if all upstream queries fail."
     }
+    if successes==0:
+        out["attempted_at"]=out["generated_at"]
+        out["generated_at"]=old.get("generated_at") if isinstance(old,dict) else None
+        out["message"]="All discovery queries failed; eligible prior U.S. articles retained. generated_at remains the last usable snapshot."
     LIVE.write_text(json.dumps(out,indent=2,ensure_ascii=False)+"\n")
     print(f"Wrote {len(national)} U.S. candidates from {successes}/{len(QUERY_GROUPS)+len(RSS_QUERY_GROUPS)} successful queries; providers={provider_success}; errors={len(errors)}")
 
