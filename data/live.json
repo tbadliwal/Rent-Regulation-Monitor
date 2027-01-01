@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:05:15.151548Z",
+  "generated_at": "2027-01-01T07:16:48.962656Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
@@ -74,7 +74,8 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "SC",
@@ -166,7 +167,8 @@
       "direction_score": 1,
       "property_scope": "Registered rental units; ordinance-specific coverage",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "NY",
@@ -183,6 +185,24 @@
       "direction": "Restrictive",
       "direction_score": 1,
       "property_scope": "Rental housing / multifamily mentioned",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
+    {
+      "state": "CA",
+      "state_name": "California",
+      "locality": "Pasadena",
+      "published": "2026-12-17T08:00:00Z",
+      "title": "Pasadena Rental Registry Late Fee Rose to 30% on Wednesday December 16th",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeDVUQXVJblhDbkhheWdGWnBHN0xZYy1fd0FQQzRkaGdUN0dtbFZSZmk1ZFlFLVM1Q2trb2NwS0dBaVhiMmNydXM2RVJURDJUVGJUNl9vVlVPLXRINjZ4YXNpZUJHUUtjRzVmME1LWTZGZFR6eGNjc3k3OGxQRFVMaXV0WTdubDhKakVTUzZyS0NrUFFFcDVuaXNoVUhaMmg5a2c?oc=5",
+      "domain": "pasadenanow.com",
+      "source_country": "",
+      "jurisdiction_country": "United States",
+      "type": "Registry / Enforcement",
+      "status": "Enforcement / Administration",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Registered rental units; ordinance-specific coverage",
       "source_tier": "C",
       "discovery_provider": "Google News RSS"
     },
@@ -209,7 +229,7 @@
       "state": "CA",
       "state_name": "California",
       "locality": "Santa Barbara",
-      "published": "2026-12-16T15:28:11Z",
+      "published": "2026-12-16T08:00:00Z",
       "title": "Santa Barbara City Council Moves Ahead With Rent Stabilization Plans Despite Referendum",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM0tKaHY1N2tsZUxJVkcxNVQzYTBJb3NHM0xUNE9ybDRNS1pMd3MwV2hZczBLYlR0SXB1UTcyNDFORzBhbElvZ3JqVV9vZnpTMmZEMEdoRGNSQlhia0ttbC03YTZsUEw1RU83dTFnaVpHMGN3R2IzR1lvbmZaSWp6R3JweUQ0NEZlYUp1R3JYWEJZV3hw?oc=5",
       "domain": "edhat.com",
@@ -221,8 +241,7 @@
       "direction_score": 1,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS",
-      "carried_forward": true
+      "discovery_provider": "Google News RSS"
     },
     {
       "state": "NY",
@@ -727,13 +746,32 @@
         "direction_score": 1,
         "property_scope": "Registered rental units; ordinance-specific coverage",
         "source_tier": "C",
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
+      },
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Pasadena",
+        "published": "2026-12-17T08:00:00Z",
+        "title": "Pasadena Rental Registry Late Fee Rose to 30% on Wednesday December 16th",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeDVUQXVJblhDbkhheWdGWnBHN0xZYy1fd0FQQzRkaGdUN0dtbFZSZmk1ZFlFLVM1Q2trb2NwS0dBaVhiMmNydXM2RVJURDJUVGJUNl9vVlVPLXRINjZ4YXNpZUJHUUtjRzVmME1LWTZGZFR6eGNjc3k3OGxQRFVMaXV0WTdubDhKakVTUzZyS0NrUFFFcDVuaXNoVUhaMmg5a2c?oc=5",
+        "domain": "pasadenanow.com",
+        "source_country": "",
+        "jurisdiction_country": "United States",
+        "type": "Registry / Enforcement",
+        "status": "Enforcement / Administration",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Registered rental units; ordinance-specific coverage",
+        "source_tier": "C",
         "discovery_provider": "Google News RSS"
       },
       {
         "state": "CA",
         "state_name": "California",
         "locality": "Santa Barbara",
-        "published": "2026-12-16T15:28:11Z",
+        "published": "2026-12-16T08:00:00Z",
         "title": "Santa Barbara City Council Moves Ahead With Rent Stabilization Plans Despite Referendum",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM0tKaHY1N2tsZUxJVkcxNVQzYTBJb3NHM0xUNE9ybDRNS1pMd3MwV2hZczBLYlR0SXB1UTcyNDFORzBhbElvZ3JqVV9vZnpTMmZEMEdoRGNSQlhia0ttbC03YTZsUEw1RU83dTFnaVpHMGN3R2IzR1lvbmZaSWp6R3JweUQ0NEZlYUp1R3JYWEJZV3hw?oc=5",
         "domain": "edhat.com",
@@ -745,8 +783,7 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
+        "discovery_provider": "Google News RSS"
       },
       {
         "state": "CA",
@@ -1150,7 +1187,8 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "NY",
@@ -1364,7 +1402,7 @@
         "state": "CA",
         "state_name": "California",
         "locality": "Santa Barbara",
-        "published": "2026-12-16T15:28:11Z",
+        "published": "2026-12-16T08:00:00Z",
         "title": "Santa Barbara City Council Moves Ahead With Rent Stabilization Plans Despite Referendum",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM0tKaHY1N2tsZUxJVkcxNVQzYTBJb3NHM0xUNE9ybDRNS1pMd3MwV2hZczBLYlR0SXB1UTcyNDFORzBhbElvZ3JqVV9vZnpTMmZEMEdoRGNSQlhia0ttbC03YTZsUEw1RU83dTFnaVpHMGN3R2IzR1lvbmZaSWp6R3JweUQ0NEZlYUp1R3JYWEJZV3hw?oc=5",
         "domain": "edhat.com",
@@ -1376,8 +1414,7 @@
         "direction_score": 1,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS",
-        "carried_forward": true
+        "discovery_provider": "Google News RSS"
       },
       {
         "state": "CA",
@@ -1499,6 +1536,25 @@
         "locality": "Pasadena",
         "published": "2026-12-17T09:00:14Z",
         "title": "Pasadena Rental Registry Late Fee Rises to 30% Wednesday, Dec. 16",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeDVUQXVJblhDbkhheWdGWnBHN0xZYy1fd0FQQzRkaGdUN0dtbFZSZmk1ZFlFLVM1Q2trb2NwS0dBaVhiMmNydXM2RVJURDJUVGJUNl9vVlVPLXRINjZ4YXNpZUJHUUtjRzVmME1LWTZGZFR6eGNjc3k3OGxQRFVMaXV0WTdubDhKakVTUzZyS0NrUFFFcDVuaXNoVUhaMmg5a2c?oc=5",
+        "domain": "pasadenanow.com",
+        "source_country": "",
+        "jurisdiction_country": "United States",
+        "type": "Registry / Enforcement",
+        "status": "Enforcement / Administration",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Registered rental units; ordinance-specific coverage",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
+      },
+      {
+        "state": "CA",
+        "state_name": "California",
+        "locality": "Pasadena",
+        "published": "2026-12-17T08:00:00Z",
+        "title": "Pasadena Rental Registry Late Fee Rose to 30% on Wednesday December 16th",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeDVUQXVJblhDbkhheWdGWnBHN0xZYy1fd0FQQzRkaGdUN0dtbFZSZmk1ZFlFLVM1Q2trb2NwS0dBaVhiMmNydXM2RVJURDJUVGJUNl9vVlVPLXRINjZ4YXNpZUJHUUtjRzVmME1LWTZGZFR6eGNjc3k3OGxQRFVMaXV0WTdubDhKakVTUzZyS0NrUFFFcDVuaXNoVUhaMmg5a2c?oc=5",
         "domain": "pasadenanow.com",
         "source_country": "",
@@ -1728,7 +1784,7 @@
     ]
   },
   "direction_counts": {
-    "Restrictive": 32,
+    "Restrictive": 33,
     "Easing": 1,
     "Neutral": 1
   },
@@ -1740,12 +1796,12 @@
       "google_news_rss": 4
     },
     "errors": 4,
-    "retained_articles": 34
+    "retained_articles": 35
   },
   "errors": [
     {
       "provider": "GDELT",
-      "query": 3,
+      "query": 1,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
@@ -1755,12 +1811,12 @@
     },
     {
       "provider": "GDELT",
-      "query": 2,
+      "query": 3,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "provider": "GDELT",
-      "query": 1,
+      "query": 2,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
