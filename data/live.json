@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:16:48.962656Z",
+  "generated_at": "2027-01-01T20:05:44.645121Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
@@ -118,7 +118,7 @@
       "state": "CA",
       "state_name": "California",
       "locality": "Santa Barbara",
-      "published": "2026-12-20T06:20:51Z",
+      "published": "2026-12-19T08:00:00Z",
       "title": "Santa Barbara City Council sets the stage for rent stabilization",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVFVsUFBwSWRtaFdHenhMM2E4R2lfUDhPNzllbUtfOXlUTXlSWURRb01JZ0JOSTdkMVFCZ2t0X2dNYXVCQnlpWkxHSENTNzNfOHpMTmRpbVg1X2ZkeEtqcV8yN1dlVF9KZlBJcHdCYW8tME13bFRXM1FTMnhBZ0N6QjE1WFBuTDhpeFhnb243YzV5MkxnZUowLXphbnpnYU5RSS02eg?oc=5",
       "domain": "newspress.com",
@@ -313,7 +313,8 @@
       "direction_score": 0,
       "property_scope": "Property scope must be verified in source",
       "source_tier": "C",
-      "discovery_provider": "Google News RSS"
+      "discovery_provider": "Google News RSS",
+      "carried_forward": true
     },
     {
       "state": "FL",
@@ -716,7 +717,7 @@
         "state": "CA",
         "state_name": "California",
         "locality": "Santa Barbara",
-        "published": "2026-12-20T06:20:51Z",
+        "published": "2026-12-19T08:00:00Z",
         "title": "Santa Barbara City Council sets the stage for rent stabilization",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVFVsUFBwSWRtaFdHenhMM2E4R2lfUDhPNzllbUtfOXlUTXlSWURRb01JZ0JOSTdkMVFCZ2t0X2dNYXVCQnlpWkxHSENTNzNfOHpMTmRpbVg1X2ZkeEtqcV8yN1dlVF9KZlBJcHdCYW8tME13bFRXM1FTMnhBZ0N6QjE1WFBuTDhpeFhnb243YzV5MkxnZUowLXphbnpnYU5RSS02eg?oc=5",
         "domain": "newspress.com",
@@ -1261,7 +1262,8 @@
         "direction_score": 0,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "NY",
@@ -1384,7 +1386,7 @@
         "state": "CA",
         "state_name": "California",
         "locality": "Santa Barbara",
-        "published": "2026-12-20T06:20:51Z",
+        "published": "2026-12-19T08:00:00Z",
         "title": "Santa Barbara City Council sets the stage for rent stabilization",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVFVsUFBwSWRtaFdHenhMM2E4R2lfUDhPNzllbUtfOXlUTXlSWURRb01JZ0JOSTdkMVFCZ2t0X2dNYXVCQnlpWkxHSENTNzNfOHpMTmRpbVg1X2ZkeEtqcV8yN1dlVF9KZlBJcHdCYW8tME13bFRXM1FTMnhBZ0N6QjE1WFBuTDhpeFhnb243YzV5MkxnZUowLXphbnpnYU5RSS02eg?oc=5",
         "domain": "newspress.com",
@@ -1719,7 +1721,8 @@
         "direction_score": 0,
         "property_scope": "Property scope must be verified in source",
         "source_tier": "C",
-        "discovery_provider": "Google News RSS"
+        "discovery_provider": "Google News RSS",
+        "carried_forward": true
       },
       {
         "state": "NY",
@@ -1801,7 +1804,7 @@
   "errors": [
     {
       "provider": "GDELT",
-      "query": 1,
+      "query": 2,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
@@ -1811,12 +1814,12 @@
     },
     {
       "provider": "GDELT",
-      "query": 3,
+      "query": 1,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "provider": "GDELT",
-      "query": 2,
+      "query": 3,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
