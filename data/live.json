@@ -1,9 +1,63 @@
 {
-  "generated_at": "2027-01-02T06:48:44.433871Z",
+  "generated_at": "2027-01-02T18:35:22.296002Z",
   "status": "partial",
   "window_days": 30,
   "message": "U.S.-only automated discovery. Items are monitoring candidates, not verified legal conclusions.",
   "articles": [
+    {
+      "state": "WI",
+      "state_name": "Wisconsin",
+      "locality": "",
+      "published": "2027-01-02T12:40:00Z",
+      "title": "Rent control is still a bad idea for Wisconsin | David J. Decker",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON0IyczdXb1R0ak8ycHdtTzB2REZteXFXVm5wTWNqVEpuU2hnbk5uSVRiajkxQjVXWVY2Y1I0b3QxQ1lack5lU2FsVFNZY0VCdW9xTzVwNmhtQkY5eEFqSFdpQmhYMnEzN1RZZUNYYmtOMjI1SUdtTFhSaTJDcERuWmhlcDVZakZfb2tobg?oc=5",
+      "domain": "madison.com",
+      "source_country": "",
+      "jurisdiction_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Discovery",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Property scope must be verified in source",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "locality": "",
+      "published": "2027-01-02T12:03:56Z",
+      "title": "Rockville Becomes First Maryland City to Outlaw Algorithmic Rent-Setting Tools",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSk1FUUlmbFFtMU1FQkw1SWdaQlZvQzBlNHlYWjk4NHJGRnVjSmRpMG00VmxtdG9qQVIyT2ZSQ3JLcFktejQxVEhTNk5NeXJyU1pBTFZuZ0ZnSllKX2hCLUdpdnFjY1RRUm5waWpESlI2SDdsLUdtU0hCcVVBUE1LN2ZfUDdOZ0ZIaWtiSnBwU1cwdERReHlnejlwMDhHSHh6aWFsTmNpVFBIMjJW?oc=5",
+      "domain": "hoodline.com",
+      "source_country": "",
+      "jurisdiction_country": "United States",
+      "type": "Algorithmic Pricing",
+      "status": "Discovery",
+      "direction": "Neutral",
+      "direction_score": 0,
+      "property_scope": "Landlords / properties using covered pricing software",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
+    {
+      "state": "MN",
+      "state_name": "Minnesota",
+      "locality": "How St. Paul",
+      "published": "2027-01-02T11:00:00Z",
+      "title": "How St. Paul landlords can raise rents, despite rent control",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9EMl84UWluSG5JSTdZOXdFbV95YkJFbmR0cW1XaU5ya1FnSV9pUklYY0NvVjltQmhVVTViWWViNVJJRE15Wjc5d3BPNTJMTG1JWkpUQ1NlRlpvckF4LVYtQlRGakUyNDNQdGVzWmpEc3ZUZlNiMVBF?oc=5",
+      "domain": "startribune.com",
+      "source_country": "",
+      "jurisdiction_country": "United States",
+      "type": "Rent Amount Control",
+      "status": "Discovery",
+      "direction": "Restrictive",
+      "direction_score": 1,
+      "property_scope": "Rental housing / multifamily mentioned",
+      "source_tier": "C",
+      "discovery_provider": "Google News RSS"
+    },
     {
       "state": "NY",
       "state_name": "New York",
@@ -1083,7 +1137,26 @@
         "discovery_provider": "Google News RSS"
       }
     ],
-    "MD": [],
+    "MD": [
+      {
+        "state": "MD",
+        "state_name": "Maryland",
+        "locality": "",
+        "published": "2027-01-02T12:03:56Z",
+        "title": "Rockville Becomes First Maryland City to Outlaw Algorithmic Rent-Setting Tools",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSk1FUUlmbFFtMU1FQkw1SWdaQlZvQzBlNHlYWjk4NHJGRnVjSmRpMG00VmxtdG9qQVIyT2ZSQ3JLcFktejQxVEhTNk5NeXJyU1pBTFZuZ0ZnSllKX2hCLUdpdnFjY1RRUm5waWpESlI2SDdsLUdtU0hCcVVBUE1LN2ZfUDdOZ0ZIaWtiSnBwU1cwdERReHlnejlwMDhHSHh6aWFsTmNpVFBIMjJW?oc=5",
+        "domain": "hoodline.com",
+        "source_country": "",
+        "jurisdiction_country": "United States",
+        "type": "Algorithmic Pricing",
+        "status": "Discovery",
+        "direction": "Neutral",
+        "direction_score": 0,
+        "property_scope": "Landlords / properties using covered pricing software",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      }
+    ],
     "MA": [
       {
         "state": "MA",
@@ -1105,7 +1178,26 @@
       }
     ],
     "MI": [],
-    "MN": [],
+    "MN": [
+      {
+        "state": "MN",
+        "state_name": "Minnesota",
+        "locality": "How St. Paul",
+        "published": "2027-01-02T11:00:00Z",
+        "title": "How St. Paul landlords can raise rents, despite rent control",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9EMl84UWluSG5JSTdZOXdFbV95YkJFbmR0cW1XaU5ya1FnSV9pUklYY0NvVjltQmhVVTViWWViNVJJRE15Wjc5d3BPNTJMTG1JWkpUQ1NlRlpvckF4LVYtQlRGakUyNDNQdGVzWmpEc3ZUZlNiMVBF?oc=5",
+        "domain": "startribune.com",
+        "source_country": "",
+        "jurisdiction_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Rental housing / multifamily mentioned",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      }
+    ],
     "MS": [],
     "MO": [],
     "MT": [],
@@ -1356,11 +1448,50 @@
     ],
     "WA": [],
     "WV": [],
-    "WI": [],
+    "WI": [
+      {
+        "state": "WI",
+        "state_name": "Wisconsin",
+        "locality": "",
+        "published": "2027-01-02T12:40:00Z",
+        "title": "Rent control is still a bad idea for Wisconsin | David J. Decker",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON0IyczdXb1R0ak8ycHdtTzB2REZteXFXVm5wTWNqVEpuU2hnbk5uSVRiajkxQjVXWVY2Y1I0b3QxQ1lack5lU2FsVFNZY0VCdW9xTzVwNmhtQkY5eEFqSFdpQmhYMnEzN1RZZUNYYmtOMjI1SUdtTFhSaTJDcERuWmhlcDVZakZfb2tobg?oc=5",
+        "domain": "madison.com",
+        "source_country": "",
+        "jurisdiction_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Property scope must be verified in source",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      }
+    ],
     "WY": [],
     "DC": []
   },
   "locality_feeds": {
+    "MN|How St. Paul": [
+      {
+        "state": "MN",
+        "state_name": "Minnesota",
+        "locality": "How St. Paul",
+        "published": "2027-01-02T11:00:00Z",
+        "title": "How St. Paul landlords can raise rents, despite rent control",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9EMl84UWluSG5JSTdZOXdFbV95YkJFbmR0cW1XaU5ya1FnSV9pUklYY0NvVjltQmhVVTViWWViNVJJRE15Wjc5d3BPNTJMTG1JWkpUQ1NlRlpvckF4LVYtQlRGakUyNDNQdGVzWmpEc3ZUZlNiMVBF?oc=5",
+        "domain": "startribune.com",
+        "source_country": "",
+        "jurisdiction_country": "United States",
+        "type": "Rent Amount Control",
+        "status": "Discovery",
+        "direction": "Restrictive",
+        "direction_score": 1,
+        "property_scope": "Rental housing / multifamily mentioned",
+        "source_tier": "C",
+        "discovery_provider": "Google News RSS"
+      }
+    ],
     "CA|Santa Barbara": [
       {
         "state": "CA",
@@ -1784,9 +1915,9 @@
     ]
   },
   "direction_counts": {
-    "Restrictive": 33,
+    "Restrictive": 35,
     "Easing": 1,
-    "Neutral": 1
+    "Neutral": 2
   },
   "health": {
     "queries": 8,
@@ -1796,12 +1927,17 @@
       "google_news_rss": 4
     },
     "errors": 4,
-    "retained_articles": 35
+    "retained_articles": 38
   },
   "errors": [
     {
       "provider": "GDELT",
-      "query": 3,
+      "query": 1,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "provider": "GDELT",
+      "query": 2,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
@@ -1811,12 +1947,7 @@
     },
     {
       "provider": "GDELT",
-      "query": 1,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "provider": "GDELT",
-      "query": 2,
+      "query": 3,
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
